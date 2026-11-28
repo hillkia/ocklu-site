@@ -1,5 +1,5 @@
 {
- "w": "2026-11-28T19:15:30Z",
+ "w": "2026-11-28T23:50:08Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -38,6 +38,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-11-28T14:34:31Z",
+   "media": 1,
+   "judul": {
+    "id": "Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong.",
+    "en": "Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong."
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjVOZXdkZ1ZfdkQtWlpfRjI1YUhUS3ZnbjdiNFR5MGlWS25VN3pPWHdYWlJxcHZIS2szV1ppTTZ6bmdFam5XMTV2eDBLbHptMTR1QThXckNnQS02RjVQNW5JT0xRNmttQ2toaFBvR085eTBqclphX29lWmY5WnRHR1B6N09mNWh4VThPSFZ2TUlqR1ZudDBWNm83clhRWDBybDJ1M2d4UDQzQ0xVZ2JqQnhpNEVzSmU1b2ZsS2t5Tl9oXzFX?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-11-27T23:50:00Z",
    "media": 4,
    "judul": {
@@ -55,6 +72,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-11-28T11:00:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Jasa Marga Pakai AI Deteksi Gangguan di Jalan Tol Secara Real Time",
+    "en": "Jasa Marga Pakai AI Deteksi Gangguan di Jalan Tol Secara Real Time"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Validnews",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTcyQ0laM3NJcGtXQjJqN1BRMDdlYngwUFg5NHJNUzY0bFZZNDh6Y0ZmV2VHdTJBOGh1TmtiQ2JmdnJqTmFGM1BsdmxnUmRkbk52VFF0MUR1SW5NcFAxY2VEUGxKaHdlWXB6WkE5YlJGV1kxdDk2ck1sTF9jc2N0dkNUVFFHOTZLZ01helRNeS1OU1FpaHk1ZEJ3UHZGWUNOQzEtUnFEclhIM0lNVldGemRFMXhjLVU?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-11-27T13:24:58Z",
    "media": 5,
    "judul": {
@@ -68,6 +102,23 @@
    "sumber": {
     "nama": "beritajatim.com",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2tnSFZrRGF4YVRYWkVqdWxXNnBEbTdfQllqRzhuMWRWZmtkVFZLeldFU3huSmF1TzQtSkk2UHdPSGpMeTdObVE0UGk2TURWYnYyTy1Cc29RZlphb00xRV9QMFpZR2ZncmFCdEt4OEdLSF9qUUFCZVp4ZThpTGdHUFZmdFNWMWlxak53eVhOd1pPcGRaXzczRXNmbG8?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-11-28T04:23:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Grab Ventures Velocity Batch 9 Luluskan Lima Startup Setelah Buat 8 Pilot Project!",
+    "en": "Grab Ventures Velocity Batch 9 Luluskan Lima Startup Setelah Buat 8 Pilot Project!"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Gizmologi.id",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ncldkSkR2bEplUVE3aktBc0ZDbjNfMXJjbDFyV1M3UUE1SjBRbk4zUU53NGw0TC0zQ3RrVnZqcGdEb09XQ0V6dzJZNmFxWVkxX2ZLTXFZa0N0S2JYTk54M0pGcjVCUGVn0gFuQVVfeXFMUE1HRjAwVF83X1BxVGEyWlpLRVRieWd5VnlRR1BvQ3RyX1pYVERVQ1JyR2JGWGZQT3pFeTRYS0FYZVltX19XMzdVOWlFZzdSM2NuQXBpUGVwS3N4VFBQaHlFLUlYdjk3TTdBV1JzaXc?oc=5"
    }
   },
   {
@@ -119,244 +170,6 @@
    "sumber": {
     "nama": "Jawa Pos",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGp4UW1QWFhmVURfSnRnRUhmdHZYdWdocm05YVJ2WDl3ZFhPa085bTVpNkxQdmV1dGdqSVlka3VTRU45cEdPekVOOGVQNU1ZVE1OdGNUajg3TnNqQ2ZfakhoLV8wS3N5UlM2UlZRdjFLLXJwRmxHX0dOaVEtc1FXMWtRVUljaDZpd1RRbFRaekFHNEFJMXU0TjFWbF9Bd9IBowFBVV95cUxQSEhGc25TTjI5Snh1cFRmMnFocEE0MnBZazVkaDdhTFZ1bjZBU1g1VEJLdXlUNkxmVjZxd2ZrVGRiM2VueUR0cnZtT1ZNVFpGZElVbWlycURHVnM5bmhoWFFmVUxrMkpNYVBOazNvVDVZQ3J5Q1Q1bVJiM1RFcHlEN25qSExTa2pKTE1mTHpSZTkycWtRSGxVVk1rSDdVeGVyNWZZ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T13:30:00Z",
-   "media": 3,
-   "judul": {
-    "id": "Begini Penjelasan Pemerintah soal Pengemudi Ojol Berstatus Pengusaha Mikro",
-    "en": "Begini Penjelasan Pemerintah soal Pengemudi Ojol Berstatus Pengusaha Mikro"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "JPNN.com",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3doS1ZzQlJ4QmU1M3RxM3g5MWM5Wm50SmJjUzZ1Q0hfeW9tNUk4VFZLMzFyMFRqeHJqZ3JNWXpObTdyVnl5SmxFQkRPRFhYQzlDWm5qb0VwUi04elktWFFmQmJCTnZmejNRNEJLQnYzdTNrdTgzcHNLckIzS3lLclJhRmRBYkFyY3FsNmJsVHEtWGNWVk9pc0FETmt1bG41YVHSAaQBQVVfeXFMUEk0TDhiQzBFQm1PajJQM01RZVE4OFVKTWhmR1piSWhPUWJPWjVmc3lPdXpWa2ZDelIwbmFpOHRyUnYybjJmaHdZZllQeGU0WS0xbjFyeXF3bThfaDRDanRvUm1KSUhSdE1oemladjJ5ejl0WEJNd0hsNnFFbmsyX21zR1BWR21rdEVpdEJoOFJxT0hvclc1R3llVm45cUhWZ3BSMko?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T23:36:26Z",
-   "media": 1,
-   "judul": {
-    "id": "Pengendara Kaget, Ojol Green SM Malah Disetop Saat Orderan Mulai Ramai Halaman 1",
-    "en": "Pengendara Kaget, Ojol Green SM Malah Disetop Saat Orderan Mulai Ramai Halaman 1"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONGtxd1Y2c3RTX2hvbWlwQ19TY2lsRk10YkUyTEtJX0NzZXhwalozVVk1dXZJTU05cnd3UWRvSXJ4U2hmbVpycERTN3J3b2RXU01YcGt4SVJabUtlVGI4SGRxQUNuQlRhUGJpN0RFVmI2b29DdlJCMXo2MVFoOHBUYUFSRFRmUlZkN2JUQkdhd1I0ZG9HZHlxVVhuY2FUX0M2NUM1TWpLcUs5SW9RdnNMQlFlOVV2TV9NM24wckZLTTh0UHFqQlB0SDRJOFZ6UQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T06:16:31Z",
-   "media": 5,
-   "judul": {
-    "id": "Viral Ojol Tanduk Petugas Dishub di Cakung Jaktim, Tak Terima Ditegur Lawan Arah",
-    "en": "Viral Ojol Tanduk Petugas Dishub di Cakung Jaktim, Tak Terima Ditegur Lawan Arah"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Diskursus Network",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX2FYMkNid3hVRGdQcGVLdVM4NmluWGEyem5YOGFZV2JVSVVzQ2RhQUZSVkw0RFdwcFl2a1F5bkpHeE5TVlJWMTVPeE5hNE9tODRiZks0anF3NHdFc1ZIUnVmdTdQMW95ZUF3cXBUYk1jZ1VwTmdmNVJmRHNMWXgzanA0Yw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T23:08:10Z",
-   "media": 1,
-   "judul": {
-    "id": "Menperin Sarmuji mengupayakan penggunaan motor listrik di instansi pemerintah-BUMN",
-    "en": "Menperin Sarmuji mengupayakan penggunaan motor listrik di instansi pemerintah-BUMN"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "ANTARA News Mataram",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQXdIR05OYTJEMS1KQmg2VW00aE5weHMtdlJaRG1ISzZyTzlIeUZzclNDMTVQaEl0V0ZBQ2lMT0FaeE9zRlgyUFctZnVQNzF5TzkwS0JsQVY5RlVmSHV0NnVDRkdCeV9GSUlUVFljX29PMWFkMXVqZ2tPN0xDOEZkdloxLTRmRENkY0JnaVdoWW42YWUtU0Q1TWRlcUN3UjRWdV9pVldZdVF0QlMwaUE1UUFHUkFXcm9RSl8zdTdYeXpJTlBMSHc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T16:13:35Z",
-   "media": 2,
-   "judul": {
-    "id": "Posko Ojol Polres Pemalang Jadi Ruang Aduan dan Komunikasi Pengemudi ke Polisi",
-    "en": "Posko Ojol Polres Pemalang Jadi Ruang Aduan dan Komunikasi Pengemudi ke Polisi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "iNews.ID",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUJ3Z3ZGZllEQ3ZIZHBFUGZRcWk4VGRVNG16OUV1b01jeC1ONnRIV1hqVmt5QnJXUWswRVVjeHBRMmZvTWFDdTlUX0M4aW5NeHUwekIwMnRWWUZSWXo2TURsMFlmOXhVTjBwUUVueDByanh4Y2xTMGxBaGtVSWVDa3hGR0ZFdDdGQkNBOV9wSjdBa0VUZ1c3c0t3US1qSGk3Nl9vTVVGYVBmNG9ZakVUdVJR0gGwAUFVX3lxTE5nNzQtRkFTeExBLWQ4T08wbXNMX2pLV1N0NFlGaVp5ejFWbThzbW5XSDh1NTk3SmdLNm5jenpuRzVULWRCb1h0endVWHJ6amQ3Q2NDWTNtWktXcEVRekVkcDVOMzdFQW1wTmxqQTNQTWJPZW4zMHc4MzVxc2U1S0hOcnBzWnVKU3c4cm5na3F1SnBxR3U3VVgtVTJORGRFaDFEODB2VURMa0NRQUFpZFV1?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T11:13:28Z",
-   "media": 3,
-   "judul": {
-    "id": "Kementerian UMKM tetapkan driver ojol sebagai pengusaha mikro di Indonesia",
-    "en": "Kementerian UMKM tetapkan driver ojol sebagai pengusaha mikro di Indonesia"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Traders Union",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhMRUFfUnFnQnVKeThPZXNkVEZGSmZjZDNMcGxJRmxHd1R3enRsSjhGdmZKcHVTVzMtR2hlT0RtSEMwLVlQQXdDNkpPeHZseWQ4QXl1M0RnSkFVeWxPc1Qyb2p2dHBJcWhabERFQWliWTJIQnI3RHJvb3RsdGZkNFZhX21KbUNTQkdXR21KSWktWS1idTlhMzM5ZGwtSVVQSnBQcXlvRQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T09:31:47Z",
-   "media": 3,
-   "judul": {
-    "id": "Pollux Mall Paragon dan PO Hotel Semarang Rangkul Komunitas Ojol Lewat Program CSR",
-    "en": "Pollux Mall Paragon dan PO Hotel Semarang Rangkul Komunitas Ojol Lewat Program CSR"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "ZonaPasar.com",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzFMT2E5WXg1dzZZYnpKbG9rTW5LVWJnNzk1SWdTRTEzbDVKenQ4cnNEcS1ZNmZkdlliNGE3Tm1UNm1KYms3S3pWLWpNQmhYVzBWTFlHTjZTSnBBd0FxYUY4UW1sTTZ2UDB5U0ZOZFJQamhLRTE1Q2ZyS0ZnNGh1U25PTFFXcVFvQ1MtbXRVT1BpbFg2Z2pyMUthdjBWV21sRFg1bVZmOXZ3OXNtYmtkQWNUMlFNVlR3?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T13:05:53Z",
-   "media": 2,
-   "judul": {
-    "id": "OECD Usul Indonesia Cabut Subsidi BBM dan LPG Secara Bertahap",
-    "en": "OECD Usul Indonesia Cabut Subsidi BBM dan LPG Secara Bertahap"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "شبكة تواصل الإخبارية",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JSFRRM21KWXE3VkxUNi1yX1JQUGgyRTBFOHNfUWJXVFhPWktrYmRlOU1wUTN2a3JFNGxDcnJrWkNnek1tOTdZcmdIWkpneHFXR3Rn?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T19:00:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Saat Ojol Daring Tak Kunjung Bergerak",
-    "en": "Saat Ojol Daring Tak Kunjung Bergerak"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Bisnis Indonesia e-Paper",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWE02cWw0TDNzSy1SQ1RfNHFLV05pbUtFR0toZjVqN3hJeWZaOWI2LW9hTzBWY1o1S2FNWXdWYnlwQnoyZHIyUUh4c0t0Y2Z5SGZBamlrcDJvS1BtMFBxdGpoNThZSGpEZnFKMGY4TEx3RlY5X25pc1F4d2k0TjE5QVp5ak1kTmZnaS1XSncycmtsOFhkMzRiSkxueUpaQlE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T18:22:52Z",
-   "media": 1,
-   "judul": {
-    "id": "Asyik Makan Rujak, Perempuan di Surabaya Dilecehkan Driver Ojek Online",
-    "en": "Asyik Makan Rujak, Perempuan di Surabaya Dilecehkan Driver Ojek Online"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Jawa Pos",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVk9YRDE2Q2g3TG1CVFA2N0RENkFWS01yOXpnR3lJNW5fdUd6V0VFVWNqR01pQUFLRFZobklOQW1reE1yYzYwbTl5dThFM3lDTmx4WWExekRab3JiNjF0YVhXdHRKT1ZfMFRVcWdFdW4xRUlUX3lnT3VhVmFIVGZZQ3ZzYjVzMjZlejNjRWJFbUJqVzcteDF1VTRScGJWRjk4ZDlCYzJXQlhHdVFLQkZiSkZRVWdLdlU0VUNLSHUyeV9JYzZzeVE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T17:29:52Z",
-   "media": 1,
-   "judul": {
-    "id": "Robinsar bersama Forkopimda Kota Cilegon turut hadir dalam Doa dan Tabur Bunga bersama Ojol",
-    "en": "Robinsar bersama Forkopimda Kota Cilegon turut hadir dalam Doa dan Tabur Bunga bersama Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Berita Cilegon",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSTBXazE1a0VnTmR3UVhUT3plWUNJc2xXTTdSRUdTQV9id2UyV3lXcFdQLU1yLWM0VXVHYjEwTG8yOW1BeXo1dlREaEhwaUNtcHdld1pKYUNyUjFYcXlpM0NBeG9uUXh3M2JuanVwQlZld3FjMlZnbW9hdkN4ck9iRUpsR2VOeFNCYnVBVmNGVnVjbkZMNjV0c3VRc2J3X21FcGpXYXlteUpNV2YzdTA2cldRX3otNzZuekVQd01mZVpXMjFVX2hMVHBjcm1uRTBWT19zMlVHdVZLOU0?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T01:05:29Z",
-   "media": 2,
-   "judul": {
-    "id": "Kembaran Innova Zenix Meluncur: Bisa Minum BBM Etanol 85%, Harga Rp 300 Jutaan",
-    "en": "Kembaran Innova Zenix Meluncur: Bisa Minum BBM Etanol 85%, Harga Rp 300 Jutaan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikOto",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3ViN1JmdGpwNkdHUExVVjZvdzdQcGFoS3ZwbHRQclQ0OEYtNWZ4NWcxa1FrM2x1b0R1M09CT09WeURVcGZYVFJXOEM3NDFtVDVmYXhLRzZmN1ZWT3RDbWJZd2Y2OUprYWlsYURKMjZsdUJIOURXdGtkVXpPaWpWNWFROEY2WGItM200TENoV25SbEhUUEQ4N3BjVXhuVE4zcDYxVzYwN01ya2s1WUhjNdIBtgFBVV95cUxQb1V4a21ScDdUTGQ2ZmZGTXJ4aHNGMEhaejVoNjZTdkpoU3h6ZHl3ZENNbjJRcnBOTDdOYlo4YVNUNjEzWURaUm5yNnVhalVkYjgzNW1Ka21oYW1fLUhiaHp4UFdEb3A4SE5PYjlXQWpSSG51eGJWUU5hOXA2SDZ2eHdOc09PbXNjbnFITHZhdUNEM005MUl3RDNaWVR1NUdfbjdzTWdSSXZheHdxTXV0WEphdnV1UQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T11:07:14Z",
-   "media": 2,
-   "judul": {
-    "id": "Ojol Bakal Jadi Pengusaha Mikro, Mitra Driver GoJek Dapat Banyak Manfaat",
-    "en": "Ojol Bakal Jadi Pengusaha Mikro, Mitra Driver GoJek Dapat Banyak Manfaat"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "economy.okezone.com",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMElpbEdfT1VZTVEycU16WFNLcHRxcEtWYVFrMUVYS3B5UUEtSzhhUFRkVDB0U1pIbXF2UGtsQUxWb1FIU2I3S1ZpalhCLTBwNzVuXzVfRF9qc3psMDBocWJ0YU1hWHYxRnNzT1BXOURyQWVZS2drNktaWS1aRU9GNERRM3pMRVZvbUNvNDBVdzNjcFNkelZPZG1VMWk4RFV3bG1LZW9rYzlEVlh4U0pzNzF5WdIBsgFBVV95cUxPTmNMZm12LUFKbjdqSncyQWJfNjljZU10a0gwV0xlYWFNeUFiSDc0eEJpbjV0Y3JDNkFSMWVoQkNrM2ZWY05kZHdNVFV1RnBKc3dVOFJYZ1p0cmpZeXBhUW1zSWw0R3FlZmdnd0hDQm1NMXpSQWIybVRKQ0p4SU5OSV9WREVDY1VDQ29yZFBPN1Q0MzE2dldpVWIzdEk3MlJtSFFTYXZRNzV2aUVQUjh4cUdn?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T16:51:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Kementerian UMKM Sebut Modal Aset Pribadi Jadi Alasan Ojol Masuk Kategori Pengusaha Mikro",
-    "en": "Kementerian UMKM Sebut Modal Aset Pribadi Jadi Alasan Ojol Masuk Kategori Pengusaha Mikro"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.tv",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYnRVbjVNRlVhNzZ2dUl1OHl6YVZzLUZoRVA5STZSVzBzbzRPTmtRY1lSaHhSckRjUDlNbWNsXzM2LU0wWjJVc01ORXozaEtvVGZVWU9POGpZZFhVTGM3TXRJRHdVX1FzM0VveV85STdWNGRxSktZNGpQUDlVWDctR0EwX0g1bTVocTZaakJwQmNCU0lBeWtqYjF4SXM3aWJPTFhTMS1uYWVud1JqV0F1bzBGYmdWUEFRX1E2ck5fa0dOaEFX0gHKAUFVX3lxTE5tLUowVm5pLUJibnViOUc4X05uQ1U4akFlajRjWllpQlZBN0x4OVVteVYwMVh5NmdJazB3RzN0OG9hUDdVdmhXWU04MFUyck9YOGJwUEw5dm11b1c1bFJja2NTcF8zSmM5eExNcmYwX2JVQ215SVlTa3JBb21hNEM1T2lsUkJvQWxBS2NFeHVQVDV6elpGQ2VURkNYc1BYVWdhMTd1SW1nZEtiMFRHSzVIVG5CNTJmVkpQdkJnc0luM3lmbWNPV1d0Y3c?oc=5"
    }
   }
  ]
