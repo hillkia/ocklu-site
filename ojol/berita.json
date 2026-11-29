@@ -1,5 +1,5 @@
 {
- "w": "2026-11-29T08:28:27Z",
+ "w": "2026-11-29T12:42:11Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -72,6 +72,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-11-29T05:55:17Z",
+   "media": 3,
+   "judul": {
+    "id": "Polisi Selidiki Pria Berbadge Polisi yang Ancam Pengemudi di Bekasi",
+    "en": "Polisi Selidiki Pria Berbadge Polisi yang Ancam Pengemudi di Bekasi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "https://www.suaralandak.co.id/",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XMm5fa0lCaGwzT1NtN0JHcU1hWmFYRmNkMkJfVFZGME41SE01QThBRjNsb1RJbUZiZEdnaVpIcXNnQVpTTkxaaHd5YnNWZ1VROHRhQk1CU1d0Ym5RdWpmV0ZkS3pBaXFoYWVrc1ppeU5ZdkVmd1BGTVVB?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-11-28T13:34:00Z",
    "media": 8,
    "judul": {
@@ -85,6 +102,23 @@
    "sumber": {
     "nama": "Media Hub | POLRI",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZXl0bTJQaTRaemI5SzFuQURCUnFZUkJNaEhLdHMtS0dLTVZQaEtpaW5XOHoxcmY1X2ZTcTBENndWVEVvVGZzV2VZS1ZYenNiS2xwelhvVTVmSUZnV2hhekZxeTJQWTdnNzIwTU1DY0EtRWdrN0dGb20xZ1ZPN3Fhdm5SaUlJNU9MeWQ1SUJyUk53NDRvVkwtdXlBdjdzcmdiSTY2REp5MjF4WDAweE5wT3VpR2dudkpDcGwwRlRLTHNtYkZFa2lJbUVfbXJRWnAwd3FXTlA0bEJpbkJZRmtlMGotajFjdU9fQnIxOV9n?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-11-29T08:12:16Z",
+   "media": 1,
+   "judul": {
+    "id": "Anak Banjir Endorse, Nita Vior dan Vincent Pisahkan Jadi Tabungan",
+    "en": "Anak Banjir Endorse, Nita Vior dan Vincent Pisahkan Jadi Tabungan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikHOT",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFp2dEJmdWwyeHl6M2RiSE4tcmlZUTJBNkJDQUNvSzJDN2RxODFIa0xDbl9qOUhCYzFMSnhBWHBoM3QtN3dXQ0NzY0RJdm9ENC16U1BJdEZKS0RwNXRVT0lDeWp1bTd6THd2MmUzWnRCSE5lYXhqYU9saTdQejNaejhrUXNZTEF3YzA0U0hDdnYzQ1NIQ3BlTkMwVzBWX3VVbmlnS9IBqgFBVV95cUxNb1NPeWZwN1IyaWh6VG9sMFlTQ29Ld0s4Y3hrVXVZQ0loQUNVZGtmODlPN0xaU01TWmJ4ZEl2Q1ZfN0xXWmxUcVd2WXdlbktMWG1jWEpzRkczbjM0U0VBYTFGdE9SZzhvNTdySk5xOVRTeEI1R29TR0psY1NQZWl2a3Nna0hFb0Fuc3BPV0FWczZydk5iRjM4cm1CTVdiTUVxWXdhaUdadWJIUQ?oc=5"
    }
   },
   {
@@ -442,74 +476,6 @@
    "sumber": {
     "nama": "Berita Cilegon",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRWJqNEhXeVpNUWYtaG9CMzUyd2xMQnRoZ0t0OEp3dkVlZENDTm9Ib29xZ0FpYlE5OHAtQmVxTjBDV1I1a1FleURhdnVlWEphU1dseXl4WV9lOFM0TS1iUGhOaW1TblpTY19wekpBQjdLTXhDR2pKNmNWSVBzazlxLU9BRHRVNFJKaWxKWTJYNUZzV0tJV0VnZENqMmdhdGN6UWpRSUlzNFY1eTNxdnpfVTZvUTBJMVlRRHMtRnYwazRXenJmZl91TWFqTms3MVVEWGV2cG1qZnVGNms?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-28T02:24:28Z",
-   "media": 4,
-   "judul": {
-    "id": "Peduli Sesama, Polres Jombang Bagikan 300 Paket Sembako kepada Pengemudi Ojol",
-    "en": "Peduli Sesama, Polres Jombang Bagikan 300 Paket Sembako kepada Pengemudi Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "SIGAP88",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yeDdIQU9mNGREenhFWWllNUZyTVcxRjlCOGlxNTBkZ0FPR3VtcDF4WG1BTU92NXhQWGQ3eDhzR2thcnRsc2hJeEtZV0hoYTJqbjlfclN2NUxuM3FCdzFLdkdROUswdWUtSTRERHl4STlaNldv?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-28T04:26:40Z",
-   "media": 3,
-   "judul": {
-    "id": "Menperin Sarmuji mengupayakan penggunaan motor listrik di instansi pemerintah-BUMN",
-    "en": "Menperin Sarmuji mengupayakan penggunaan motor listrik di instansi pemerintah-BUMN"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "ANTARA News Gorontalo",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdktUSzYzdFRoanQ2M2dwdGd6TnZQbEJYZi1tdl84Tl91VXY3RW55Z1ZSb3ZacDNnRkNnUlE5UlEyWXd0dGF6QTFVNk84WFFsaEs2TURRZEFETFpLRlp3cmROdWFCMk1rME04Q0xzRGFOU21PQXp3djAzdHdFSHhNbzZtazJIb0lqYjB0NmJKWmIzOUh5QXZlaHQwWE1PcjRZQ20tdkk5dnRuQ1RScHo3YVpEb2FCRENxdW9SN2tB0gG-AUFVX3lxTE92S1RLNjN0VGhqdDYzZ3B0Z3pOdlBsQlhmLW12XzhOX3VVdjdFbnlnVlJvdlpwM2dGQ2dSUTlSUTJZd3R0YXpBMVU2TzhYUWxoSzZNRFFkQURMWktGWndyZE51YUIyTWswTThDTHNEYU5TbU9Bend2MDN0d0VIeE1vNm1rMkhvSWpiMHQ2YkpaYjM5SHlBdmVodDBYTU9yNFlDbS12STl2dG5DVFJwejdhWkRvYUJEQ3F1b1I3a0E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-28T14:34:31Z",
-   "media": 1,
-   "judul": {
-    "id": "Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong.",
-    "en": "Aplikasi kecerdasan buatan digunakan untuk memprediksi curah hujan lebat dan memperingatkan risiko banjir di Delta Mekong."
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Vietnam.vn",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjVOZXdkZ1ZfdkQtWlpfRjI1YUhUS3ZnbjdiNFR5MGlWS25VN3pPWHdYWlJxcHZIS2szV1ppTTZ6bmdFam5XMTV2eDBLbHptMTR1QThXckNnQS02RjVQNW5JT0xRNmttQ2toaFBvR085eTBqclphX29lWmY5WnRHR1B6N09mNWh4VThPSFZ2TUlqR1ZudDBWNm83clhRWDBybDJ1M2d4UDQzQ0xVZ2JqQnhpNEVzSmU1b2ZsS2t5Tl9oXzFX?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-28T14:06:32Z",
-   "media": 1,
-   "judul": {
-    "id": "DP3A Kaltim Hadirkan Terminal Khusus Ojol Perempuan, Sediakan Ruang Aman dan Edukasi",
-    "en": "DP3A Kaltim Hadirkan Terminal Khusus Ojol Perempuan, Sediakan Ruang Aman dan Edukasi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "KutaiRaya.com",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZWxsQ0NkR3R2cDdsUmdiSlRxT2hycHM1bnNSOHdrYm1nMjl6NndOZzFTYlBtTXZfendvSGVFME5VVm03ejhsZlRTNUJPdXhBdmpLdWh3?oc=5"
    }
   }
  ]
