@@ -1,7 +1,24 @@
 {
- "w": "2026-11-29T04:00:41Z",
+ "w": "2026-11-29T06:25:58Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-11-28T20:43:06Z",
+   "media": 1,
+   "judul": {
+    "id": "Banjir Rendam Enam Kecamatan di Aceh Singkil, 14.004 Jiwa Terdampak",
+    "en": "Banjir Rendam Enam Kecamatan di Aceh Singkil, 14.004 Jiwa Terdampak"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "RMOLAceh",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY2VULVk2Q3ZPUEpDNGFKU1VKYm5kMHlYTEp5bGpDVlFxeklzNXo4aThpbTU3blJ0WFNmVGJ1R0tsLWV1U3RFb2N6TDVYa3JYRDVjWnZ6Q29wUVp6ZHhuOC01czlrbU1sN2hBNjF3WlRHZ0lqZ1JhUW5FbU8tcGsxTE9HQWxFeW83THM0b05QQWFyeTA?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-11-27T11:41:51Z",
@@ -153,23 +170,6 @@
    "sumber": {
     "nama": "VOI.ID",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObUtjQm5UY2Jlc2h5U0hUVWliRWJKLWdPOXQxOHZBM0ZvSlJRR3g5ZllOQ1ZLQVRKdDFSNG5HV2JjRzhxUmJJODNzTFBVVGJBazdHXzJhNV9tbGtQZ1BSQTNqU2FvR1Jkb1pEYTBMR2s1OGQzZ21PMWFCY0RDUEtQb0pqUlVzTnozWGR5dTBGUkpPejA4dVk4S2hkbHBiNEJuTFY1Q0RqQ3B3cWhpWXA2NkxJbktMRFdzVEpxdzkwSnJVUEV1UEstZQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-27T16:00:10Z",
-   "media": 3,
-   "judul": {
-    "id": "KemenUMKM Perluas Kesempatan buat Driver Ojol, Bisa Dapat KUR hingga Bebas Pajak",
-    "en": "KemenUMKM Perluas Kesempatan buat Driver Ojol, Bisa Dapat KUR hingga Bebas Pajak"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Jawa Pos",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGp4UW1QWFhmVURfSnRnRUhmdHZYdWdocm05YVJ2WDl3ZFhPa085bTVpNkxQdmV1dGdqSVlka3VTRU45cEdPekVOOGVQNU1ZVE1OdGNUajg3TnNqQ2ZfakhoLV8wS3N5UlM2UlZRdjFLLXJwRmxHX0dOaVEtc1FXMWtRVUljaDZpd1RRbFRaekFHNEFJMXU0TjFWbF9Bd9IBowFBVV95cUxQSEhGc25TTjI5Snh1cFRmMnFocEE0MnBZazVkaDdhTFZ1bjZBU1g1VEJLdXlUNkxmVjZxd2ZrVGRiM2VueUR0cnZtT1ZNVFpGZElVbWlycURHVnM5bmhoWFFmVUxrMkpNYVBOazNvVDVZQ3J5Q1Q1bVJiM1RFcHlEN25qSExTa2pKTE1mTHpSZTkycWtRSGxVVk1rSDdVeGVyNWZZ?oc=5"
    }
   }
  ]
