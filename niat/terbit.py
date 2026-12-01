@@ -21,6 +21,13 @@ for kk in ["channel youtube keuangan dan investasi", "belajar investasi dan stra
     if kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
 P = [p for p in ambil(TT + "?r=data").get("produk", []) if p.get("status") == "dijual"]
 K = ambil("https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket?r=pasar").get("penawaran", [])
+# owner 1 Des: halaman untuk SETIAP klien channel (harga kosong + link YouTube/podcast) dibuat otomatis, bukan ditulis tangan.
+# Kata = topik di judul (bagian sebelum " — ") + "di youtube". Bukan kata pantauan, jadi tidak mengklaim "sedang banyak dicari".
+for q in K:
+    if q.get("harga") is None and re.search(r"(youtube\.com|youtu\.be|podcast)", str(q.get("url") or ""), re.I):
+        topik = re.split(r"\s+[—–-]\s+", str(q.get("judul") or ""))[0].strip().lower()
+        kk = re.sub(r"\s+", " ", f"{topik} di youtube")[:80]
+        if 3 <= len(topik) and kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
 
 # Produk yang sama/serupa di toko Gumroad owner (dicek 20 Nov; semua terbit). Dicocokkan dengan aturan skor yang sama.
 G = [("MCP Server Starter Kit — Build, Publish & Sell Your AI Agent", "mcp-starter-kit", "$12"), ("Learn Japanese or Spanish with AI — 30-Day Tutor Prompts", "ai-language-tutor", "$7"),
