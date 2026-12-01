@@ -1,11 +1,11 @@
 {
- "w": "2026-12-01T15:52:18Z",
+ "w": "2026-12-01T18:52:53Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
-   "waktu": "2026-12-01T10:52:00Z",
-   "media": 7,
+   "waktu": "2026-12-01T18:30:54Z",
+   "media": 8,
    "judul": {
     "id": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan",
     "en": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan"
@@ -15,8 +15,25 @@
     "en": ""
    },
    "sumber": {
-    "nama": "Tribratanews",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2ZfOVJ6U2lXajJPc25XTXJPWm51MDdpOG1wWmxoem9oMHJ6VUg5UXZOemJZSFJIZklOXzhndVBNWkVEVWF6Q2dHb2QtQVp6TDIwekFQclNPSWdKZlZONWhiYTdvci1ObWN5X01XYURWdzJoN293YlZ1dHhJc01SNWZ3Z1FwQ3lveW1JQXN1WERhUGxLdEFWcnl2dmRoYTloMkFnVDBKOWgwX01mZm84WTNOQzhQRnM?oc=5"
+    "nama": "Kicaunews",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0swX0VvNk5LcWJqNnp2dDdWQWJtN2xTc2IxelIyZTRaSWVpM1dTQjBDd0pUSXk2ajc5WUlCR0FGOE44UzZsWGlCMDhXUWx2QXZPclc0UXVKN2xzdEYtMlBTT3hvQjc2WlBaWnZkTVNRV0lKc3FJWXBqYkJqbGg5bE45a2k2T1lYaTN6NDhtOHVRN1JVRGlWS1VaaGNNRS0wbVVucU01eTRBS2xweC1leXJPUG1uQWtpNVFV?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T17:43:00Z",
+   "media": 3,
+   "judul": {
+    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
+    "en": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunnews.com",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc210WHNWV1NzMUs4Y3VqUXNPSVpfX3k2aHk1MTBSM1kxNHM0MDAtNzU5RTR4TlZkbDlqZFRkM050OFpJODZHSHloQVoxZkFrX3lGcVlNSjhJMFFfTzUwbm8xU0FYTkhGeURTZkxEMl8yWVBod3dHNlV0b2hENF9qaEVjMUVfRGprSmlwUHBrNnVrZEc2d2p2QVRQaWtqR3RLdF9hblFYZ015T3EzYm1qdzlB?oc=5"
    }
   },
   {
@@ -34,6 +51,23 @@
    "sumber": {
     "nama": "Radar Purworejo",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbDJKZkxPTmk4cUY4YkpaS2FNTVJEMk9OZUVoMWNtcmdZcjgxSFZGQjlQaEJFQnJyYzR1SGViLWhCcHA2ZFR5UlRyY09ScDA4STJJNVFrdmlSSTR4ektNN291cHhSZUVpdXZPbDVuNm83eVJxQVhyWUphdy15Xy1QUkdwVk03SG95S1FvU09aT2FhOGFvM1B1QTFxR3l6RlZkaEpzTU42OE1LVl9IMUpVYnFCTVIycEtrMmcxYXFiUkJ2SE4zSVFlY25IUXbSAdIBQVVfeXFMTzF4QUpfZDlPX0VUTkx1QmJCYy1pM3VnR0ktUE9wTC1fdk15ZU1TZ3JPd2o5RzFiQ1pIM3hsS3Z0SUE1cE1ZUERtRHM2QjA3RlRVSTdvOGJ4VUF4dFh1LUlPLTVPdW9mS0V1RXZwYmp3Qi1vYy1PSVRfMlU1bk8yb3BpSzdMeFIyUGNTT25OcTM3b2k3OFA0N0FjNWVsaE51VjZzTnRlM21qcGV4MEwzblpUMEpKZXNLaFB6X0pjUU9tRjZfMDRtQ1B6RG9OODBPZDhn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T15:20:58Z",
+   "media": 2,
+   "judul": {
+    "id": "Pohon Tumbang Timpa Kendaraan di Akses UI Depok, Motor Ojol Ringsek, Pengemudi Terluka",
+    "en": "Pohon Tumbang Timpa Kendaraan di Akses UI Depok, Motor Ojol Ringsek, Pengemudi Terluka"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Wartakotalive.com",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFRORlUtUFlPbllWZW5mdzZ5a3pwOHpyc0xlRWpMZ1NsZ3NubWZsTVBmVjhhaVVnQWtESHJaS1hpdFZWZ3QtRl9vbnNaaWpXTDkzaS1Cem5WSGVVTXpReW9EM1dMMDYtUzFKZ1FldkZlNjcxZ0ZqNFVWUHl6V1c5cGlSRTR6MHNoVl9xSW5HckNXNWhIN3RBYkw4RGNEd3BKLUZYMkM5bjBrNmx5MV9namFJaEFSdGM4V2Y2NTVROHJGelNZRnZhai1n?oc=5"
    }
   },
   {
@@ -72,6 +106,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-01T17:37:24Z",
+   "media": 1,
+   "judul": {
+    "id": "Robinsar bersama Forkopimda Kota Cilegon turut hadir dalam Doa dan Tabur Bunga bersama Ojol",
+    "en": "Robinsar bersama Forkopimda Kota Cilegon turut hadir dalam Doa dan Tabur Bunga bersama Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Berita Cilegon",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGFldTV3WjBrOUFOY2d3aHJjbjVPRzhrX2VBZXdqWUEyWlBpZkpPS2JTZUc0VVYyc1Iyc2NDbGtEWHN3M2lJRXRMWDVVelRPMXFvdkRLUXE0SE5EaS11T3k0VlJ4VWJqYndnX1g1YTBkTU9MdmVLdk0wM3l5VTFkeWsyeTVfczRLeXI3dTBPTlVRd0FtbnVuZmZ1NlM2aVpVVElwcjlxV2c2eWJEbm1wQy00ZDltR0lwa2NESlJLVWtDX2E5Tm1IZlFrRVNmQ1V6Y0tKcEZGUllTcU0?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-01T11:30:50Z",
    "media": 2,
    "judul": {
@@ -85,6 +136,57 @@
    "sumber": {
     "nama": "Infokini.id",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjJya3ZZMFdnNU1GSW5xUE9mbmZtek5fVWRyWXZndlNKX2V3MDBCLVU3VzdabXhjeE82dkhQLXFqLVRIOWxOeEpIZnQzRGRzVVdZTVFaMkZhajRLRFZqeXRBOVNtd0JOb0VEaFkzNEdHVjFFVFlmYW03UzhoS1h4VUF1aGFMMm9FRFZRNEJfeENfQ29jT3pQZnBIcHhrS0QtNmZ0Q2tLOVk?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T17:13:38Z",
+   "media": 1,
+   "judul": {
+    "id": "Jakarta Diancam Banjir Hingga Longsor, Desember Waspada Jadi Petaka",
+    "en": "Jakarta Diancam Banjir Hingga Longsor, Desember Waspada Jadi Petaka"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Radarnonstop.co",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQW9aV3dBaEVYaHEzZ1M0Z05qaXdGYUdBTkNEd0daZV9kNC1aaHIyQTgxRElZY082OVUzaFNzLXczdll6RTRGbFlpQ0YtbWNUWWs1b2hvWlFMVmhQb25Ka0Y3UklkbTFGMEcxOWVSWnNoNWtjTmZNS3lBRUZDdHY2Xy1uMVNWRDh4MW9aMXRpc0RScHU5bnVIdGRwdGp5eUp4LXBxMjlR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T15:31:18Z",
+   "media": 1,
+   "judul": {
+    "id": "Motor Ojol Hancur Tertimpa Pohon di Depok, Pengendara Hanya Alami Luka Tangan",
+    "en": "Motor Ojol Hancur Tertimpa Pohon di Depok, Pengendara Hanya Alami Luka Tangan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmhVYmtMYlRHR0ZoQ3Q2S2d6Q1VFY3hibExvQTRVUEtFWjh6VzYtM210ZjYxaWRia1JNbXNhWXpjZUVpM1NqY00tYzIyekw2Qkh1U3FxdUVfRnh0S3RkeFViamhhdE5rMnAxaG16Z3I2OGpPYl9mNElvXy1tYVNqOEptVjYweEo3SXNXekJTR0l1YVA4LXNwWG9NcDNoTmg5RWd0VVJrLXBGLTZrcnJlc2F4MTVReU4xaVBvSWZqekpTWGU3ZjU0STFTaklNUQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T15:19:45Z",
+   "media": 1,
+   "judul": {
+    "id": "Suasana Haru Warnai Perpisahan AKBP Febri Nurzam dengan Komunitas Ojol dan Masyarakat Purwakarta",
+    "en": "Suasana Haru Warnai Perpisahan AKBP Febri Nurzam dengan Komunitas Ojol dan Masyarakat Purwakarta"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "warta.in",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNalVYTVNjaXY0TWFNelpiUGlTNFQ5aUpOQVg0X0xnUkZzYXpUa19KdnlwRGptOXhjSmxlQjNENmU0Q203QXhHZjBsblNRam0zQUR1U0VWVndkVkVqZGVPWmd6NHJkY2FoUFBIWDdVQjBxcm1ocTJqeUtMNjl5ZDdRcHJVdm8xOU8ya1FZWVNTS2JZdjlCS3VGNFA5NmdxZ0dWXzR4M3JPWWZvdDluUnFjR2tuYnQ?oc=5"
    }
   },
   {
@@ -106,6 +208,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-01T15:10:49Z",
+   "media": 1,
+   "judul": {
+    "id": "Pasukan Ojol Antar Perpisahan Kapolres, Ojol Sebut Kapolres Orang Baik",
+    "en": "Pasukan Ojol Antar Perpisahan Kapolres, Ojol Sebut Kapolres Orang Baik"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "tvberita.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzJid196Sml6ZEdPSzJwaEZYTzM2OVFYYUNaMEtYR3FudHYyaHotUkFEdW45emdtTDdtMUxsaUxVZnI2OFcydmZwdVhOZVlUbUM1R1c1RWFwS2NQQmFGUlNRb2ZocnNDU2V1OUJxZ0lKN1BZSWpUZ0xCZV8xS2FDUjJoMGwxTXRxM1U4WDgzVm9mSHZNNEc4Y1c1VC1ZZWJ4UFhhaXlzV0lIUGc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-01T15:00:00Z",
    "media": 1,
    "judul": {
@@ -119,6 +238,23 @@
    "sumber": {
     "nama": "JPNN.com Jakarta",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWE0bU9ocUkyYkJxbE9iamNRb2k4ZWhDdGVMOHFfRlhyUGJuNWxtTGJPMHVjVDcxRXNTcEFpSTAtOThRbWRBVGdmMnpFVS16OXZVbm1INXB3Ynllc2VkdHRxRG84Q1U2QmNTVm00M2RmYVBYS25kZmtCSm1qTS02R0hCenkzM29YUl9MVm5yNXY5aTc3cGZxems3LXRmaXVVaGhPNjg5NE9EUQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T14:45:38Z",
+   "media": 1,
+   "judul": {
+    "id": "Kapolda Jateng Buka Dialog dengan Ojol dan Organda Temanggung, Dorong Penyelesaian Persoalan Lewat Kolaborasi",
+    "en": "Kapolda Jateng Buka Dialog dengan Ojol dan Organda Temanggung, Dorong Penyelesaian Persoalan Lewat Kolaborasi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "MATA LENSA NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1hLRlJTbVl5ZHBEcGJhX3hJbXhodzlsMV9ZOWpwZ2FuT285SVJaRkpTX0FrSGJNT2pieDRYQllhdkl4Y2x4d1JOZkZacnY4Z2V2RGhUYnBqaVZOOU43aXVUYXh3eElzQnd1dm5zNHlpNmV0RWRMQW5LWDVTY0h2bGs3LVNpQl9w?oc=5"
    }
   },
   {
@@ -140,19 +276,53 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-01T08:30:18Z",
-   "media": 2,
+   "waktu": "2026-12-01T14:28:41Z",
+   "media": 1,
    "judul": {
-    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
-    "en": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan"
+    "id": "Antusiasme Driver Ojek Online Warnai Sertijab Kapolres Purwakarta, Sambut Kepemimpinan AKBP Tribuana Roseno",
+    "en": "Antusiasme Driver Ojek Online Warnai Sertijab Kapolres Purwakarta, Sambut Kepemimpinan AKBP Tribuana Roseno"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Indonesiadefense.com",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlVLZE5XQm5ldng3a2xwbFhvZVY0VXlNU3Q0d0l5UzVTMEJBRXVGMGkyai1TZkdfaDJ1cG4xUXpFOVNtQV81cHlkcVltOFg5bl9VY3hyYm9ERkRiZWdRQjNnY2t3cHF6MnYzc25wUXBzNWpTd1pRbDV1WUdaREI2aXhmUkFHSVh3S1l5dHc5d2dfeEF0RWlGRTFUdXNjRWVlM1FF?oc=5"
+    "nama": "deJurnal.com",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZzBaOUluRXdvazd6ZDRLdEM0S2ozRWozSkZqZGd4UUVBcjhiZXB1WUFfM2pyU0Uzb0d4NkcxaWlNa2Z4eFZwZC12T1RhelJUTm1zYlU0UWVyb29Vd21UaGNQVFVYTWhQTUFxcEdIVkk5dzNnQXByLW5XSy1vUXIxOExQSXNOS2dReFFuQUpuR3R0NlJfNWFKM3RVYUlSNU1NWllPOS1pVmFwZ05VOTFGYmVIQ3pvUHBidEJoRzNUNWJUZ0p2Rk1nOTJnSHFHbHhxUnc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T14:20:12Z",
+   "media": 1,
+   "judul": {
+    "id": "Pernah Gugat MBG ke MK, Rega Felix Kini Jadi Driver Ojol Usai Kampusnya Ditutup: Izin Dicabut",
+    "en": "Pernah Gugat MBG ke MK, Rega Felix Kini Jadi Driver Ojol Usai Kampusnya Ditutup: Izin Dicabut"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribun Video",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEI0MjFqSnlrV0V5VXRGZ1R5WDl6Uk85YU5xTURpYVJJdVdnUWxIaHlYLTEwamZBVkdtRGxKaUU3c3Bta2NYektoRkRPTWVZajBYeGRDRUpDRHotc3BjamJtVzNsQXlBeXE1UUVsQ2RYd0xnako2bEU3aFJxRlpXTHBUWlliWG5BN2VmX0VjazBTSFRFalBNcXRWTW5TUC1NMW55U0otOWV3bVlfUVdoR0tsVWVmRXZJZ2M4d1JmLXpDRlFidnpoaXpLbU4?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T14:14:29Z",
+   "media": 1,
+   "judul": {
+    "id": "Digeruduk Ojol Maxim, DPRD Karawang Beri 4 Rekomendasi ke Aplikator",
+    "en": "Digeruduk Ojol Maxim, DPRD Karawang Beri 4 Rekomendasi ke Aplikator"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunnews.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlk3TlZITzlCamhtM3h6bGdGYW1SeXNvYmJqcUZ3ZlhLS19OakxZYTBBamdDcjFaV1dlRzQxQzBUal85NzlEVWdtanN0Nl8yWG1zYS1FcTZNTzJ2b21ONGxINHQxb2ZpaHVYZHd3SmZEZHlTa29iaFBrSnh6N2RSZ1pkSDU4RXRmOWFQUGh1Y2NKQkNDU19YdzlKUG5kVk1mRDEwUDFOOV9nclQ2LUwwYg?oc=5"
    }
   },
   {
@@ -170,6 +340,23 @@
    "sumber": {
     "nama": "Vietnam.vn",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1BUUU5VdTV6RG5WLWJib0NjUkRzcG84LUJvOWFkWVV5SFlkd2xtV2dKaDZRYmQ2UzFCeXdjNFNZaFZMWl83WHVRcjE3SFl1WWV0OVR2Zmx2Y3FTZmQ5UkFIbEoxR2dzaUc0dVVsbHh5Zm9MWkswOWdtd2NkT0paQldkYW1QRUhzeGZHMDdxWllhcF9Ycnd2OHRjeHlfT1BQeFVDbXp3?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T12:32:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Ojol Karawang Demo ke DPRD, Gerbang Kantor Dewan Roboh",
+    "en": "Ojol Karawang Demo ke DPRD, Gerbang Kantor Dewan Roboh"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "PELITA KARAWANG",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd1BBSTY3M2N5aFVCVzhGcXFxU0NwS0xpSkNicG83SGd4a2Y2NkN3SEExa3BWSkVhbFhhRklrTkpuSmJYLTdCaE5QeThZWnZFUE0zbm1VN2hFMnZsRkNMU2ZORVJISTJpUkFUZHJ5NUdtdkIxaTZWb29FOFRIRHJhQ1JxT0E?oc=5"
    }
   },
   {
@@ -221,23 +408,6 @@
    "sumber": {
     "nama": "Akurat Sumut",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaWRyMnR1bGgzb19XWnhDdGJrem9HQWpHMUlpTGxtclJzUDgyVVlQLWJBb0M5MFE0ejd0eVg4MjB2SGxncGdkQkJjWm5vMkxmeE5ObG5oNnhNNFV5bWJfNXBnLXhNNFRPTDFaT2Y2UUNiRVlQb3hsek9HUGZaZG5YZUwxSFh1TF9EWmR6VnAxdGM1VVdMdlVMTERRU0ExNlVRbWVHLXUyOHc5TGZBWjVZTV9yeGUxbFMtQVNVQkl6Tkd4WjA0WmIyTm5vN2RDZ0xHdTZJZ0JINVNxRkdVOXc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T11:04:37Z",
-   "media": 1,
-   "judul": {
-    "id": "Dosen Penggugat Program MBG ke MK Kini Bekerja Jadi Pengemudi Ojol di Bandung",
-    "en": "Dosen Penggugat Program MBG ke MK Kini Bekerja Jadi Pengemudi Ojol di Bandung"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "TINTAHIJAU.com",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFVuc1IyQkU3Nl85S2sySFAxcDR4djlXelJXSnFVZkVPUzZia0JXNTVOdzBXRFUwQnNHM1VjT2U1MDNKaFpqWkRoc2xiVWh0UEdYQnYwQmtVeGVSOUFmeFRiNGIzSXVhWVRBWU5Cdkw1V09PV0ZOVmRLenpJTUNJdHhWbTI5a210a2dIQWZBb3ZIR3BncHBsMk9fZ3R2NXE2eVJpRktxbkE3STZ3Qk5adFhHOC1OSURt?oc=5"
    }
   }
  ]
