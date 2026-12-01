@@ -1,73 +1,379 @@
 {
- "w": "2026-12-01T09:58:51Z",
+ "w": "2026-12-01T10:16:06Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
-   "waktu": "2026-12-01T02:40:16Z",
-   "media": 1,
+   "waktu": "2026-12-01T09:44:00Z",
+   "media": 4,
    "judul": {
-    "id": "Produksi Padi Kubu Raya Terus Menurun, Perubahan Iklim dan Banjir Rob Jadi Tantangan Pertanian",
-    "en": "Produksi Padi Kubu Raya Terus Menurun, Perubahan Iklim dan Banjir Rob Jadi Tantangan Pertanian"
+    "id": "Beri Dukungan Moril, Kapolda Metro Jenguk Ojol Korban Kecelakaan di Jaksel",
+    "en": "Beri Dukungan Moril, Kapolda Metro Jenguk Ojol Korban Kecelakaan di Jaksel"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Pontianak Post",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNWxGeGlJNWEwN0REZTg2aTFYMzBvY0V1SC1zWXRvc2l6VEpzUnBRd0FsVTY0YjNfdlFXWWdkeHNXLUNZenA3ZTd4dzZSelZHMGwzNGh4Z2RKbWxhcVZZWUVqOWZ5SXY2WHlNWlJ4d0ZiSXdVTXhuWFR2RFkzX2J2R2ZOUUkxdHAzWklYbFRHWUpHYmY3YkhTUTI5eTNVT0pMdUhkSE1xbEJYaHRUemV0Vm9EMVZhbmRnUFh5UXVWbTFaQjdpdUdIMzNDWWc0dE5OOGs2YjlNNlVDOXVNZTYwcXVsTnQyRFHSAecBQVVfeXFMUDVsRnhpSTVhMDdERGU4NmkxWDMwb2NFdUgtc1l0b3NpelRKc1JwUXdBbFU2NGIzX3ZRV1lnZHhzVy1DWXpwN2U3eHc2UnpWRzBsMzRoeGdkSm1sYXFWWVlFajlmeUl2Nlh5TVpSeHdGYkl3VU14blhUdkRZM19idkdmTlFJMXRwM1pJWGxUR1lKR2JmN2JIU1EyOXkzVU9KTHVIZEhNcWxCWGh0VHpldFZvRDFWYW5kZ1BYeVF1Vm0xWkI3aXVHSDMzQ1lnNHROTjhrNmI5TTZVQzl1TWU2MHF1bE50MkRR?oc=5"
+    "nama": "Gakorpan News",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWhoMFdpaXQtQ3FBekpReUtlN0UxZ3VaclBPbFFPVElaVXNHLW9qVnBSOGFTeHZOUm9La1M3SFRDUFlZbXhHU0M1R2hyYVAxMnFLWUdWcUNmR0tGWWJDTzJCaWpCVFlvYzU0THh6U0tiSjhDWkk2Ti1IQk9YOVVIelJ5bzVfOFA4YVZzcGhxbjVwdw?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-11-30T09:03:56Z",
-   "media": 1,
+   "waktu": "2026-12-01T02:48:45Z",
+   "media": 3,
    "judul": {
-    "id": "Kajian Risiko Banjir Samarinda, Ancaman Perubahan Iklim dan Pasang Surut Jadi Tantangan",
-    "en": "Kajian Risiko Banjir Samarinda, Ancaman Perubahan Iklim dan Pasang Surut Jadi Tantangan"
+    "id": "Foto : Kisah Rega Felix, Dosen Penggugat MBG Kini Jadi Pengemudi Ojol di Bandung",
+    "en": "Foto : Kisah Rega Felix, Dosen Penggugat MBG Kini Jadi Pengemudi Ojol di Bandung"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Kaltim Post",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONmFtSnkzbGdCQXJzdUlhYU10bzU3MFZFWkRqM0REU2l6VWZ3LTJQenB0RWctdjVna3dhU29FLU5NYWJUWjVuRHRHQlFURTRxZEVZTkJMbHAtWFUxdWUwSnU0MjZZUWxlemdEQXZfQ3NiMThmYzJYUEFpQlB3c3FzY01oRVZyUkh6bExCemZvUW1NdVR5aXhvVmRETXBZR0kzUjdFUXFjZ3U1WnhhVVRZR0FrN1F0VU5UQXBpektraC0wSGlzdEFFVkw3OFFMcmg2TTJlODI3eEhad9IB2gFBVV95cUxONmFtSnkzbGdCQXJzdUlhYU10bzU3MFZFWkRqM0REU2l6VWZ3LTJQenB0RWctdjVna3dhU29FLU5NYWJUWjVuRHRHQlFURTRxZEVZTkJMbHAtWFUxdWUwSnU0MjZZUWxlemdEQXZfQ3NiMThmYzJYUEFpQlB3c3FzY01oRVZyUkh6bExCemZvUW1NdVR5aXhvVmRETXBZR0kzUjdFUXFjZ3U1WnhhVVRZR0FrN1F0VU5UQXBpektraC0wSGlzdEFFVkw3OFFMcmg2TTJlODI3eEhadw?oc=5"
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHhzZ1h4dmZlMzBlVnZjTzJMT29nQnIwZUxZRjNGdFMtdzZUdVBqZGllbDlYNVpfaTN4VU4xUFNhbGIzdHFyQ1kxdm1jUG8zWmVYYUJNbFBzeUpHT1R5Z19HZ3RYNmhyZ1ItZUZXODh6amdIeFBUN1U2WkxxWVU0S1B4akw1ZHFBYk9aSUhLTjViSE5GbkY4ZkVVMXNrRUlNS011SVZtWDVCSWdCWVRyTGQ4eUhkaWxVdDBXZzgxVUlVaUJs?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-11-30T03:37:32Z",
+   "waktu": "2026-12-01T09:53:27Z",
    "media": 1,
    "judul": {
-    "id": "Dorong Ekosistem AI Indonesia, Grab Luluskan 5 Startup di GVV Batch 9",
-    "en": "Dorong Ekosistem AI Indonesia, Grab Luluskan 5 Startup di GVV Batch 9"
+    "id": "Bikin Terenyuh, Kapolda Metro dan Wakapolda Datangi Pengemudi Ojol yang Terbaring Lemah di RS",
+    "en": "Bikin Terenyuh, Kapolda Metro dan Wakapolda Datangi Pengemudi Ojol yang Terbaring Lemah di RS"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Mashable Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2s4azBTbk5CcHpFV3c4bmhHYWdnSWRXV1VEekRfX3d3ZC1IUjdTZlVxeE4xZjVucnZkM05ZVEVqczFqS2xSekctQ0phdnV2Y0pwWW5PSVdZQW4zb25ZSDItVUc3QmhaUzVFTGZwSGVOZjBXd21ycmYtOE9DYUtWbk5MREZZbklqQ0k3bnAzWUF3QkdTRUM2S2Q5MUpUV0k1QlZYTGN3?oc=5"
+    "nama": "Harian Pelita -",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPczdkamhLamRPRDByZ0JtblY0UUN3MFNHWmpiMU1MQ3dEa3FZckYzSm02NS1jdzcwYmxpUEJRQlZYbnFrbG9BelBKdE5KcjNRbHYtYXBBYUpPd2lpMkZsN2JGUk91N05fQmNqQWdIQUZCOHBnVDkzaU9HbDFmcVJZWHNuTjB4MEJfbUFFdHp2Yy0yLUh4ZWtIc1VKcW9WVDJmZ0NCMkhBUXpZSkh2X0ExOVh6X1lTd1F2VXU0R2FhNmpPYkJtMVkzQWkzYUp4Z0dY?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-11-29T15:03:41Z",
-   "media": 1,
+   "waktu": "2026-12-01T03:47:29Z",
+   "media": 2,
    "judul": {
-    "id": "Daftar Harga BBM di Seluruh SPBU Jelang Penyesuaian 1 Desember 2026",
-    "en": "Fuel Price List at All Gas Stations Ahead of the Adjustment on December 1, 2026"
+    "id": "Mitra Ojol Resmi Dikategorikan Pengusaha Mikro, Berhak Atas Pembebasan Pajak Penghasilan",
+    "en": "Mitra Ojol Resmi Dikategorikan Pengusaha Mikro, Berhak Atas Pembebasan Pajak Penghasilan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Bisnis.com - Ekonomi",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWxxWGZyWnlURDR6eGVVM2cwcjRTS1lKeU05VWxrS2NUTmIySTRoZWUxcllYMUNRcl9BTWJZZ2NmNVFzVVQ3Yy1HZF9pSjZuaUROdVRLVXZoQjZaaU5ZZWFyc1Rnb1FHTlFrRng0d29UVFpvbTdqR2tSUXphcWhGSDB5QTFDanJocUExOUI1UDNEenZKMTZXSEJiU3pmVjNDeVk4dzJBdzVlS2p2MEpDRm1iMExFQXoxb3BB?oc=5"
+    "nama": "detik suara rakyat",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFhGYWR5OXJ1MFp3cFNiVlZtMEFoc3Qya3hVZmNIRzY2NnpjZXRmTHJPMnliY2xiZjRKTTZMQkJCSWZxdi1zR0dpbXcxWGxJcEkyYl80ZWFtMmc0LTY1MVh0RS1DTVV0Wm1KXzlEQlA1UGEtYkh5UHljYjQ4X3M1UmZCbnNSYmNiNlNGVFZrN2I0SWlFNTVvLVdaY3E0ajFlOGJ0WDVqS3lVd09PcW9uMTlocE1KZEg5ZXZfOQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T09:47:41Z",
+   "media": 1,
+   "judul": {
+    "id": "Ngamen di Pinggir Jalan, Pinkan Mambo Anti Terima Saweran dari Ojol hingga Lansia: Aku Lebih Kaya",
+    "en": "Ngamen di Pinggir Jalan, Pinkan Mambo Anti Terima Saweran dari Ojol hingga Lansia: Aku Lebih Kaya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TribunStyle.com",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSmFDdU9NOFZRTlNabGl2N0JOTUdCbkdDOVp6S1pOY0RQX2hEYnZGemtrRmZJeGtPUkNqNHFQSktWNzhFRldzLUVtQ0RQanpIeXowQUtRem1CRWlfWHdBSldwdm1FM0lEVkxacGNNTk1xMWpWaFFnYkprWU1nODBMR2ZNbTViQ1JlS3BaY2tDUlRVb01BaEg2ZWdjbGliRUw3UlNDaUF2cXNaNVpHM3pLSThWY094RDBwaXBTTGxjTFFLUlpON0N5dVVkSDRWaHVnM3dB?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T09:45:38Z",
+   "media": 1,
+   "judul": {
+    "id": "Hutan Gundul Perparah Banjir Kota Bima, 2.945 Jiwa Terdampak",
+    "en": "Hutan Gundul Perparah Banjir Kota Bima, 2.945 Jiwa Terdampak"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Lombok Post",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUWRHbE9WWmltbU1aM09jRTRXTmx2bTEyRk1MLWc2RnFLaXdia09YbXZGRHVNT2tyQjBSa0JhYWZBcC0yN0lJc2FKYmNEb2FMRW91Y0p3VVk3UGlFeGUxTy1pUmJyOXh6QWt6ZW9KOWVQUjRyc0w0b3dhZHBOWEdtNWp1X0JBQ1hLZF9YSjU2LUJ6SkNXcGtfT1N3YUc2aWtsUkRCU2lSdERYb01uMi1UU9IBtgFBVV95cUxQdllRSEt6Q2ROWmJ4YXkyVXl0UWo0MkpvdUdYdm8xeVJNOFRDbmc0QUY0UjRkYjdWRzhFUkpzOE9CWmlIWkNFclk2Y0tPTGZGaWhqa0ozOF9sb21CbHB3Xy1LS18wNUlhYkVaQ2w3LUpzR2EweEhVSDE5dnliV1J3MU9BaGFOYy1oY3lPaUxERkdZTHFGN0RmYU1VX1ZGQ0JsZ2kyWklXVTgwR25tMS02ZDZZekdlZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T09:23:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Polisi Bersama Masyarakat, Kapolresta Jambi Gaet Ojol dan Opang Jadi Duta Polri untuk Jaga Kamtibmas",
+    "en": "Polisi Bersama Masyarakat, Kapolresta Jambi Gaet Ojol dan Opang Jadi Duta Polri untuk Jaga Kamtibmas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "bidikindonesianews",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdXNRSU1xWVFCby1sRnFTaThZc3R0dm5LNU9zTmtRWG9qbEQ3cGNOUE1Jd1RqM2owZ2J0V19YMkRZd20yRGJFVGdzQ1YxQlNYS1plNGI5MnZ0TXlOekZrbVhiRWd6WFJWX2xFbXRESEszbk41NnF2Q2pRVHNTQ3lJVGZoTUtJR3JELW83WjdQYXphT2FYWmhadVlsalBIWjFQLTZBQTVfdHRhZHdVTzUwblk1VlpSM2JYVjRmQmdBNE9fWXlSY2dkUk9MLTRDdw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T09:03:50Z",
+   "media": 1,
+   "judul": {
+    "id": "Kasus Korupsi Jalan Tol Terpeka Lampung, Kejati Eksekusi Uang Pengganti Kerugian Negara Rp9,22 Miliar",
+    "en": "Kasus Korupsi Jalan Tol Terpeka Lampung, Kejati Eksekusi Uang Pengganti Kerugian Negara Rp9,22 Miliar"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Lampungpro",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaG5hRkVMSG9OUDAweGJ0aUxaNkNPOUpka2ZsUlBoWF9iZnJoSjVJczFwMUJLRzlNMG5vUUh2dHN4cldCYXdFZzJjWXNNLU9nTVBpV0lKUHpHTWVGdjZxaG9HNWdVQWtjV2NZSC1kUXFVNkJ4Q3NlZl9lTTU3NDRtWUVmb2tMWjFSaVNfX1VWSUM2YmZKdFAwZExzcXR3QVh2M0xmVDBuSDVuWk1DLUJHN1ZGQnhQZVpmSGpOeUZqSWtvRmwtS2c?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T08:53:21Z",
+   "media": 1,
+   "judul": {
+    "id": "Harukan Pelepasan AKBP Indra Feri Dalimunthe di Polres Bangka, Personel hingga Ojol Ikut Mengantar",
+    "en": "Harukan Pelepasan AKBP Indra Feri Dalimunthe di Polres Bangka, Personel hingga Ojol Ikut Mengantar"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Bangkapos.com",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmlqSUNjX2s4MDVuVktpY1NBUmZBVmFsdXFjYUZnNEFvOXYySTdVaUJyX0ZzLUIyTXNTdXJoaTBBcEV0dnk4TWY4azhibkNMWlVBWUZYVzhVNXZaWGRaSkhvaVRkdlRiejZlRGljcHM4NXR1SVh1Vy02a004MkQ3elVSM3h5SDRPdWdaZFdKZVdfelBxQUJwcG9Kc1R1dzAzQTBVSnNKOGZ3OWg5ZWtvejJzUzNLRkdwejhRRDdCOWFsTkZ6LXVab0xXSVZmazh4bnJLYy1LbUU?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T02:46:15Z",
+   "media": 2,
+   "judul": {
+    "id": "AISI Perkuat Edukasi Keselamatan Berkendara di Masyarakat",
+    "en": "AISI Perkuat Edukasi Keselamatan Berkendara di Masyarakat"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Peradaban.id",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yY2xzckJuZ2dfbzNwY00yS2FrdVd1dFZxaXlZc1dSTTgwQmY0ZlpxbzIxYzhuZGpGNFMtMjZvT2lvM2xIbEZlVXJPamdGZmwxeTl1MTIwcVlsUW5vd21yWXI2Yi12U1ZKUXJrY1hlbFpGcFZU?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T08:30:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Temui Ojol dan Organda di Temanggung, Kapolda Jateng Terima Banyak Masukan",
+    "en": "Temui Ojol dan Organda di Temanggung, Kapolda Jateng Terima Banyak Masukan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suara Merdeka",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRWRhQmVlTUlveDJjdU5QdVE5S3g2WlhUb0ZEb2xnY3ppWDZkdmpoTlVudDdXQ09KVGhQam5IX19MMUhCVGl2NVZWRzNUWEtwVUNrWFdaTllCVVVNUEduXzdOa3g2MUQtRGVSbnFzaFJyRTM0Vmh6ZW1FNHM2RUVhMVIxb1ZJcmhZWDRiTHpyQVlxc3B3ZkZfVklGSTR4MHNURGh0N1J0bVNPMDNxcHNDdWxkMWdOY2V4c3RFWjlfeENlMlE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T08:08:05Z",
+   "media": 1,
+   "judul": {
+    "id": "Bacadnas Lebihi Target Bentuk 56 Ribu Komcad, 2027 Sasar Ojol",
+    "en": "Bacadnas Lebihi Target Bentuk 56 Ribu Komcad, 2027 Sasar Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "republika.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUk9JdElJU3d5cVVPUklLWmo5MWVRRXdLT282ODlnTGxRUENPb2dYZndQZXduN0htU3VMc2tZaXdEM2s1aTVTYlBpN184R1pZbzVoTVd1bUFGdUVHNVdyUFQ2Wmc5M0lINzdaRXJxOEJLM3BxSzQyZEZCV1RoODVaTjFLZ2RINDVoVVVhRE1qTFZseVAyR2dXVDMyNTBOVEY3dnhRNmZrRk1Fdw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T07:20:12Z",
+   "media": 1,
+   "judul": {
+    "id": "Dekat dengan Ojol, Satlantas Polres Kukar Kedepankan Pendekatan Humanis",
+    "en": "Dekat dengan Ojol, Satlantas Polres Kukar Kedepankan Pendekatan Humanis"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Korankaltim.com",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM2hWZW9wSDU4Qy1oOE5uQ1hfTHBzT2Fxa2xvRUFRVFlDQTE4dkoxVzNaYWoydVVBc2p3a2hCempPUVZHT3RfaUF0TTJYZ0ZGVkNlbjhsTS1LMXFERVZVQ3oxcWNtMV9ZWndLc2tFVGthQTRsXzk5VXYwV0tlZWM3RG1tNFBOM3UzSnpGcDJfTGlpZ1FiLWV5NlVwalpsXzFWQTJwdlN5NFpMYlhycG1lenRIc0lwUnAyWVcwU3ZvbUw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T07:11:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Kemhan Perluas Rekrutmen Komcad 2027: Sasar Ojol, Petani hingga Nelayan",
+    "en": "Kemhan Perluas Rekrutmen Komcad 2027: Sasar Ojol, Petani hingga Nelayan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "kumparan",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUpaNXVyNTUydFFiY3ZmQmpVRUdKaXlEZXZ5SGJvbDNxUnlBN1h4STJHQ2dITV96U1JZdmhaZmd3VG1sM2VKNDdER2JiV3BnTUlfZUhDOEl4WDdXcE9UUWhGakJzVk1peTBwM0NXYkxSOHRjaVBuWEFxSTY5Qmd2aFh5T0ZKQXhFZFE1aFlsVlVkY0ZHYkoyY1Bjczg4NWJ2bHpGOFdiSG83MmRsaklnbURscjdEQdIBvgFBVV95cUxNeW5iN0poNTRCOTlpWldRZmwtYTJMSGZxYjJsamJaQ1Q3X3UtV0dIWlp0VW9yZllQM0dwenlySVRLRWtkS0V2OU5MeGJYLUxWRWR1TXBjWGNCODZMWVk2RTZUMmZhNzU1RG5xaXg0Qkxib3gyOFdRaEZTUGdOOUdNRHhuYTFtR0VQd0hudldyWTBjbkFLS0FGaWRsSVpuTFdxMFJOaXNOekRyTFJGdk9iZzlqWUN0c21vaDNNeTdR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T06:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "TNI Ungkap Jumlah Komcad Capai 56.000, Bakal Sasar Ojol & Santri",
+    "en": "TNI Ungkap Jumlah Komcad Capai 56.000, Bakal Sasar Ojol & Santri"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tirto.id",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXVRbmNLR1FHNlhRSjBycUtsZHgtUHFtVDhHUktnSUNKWklzWVc4eE55UXQ0LWNNMERoNGgyRFAzS3NvN2ZpMVF0dUZERGw0WWN6eFRyS3hGR2l5cmFEX3dYQmtpeWxCTWRLMmItMG1Qa2tnWnNnc3pySjR0VHB2TXpvUE1CYXdzeHc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-11-30T15:55:55Z",
+   "media": 4,
+   "judul": {
+    "id": "Kementerian UMKM Uji Publik Aturan Kemitraan Ojol Pekan Depan",
+    "en": "Kementerian UMKM Uji Publik Aturan Kemitraan Ojol Pekan Depan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "شبكة تواصل الإخبارية",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03MHVJeDVCLUJ5Q3VINXBRSnBEMmlERFpoVTZCVmpsUC1BbEFkZUYtSGVKS0FvVzg3d2FxZnM5aTdaYjY1Q1dSREN4bTBWcG42b0pJ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T06:02:30Z",
+   "media": 1,
+   "judul": {
+    "id": "Mau sampai kapan nasib ojol dan ‘freelancer’ terkatung-katung?",
+    "en": "Mau sampai kapan nasib ojol dan ‘freelancer’ terkatung-katung?"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "The Conversation",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0J1TUZ6X0NMN1lVNHY4eExKOW40dzF1WnpWOThKd3FFV2NvQ3lyTnAwTERjYkwwVndZcF82dmF2bkpEOU1JdlNuQ3o2WlhUT1N2eVNJVHVhalJndC03SDNrS0YwQ09jb3lSQXpmUEZFZW1INThPcTdVTFZyWlhsc1hkVkEwVkVPazFsUUZoU0NqOEJOU294cVBR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T05:26:16Z",
+   "media": 1,
+   "judul": {
+    "id": "Gempa Alaska 7,4 & Banjir California Hari Ini 1 Des 2026",
+    "en": "Gempa Alaska 7,4 & Banjir California Hari Ini 1 Des 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "JournalArta",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb2xsTl9kTFZ1OUhnUzNubElERE9WWFltQVN2bGpQTXpBYzkzMnlyR2RNdUNKR3RIZXdmNlRGTVAwZ0wxdFR3NXBSVXRadlJZWWJhOXRMU01kZXc4VzhHTFpMeTRKYU1felo4OW5QdHlITFRDWnlVVDRzejRmLWZnT3dPVXhoWnJ1cC1maEh5czh0Uklx?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T04:42:43Z",
+   "media": 1,
+   "judul": {
+    "id": "Ada Pangkalan Khusus Ojol Perempuan di Samarinda, Cek Lokasinya",
+    "en": "Ada Pangkalan Khusus Ojol Perempuan di Samarinda, Cek Lokasinya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Niaga.Asia",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUVNFeVFCbjVqdGtVUDhUZG5XMVdTQmp2b0tzQng1TUplQ29HVnU2V0JZYjcxanFJd25jU3VTSXRSUG5kSXZXTjB1bFhZTU5xcTZsb0xmLUNydTAzX2VjaC0wT1lpaTc2N1NSQ0xxd2NjMldReVlMb0NLVjEtNHYzOGNfbGJHYjd5VGlESkNxOA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T04:22:18Z",
+   "media": 1,
+   "judul": {
+    "id": "Momen Haru Kapolres Purwakarta Pamit ke Ojol via Video Call",
+    "en": "Momen Haru Kapolres Purwakarta Pamit ke Ojol via Video Call"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Radar Karawang",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlVJVkhGRlVPbzVvZ2x6VlRjVXJPV050VndPM0wyMkVqWFpWdk1lcXNPbHdScHg0UXVXbUJrZEFLRUQzUl9SN1VXSGx5b1NWM1lsUTRTUFVvU1NmRkh3c3lGdEROQjdpVTN1bVBSb2xxNUlPNVdVS0tCVjRqS3ZBcVBKdlJ6amdyTzM2NU13?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T04:20:13Z",
+   "media": 1,
+   "judul": {
+    "id": "Ancaman Banjir hingga Longsor Mengintai, Kodim 1621/TTS Perkuat Kesiapsiagaan Lintas Sektor",
+    "en": "Ancaman Banjir hingga Longsor Mengintai, Kodim 1621/TTS Perkuat Kesiapsiagaan Lintas Sektor"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Gentra News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSEFLNFlnNlpvZDAyT2xfenN2WEJpa2QyZGI0ODdXT0FqcEpQOENaNS1mdDduYVNTLTNlRnppQTAzbnlvdU9QU0FJRmN4QWsxeW1qcjctMnpQMzhMWmxpNzU3MEhyQktkbTgwdTFJSDRld2U5WER0MHhLM3ltUjVsLVpmVmd4NVZ6MjZHb0lLZnB1bWtPeG05WXppak8zdUdhSXB1LWJMMUFacFhjaWhPT1VzRmxrRUN2UDN4T0tPZ0Y?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T03:20:47Z",
+   "media": 1,
+   "judul": {
+    "id": "Katanya Mitra, Mengapa Kerja Ojol Dikendalikan Aplikasi?",
+    "en": "Katanya Mitra, Mengapa Kerja Ojol Dikendalikan Aplikasi?"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Magdalene.co",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGpDU3dmWldmX1hTRXBlN1dLaExjTGtzOHhEQjhKaG9ET01rN0RrRXBJYTFHNWtwaEtzc2VZRTFxczFyZVRTczJuQWxlbDRJdXBvUjJHZUtXUFBmZmVfUHR5OHRWdzE4UGRtTVI5eHBfTm13UXhJakg1TXc3am5IZg?oc=5"
    }
   }
  ]
