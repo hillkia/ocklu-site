@@ -1,7 +1,58 @@
 {
- "w": "2026-12-01T09:36:12Z",
+ "w": "2026-12-01T09:58:51Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T02:40:16Z",
+   "media": 1,
+   "judul": {
+    "id": "Produksi Padi Kubu Raya Terus Menurun, Perubahan Iklim dan Banjir Rob Jadi Tantangan Pertanian",
+    "en": "Produksi Padi Kubu Raya Terus Menurun, Perubahan Iklim dan Banjir Rob Jadi Tantangan Pertanian"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Pontianak Post",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNWxGeGlJNWEwN0REZTg2aTFYMzBvY0V1SC1zWXRvc2l6VEpzUnBRd0FsVTY0YjNfdlFXWWdkeHNXLUNZenA3ZTd4dzZSelZHMGwzNGh4Z2RKbWxhcVZZWUVqOWZ5SXY2WHlNWlJ4d0ZiSXdVTXhuWFR2RFkzX2J2R2ZOUUkxdHAzWklYbFRHWUpHYmY3YkhTUTI5eTNVT0pMdUhkSE1xbEJYaHRUemV0Vm9EMVZhbmRnUFh5UXVWbTFaQjdpdUdIMzNDWWc0dE5OOGs2YjlNNlVDOXVNZTYwcXVsTnQyRFHSAecBQVVfeXFMUDVsRnhpSTVhMDdERGU4NmkxWDMwb2NFdUgtc1l0b3NpelRKc1JwUXdBbFU2NGIzX3ZRV1lnZHhzVy1DWXpwN2U3eHc2UnpWRzBsMzRoeGdkSm1sYXFWWVlFajlmeUl2Nlh5TVpSeHdGYkl3VU14blhUdkRZM19idkdmTlFJMXRwM1pJWGxUR1lKR2JmN2JIU1EyOXkzVU9KTHVIZEhNcWxCWGh0VHpldFZvRDFWYW5kZ1BYeVF1Vm0xWkI3aXVHSDMzQ1lnNHROTjhrNmI5TTZVQzl1TWU2MHF1bE50MkRR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-11-30T09:03:56Z",
+   "media": 1,
+   "judul": {
+    "id": "Kajian Risiko Banjir Samarinda, Ancaman Perubahan Iklim dan Pasang Surut Jadi Tantangan",
+    "en": "Kajian Risiko Banjir Samarinda, Ancaman Perubahan Iklim dan Pasang Surut Jadi Tantangan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kaltim Post",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONmFtSnkzbGdCQXJzdUlhYU10bzU3MFZFWkRqM0REU2l6VWZ3LTJQenB0RWctdjVna3dhU29FLU5NYWJUWjVuRHRHQlFURTRxZEVZTkJMbHAtWFUxdWUwSnU0MjZZUWxlemdEQXZfQ3NiMThmYzJYUEFpQlB3c3FzY01oRVZyUkh6bExCemZvUW1NdVR5aXhvVmRETXBZR0kzUjdFUXFjZ3U1WnhhVVRZR0FrN1F0VU5UQXBpektraC0wSGlzdEFFVkw3OFFMcmg2TTJlODI3eEhad9IB2gFBVV95cUxONmFtSnkzbGdCQXJzdUlhYU10bzU3MFZFWkRqM0REU2l6VWZ3LTJQenB0RWctdjVna3dhU29FLU5NYWJUWjVuRHRHQlFURTRxZEVZTkJMbHAtWFUxdWUwSnU0MjZZUWxlemdEQXZfQ3NiMThmYzJYUEFpQlB3c3FzY01oRVZyUkh6bExCemZvUW1NdVR5aXhvVmRETXBZR0kzUjdFUXFjZ3U1WnhhVVRZR0FrN1F0VU5UQXBpektraC0wSGlzdEFFVkw3OFFMcmg2TTJlODI3eEhadw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-11-30T03:37:32Z",
+   "media": 1,
+   "judul": {
+    "id": "Dorong Ekosistem AI Indonesia, Grab Luluskan 5 Startup di GVV Batch 9",
+    "en": "Dorong Ekosistem AI Indonesia, Grab Luluskan 5 Startup di GVV Batch 9"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Mashable Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2s4azBTbk5CcHpFV3c4bmhHYWdnSWRXV1VEekRfX3d3ZC1IUjdTZlVxeE4xZjVucnZkM05ZVEVqczFqS2xSekctQ0phdnV2Y0pwWW5PSVdZQW4zb25ZSDItVUc3QmhaUzVFTGZwSGVOZjBXd21ycmYtOE9DYUtWbk5MREZZbklqQ0k3bnAzWUF3QkdTRUM2S2Q5MUpUV0k1QlZYTGN3?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-11-29T15:03:41Z",
