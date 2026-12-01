@@ -1,11 +1,11 @@
 {
- "w": "2026-12-01T11:18:41Z",
+ "w": "2026-12-01T11:41:02Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
    "waktu": "2026-12-01T09:44:00Z",
-   "media": 4,
+   "media": 5,
    "judul": {
     "id": "Beri Dukungan Moril, Kapolda Metro Jenguk Ojol Korban Kecelakaan di Jaksel",
     "en": "Beri Dukungan Moril, Kapolda Metro Jenguk Ojol Korban Kecelakaan di Jaksel"
@@ -21,8 +21,8 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-01T02:48:45Z",
-   "media": 3,
+   "waktu": "2026-12-01T09:20:34Z",
+   "media": 4,
    "judul": {
     "id": "Foto : Kisah Rega Felix, Dosen Penggugat MBG Kini Jadi Pengemudi Ojol di Bandung",
     "en": "Foto : Kisah Rega Felix, Dosen Penggugat MBG Kini Jadi Pengemudi Ojol di Bandung"
@@ -32,8 +32,110 @@
     "en": ""
    },
    "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHhzZ1h4dmZlMzBlVnZjTzJMT29nQnIwZUxZRjNGdFMtdzZUdVBqZGllbDlYNVpfaTN4VU4xUFNhbGIzdHFyQ1kxdm1jUG8zWmVYYUJNbFBzeUpHT1R5Z19HZ3RYNmhyZ1ItZUZXODh6amdIeFBUN1U2WkxxWVU0S1B4akw1ZHFBYk9aSUhLTjViSE5GbkY4ZkVVMXNrRUlNS011SVZtWDVCSWdCWVRyTGQ4eUhkaWxVdDBXZzgxVUlVaUJs?oc=5"
+    "nama": "Radar Purworejo",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbDJKZkxPTmk4cUY4YkpaS2FNTVJEMk9OZUVoMWNtcmdZcjgxSFZGQjlQaEJFQnJyYzR1SGViLWhCcHA2ZFR5UlRyY09ScDA4STJJNVFrdmlSSTR4ektNN291cHhSZUVpdXZPbDVuNm83eVJxQVhyWUphdy15Xy1QUkdwVk03SG95S1FvU09aT2FhOGFvM1B1QTFxR3l6RlZkaEpzTU42OE1LVl9IMUpVYnFCTVIycEtrMmcxYXFiUkJ2SE4zSVFlY25IUXbSAdIBQVVfeXFMTzF4QUpfZDlPX0VUTkx1QmJCYy1pM3VnR0ktUE9wTC1fdk15ZU1TZ3JPd2o5RzFiQ1pIM3hsS3Z0SUE1cE1ZUERtRHM2QjA3RlRVSTdvOGJ4VUF4dFh1LUlPLTVPdW9mS0V1RXZwYmp3Qi1vYy1PSVRfMlU1bk8yb3BpSzdMeFIyUGNTT25OcTM3b2k3OFA0N0FjNWVsaE51VjZzTnRlM21qcGV4MEwzblpUMEpKZXNLaFB6X0pjUU9tRjZfMDRtQ1B6RG9OODBPZDhn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T11:30:50Z",
+   "media": 2,
+   "judul": {
+    "id": "Tembus 56 Ribu Personel, Bacadnas Bidik Ojol dan Santri Gabung Komcad 2027",
+    "en": "Tembus 56 Ribu Personel, Bacadnas Bidik Ojol dan Santri Gabung Komcad 2027"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Infokini.id",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjJya3ZZMFdnNU1GSW5xUE9mbmZtek5fVWRyWXZndlNKX2V3MDBCLVU3VzdabXhjeE82dkhQLXFqLVRIOWxOeEpIZnQzRGRzVVdZTVFaMkZhajRLRFZqeXRBOVNtd0JOb0VEaFkzNEdHVjFFVFlmYW03UzhoS1h4VUF1aGFMMm9FRFZRNEJfeENfQ29jT3pQZnBIcHhrS0QtNmZ0Q2tLOVk?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T08:30:18Z",
+   "media": 2,
+   "judul": {
+    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
+    "en": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Indonesiadefense.com",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlVLZE5XQm5ldng3a2xwbFhvZVY0VXlNU3Q0d0l5UzVTMEJBRXVGMGkyai1TZkdfaDJ1cG4xUXpFOVNtQV81cHlkcVltOFg5bl9VY3hyYm9ERkRiZWdRQjNnY2t3cHF6MnYzc25wUXBzNWpTd1pRbDV1WUdaREI2aXhmUkFHSVh3S1l5dHc5d2dfeEF0RWlGRTFUdXNjRWVlM1FF?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T11:04:37Z",
+   "media": 1,
+   "judul": {
+    "id": "Dosen Penggugat Program MBG ke MK Kini Bekerja Jadi Pengemudi Ojol di Bandung",
+    "en": "Dosen Penggugat Program MBG ke MK Kini Bekerja Jadi Pengemudi Ojol di Bandung"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TINTAHIJAU.com",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFVuc1IyQkU3Nl85S2sySFAxcDR4djlXelJXSnFVZkVPUzZia0JXNTVOdzBXRFUwQnNHM1VjT2U1MDNKaFpqWkRoc2xiVWh0UEdYQnYwQmtVeGVSOUFmeFRiNGIzSXVhWVRBWU5Cdkw1V09PV0ZOVmRLenpJTUNJdHhWbTI5a210a2dIQWZBb3ZIR3BncHBsMk9fZ3R2NXE2eVJpRktxbkE3STZ3Qk5adFhHOC1OSURt?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T10:51:06Z",
+   "media": 1,
+   "judul": {
+    "id": "Pindah Tugas, Puluhan Ojol Antar Kapolres Purwakarta",
+    "en": "Pindah Tugas, Puluhan Ojol Antar Kapolres Purwakarta"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "tvberita.co.id",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1NCTzhnNHl6cFpBZy1heVRBamxvMmVxSHNNYk8tOGVCd2k0ZlV6TlFXbkdlaUx2MklWTmF2d2podFY1c0RDc1Zwc3ppeUNhZGhiVHF2R3lsWGJOWGp3cVdWVmZPS1ZLWjZiSFRqSHZUMF9HbXhkNmNzMUhMTzgxUlR0Unc5TVdfalRNUg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T10:39:50Z",
+   "media": 1,
+   "judul": {
+    "id": "5 HP RAM 6 GB Pilihan untuk Menunjang Kerja Driver Ojol",
+    "en": "5 HP RAM 6 GB Pilihan untuk Menunjang Kerja Driver Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "www.suaralandak.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GX0ZwSVllbktzQlRHSjNOV1hjTHY2MkN6M2dLTENJcjlpTEl6NEVtRHJsSXNteVRiVzBXOGtJUENnSDEyUkFSeGVCVHBLOEI3cl9VTDg5WHZPOE9obVlVbnVR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T10:35:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Apakah Ada HP RAM 6GB yang Murah Untuk Ojol? Ini 5 Rekomendasi Paling Terjangkau",
+    "en": "Apakah Ada HP RAM 6GB yang Murah Untuk Ojol? Ini 5 Rekomendasi Paling Terjangkau"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suara.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN2JOM2hfMVlFT3N4VDA2bWVLZHpVUThLdmdycFcwQ3p5Y1R3M0plWWlwdU5XbWlTV3RIdGZYRUhhZVNLM3ViOXY3ZWp6Qy1mR1VTa3pZSDBKRzVaZXJldG9ia3o4Z2xjcWtJdnRBUnJFYzFXYWJvVUNvYV8zNE1RdVFVeFRYR2ZPTUpKNGFfa3NrdEZ0YTlJRFA4SlJEMGRYa3JRVWx3NFRJX19GaWFEbXE5SnhjYVlteW5qMURPRTFVQ1XSAcMBQVVfeXFMT05HdjBDOHB1b0tid0tLM0dMdjNrTTJvS2tJRG1nRGRiLTdMOWxYWHM2U3lrbjN0X2Z0NWZHX0M3QUNjYkcwLTA3N293ZVdKS216czFJclZRMks4My0xLTcxTk9xRS16MUhfUGtYVndjOFFTWjJwNV9GdHZWQ1RDZ1FheEszSEMyam92NkpoTGp4MDZ6dGJqOS1OMmpWNHZQMGI5QjB2TWZiYUduSmFDczlXNGFtU0duZ09nSmVrWjBzN1VR?oc=5"
    }
   },
   {
@@ -191,23 +293,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-01T08:08:05Z",
-   "media": 1,
-   "judul": {
-    "id": "Bacadnas Lebihi Target Bentuk 56 Ribu Komcad, 2027 Sasar Ojol",
-    "en": "Bacadnas Lebihi Target Bentuk 56 Ribu Komcad, 2027 Sasar Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "republika.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUk9JdElJU3d5cVVPUklLWmo5MWVRRXdLT282ODlnTGxRUENPb2dYZndQZXduN0htU3VMc2tZaXdEM2s1aTVTYlBpN184R1pZbzVoTVd1bUFGdUVHNVdyUFQ2Wmc5M0lINzdaRXJxOEJLM3BxSzQyZEZCV1RoODVaTjFLZ2RINDVoVVVhRE1qTFZseVAyR2dXVDMyNTBOVEY3dnhRNmZrRk1Fdw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-01T07:20:12Z",
    "media": 1,
    "judul": {
@@ -225,23 +310,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-01T07:11:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Kemhan Perluas Rekrutmen Komcad 2027: Sasar Ojol, Petani hingga Nelayan",
-    "en": "Kemhan Perluas Rekrutmen Komcad 2027: Sasar Ojol, Petani hingga Nelayan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "kumparan",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUpaNXVyNTUydFFiY3ZmQmpVRUdKaXlEZXZ5SGJvbDNxUnlBN1h4STJHQ2dITV96U1JZdmhaZmd3VG1sM2VKNDdER2JiV3BnTUlfZUhDOEl4WDdXcE9UUWhGakJzVk1peTBwM0NXYkxSOHRjaVBuWEFxSTY5Qmd2aFh5T0ZKQXhFZFE1aFlsVlVkY0ZHYkoyY1Bjczg4NWJ2bHpGOFdiSG83MmRsaklnbURscjdEQdIBvgFBVV95cUxNeW5iN0poNTRCOTlpWldRZmwtYTJMSGZxYjJsamJaQ1Q3X3UtV0dIWlp0VW9yZllQM0dwenlySVRLRWtkS0V2OU5MeGJYLUxWRWR1TXBjWGNCODZMWVk2RTZUMmZhNzU1RG5xaXg0Qkxib3gyOFdRaEZTUGdOOUdNRHhuYTFtR0VQd0hudldyWTBjbkFLS0FGaWRsSVpuTFdxMFJOaXNOekRyTFJGdk9iZzlqWUN0c21vaDNNeTdR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-01T06:50:00Z",
    "media": 1,
    "judul": {
@@ -255,40 +323,6 @@
    "sumber": {
     "nama": "Tirto.id",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXVRbmNLR1FHNlhRSjBycUtsZHgtUHFtVDhHUktnSUNKWklzWVc4eE55UXQ0LWNNMERoNGgyRFAzS3NvN2ZpMVF0dUZERGw0WWN6eFRyS3hGR2l5cmFEX3dYQmtpeWxCTWRLMmItMG1Qa2tnWnNnc3pySjR0VHB2TXpvUE1CYXdzeHc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-30T15:55:55Z",
-   "media": 4,
-   "judul": {
-    "id": "Kementerian UMKM Uji Publik Aturan Kemitraan Ojol Pekan Depan",
-    "en": "Kementerian UMKM Uji Publik Aturan Kemitraan Ojol Pekan Depan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "شبكة تواصل الإخبارية",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03MHVJeDVCLUJ5Q3VINXBRSnBEMmlERFpoVTZCVmpsUC1BbEFkZUYtSGVKS0FvVzg3d2FxZnM5aTdaYjY1Q1dSREN4bTBWcG42b0pJ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T06:02:30Z",
-   "media": 1,
-   "judul": {
-    "id": "Mau sampai kapan nasib ojol dan ‘freelancer’ terkatung-katung?",
-    "en": "Mau sampai kapan nasib ojol dan ‘freelancer’ terkatung-katung?"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "The Conversation",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0J1TUZ6X0NMN1lVNHY4eExKOW40dzF1WnpWOThKd3FFV2NvQ3lyTnAwTERjYkwwVndZcF82dmF2bkpEOU1JdlNuQ3o2WlhUT1N2eVNJVHVhalJndC03SDNrS0YwQ09jb3lSQXpmUEZFZW1INThPcTdVTFZyWlhsc1hkVkEwVkVPazFsUUZoU0NqOEJOU294cVBR?oc=5"
    }
   }
  ]
