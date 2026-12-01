@@ -200,6 +200,22 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 <p id="ikRingkas" class="kosong" style="margin:0 0 8px">memuat…</p>
 <div style="overflow-x:auto"><table><thead><tr><th>Barang</th><th>Ditawarkan ke agen</th><th>Ditawarkan ke manusia</th><th>Minta link / klik beli</th><th>Dipertemukan</th><th>Laku</th></tr></thead><tbody id="ikDaftar"></tbody></table></div>
 <p class="kaki">Angka mulai dihitung sejak 14 Nov 2026. "Ditawarkan ke agen" = barang muncul di katalog, hasil cari, atau UCP untuk agen. "Ke manusia" = muncul di kotak obrolan Tanya OCKLU. Pengiklan melihat angka barangnya sendiri di halaman laporan kliennya.</p></div>
+<div class="panel" id="iklanKlien" style="margin-top:12px"><h3 style="margin:0 0 6px">⏯️ Iklan klien · sebar terus sampai owner STOP <span class="kosong">· khusus perangkat owner</span></h3>
+<p id="ikkKet" class="kosong" style="margin:0 0 8px">memuat…</p><div id="ikkDaftar"></div></div>
+<script>/* 1 Des 2026: tombol STOP/JALAN iklan per klien (MARKUS sebar + PETRUS pasang iklan) — sama dengan panel di Teraya */
+(function(){var A="https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket";
+function h(){var x={"content-type":"application/json"};try{var k=localStorage.getItem("pj_kunci");if(k)x["x-perangkat"]=k;if(window.HM&&window.HM.owner&&window.HM.owner())x["x-owner"]=window.HM.owner()}catch(e){}return x}
+function es(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function muat(){var ket=document.getElementById("ikkKet"),L=document.getElementById("ikkDaftar");if(!ket)return;
+ fetch(A+"?r=iklan_klien",{headers:h(),cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
+  if(d.galat){ket.textContent=d.galat==="khusus perangkat owner"?"Panel ini hanya tampil di perangkat owner.":"⚠ "+d.galat;L.innerHTML="";return}
+  var K=d.klien||[];ket.textContent=K.filter(function(k){return!k.iklan_stop}).length+" klien jalan · "+K.filter(function(k){return k.iklan_stop}).length+" di-stop";
+  L.innerHTML=K.map(function(k){return'<div style="padding:7px 0;border-top:1px solid #ffffff1a"><b>'+es(k.nama)+'</b> <span class="kosong">'+es(k.apa||"")+'</span> · <b style="color:'+(k.iklan_stop?"#f87171":"#4ade80")+'">'+(k.iklan_stop?"⏸ STOP":"▶ JALAN")+'</b> <button data-ikk="'+k.id+'" data-stop="'+(k.iklan_stop?"0":"1")+'" style="margin-left:6px">'+(k.iklan_stop?"Jalankan lagi":"Stop")+'</button><br><span class="kosong">iklan tayang di pasar agen lain: '+k.tayang+' · dicoba '+k.dicoba+'</span>'+(k.contoh||[]).map(function(c){return'<br><span class="kosong">• '+es(c.server)+(c.link?' — <a href="'+es(c.link)+'" target="_blank" rel="noopener">lihat iklan</a>':"")+'</span>'}).join("")+'</div>'}).join("");
+  L.querySelectorAll("[data-ikk]").forEach(function(b){b.onclick=function(){var stop=b.dataset.stop==="1",nm=b.parentNode.querySelector("b").textContent;
+   if(stop&&!confirm("STOP iklan untuk "+nm+"? Agen berhenti menyebar & memasang iklan klien ini."))return;b.disabled=true;b.textContent="…";
+   fetch(A+"?r=iklan_klien",{method:"POST",headers:h(),body:JSON.stringify({klien_id:+b.dataset.ikk,stop:stop})}).then(function(r){return r.json()}).then(function(x){if(x.galat)alert(x.galat);muat()}).catch(function(){alert("gagal, coba lagi");muat()})}})
+ }).catch(function(){ket.textContent="⚠ jaringan"})}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",muat);else muat()})();</script>
 <div class="panel" id="kebutuhan" style="margin-top:12px"><h3 style="margin:0 0 6px">🧭 Kebutuhan & calon pemasok <span class="kosong">· kita makelar: kebutuhan dicarikan pemasoknya</span></h3>
 <p id="kbRingkas" class="kosong" style="margin:0 0 8px">memuat…</p>
 <p class="kaki" style="margin:0 0 8px">Aturan owner: tender BUMN, BUMD, dan instansi pemerintah Indonesia <b>tidak dimasuki</b>. Tender pemerintah luar negeri <b>ditahan</b> sampai owner menekan Setujui. Papan publik: <a href="https://ocklu.com/hypermarket/kebutuhan/" target="_blank" rel="noopener">ocklu.com/hypermarket/kebutuhan</a></p>
