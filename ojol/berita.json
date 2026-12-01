@@ -1,11 +1,11 @@
 {
- "w": "2026-12-01T23:20:37Z",
+ "w": "2026-12-01T23:31:59Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
    "waktu": "2026-12-01T18:30:54Z",
-   "media": 8,
+   "media": 9,
    "judul": {
     "id": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan",
     "en": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan"
@@ -55,6 +55,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-01T22:46:13Z",
+   "media": 1,
+   "judul": {
+    "id": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap",
+    "en": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "ANTARA News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR19YUFVpUzdCSmpzSVFsSElhaWJHT3Z6WFRETGhLUEJrbGw0Wnpsc2pCU1NtT1NzbVBQaWVMaXl0cUw1MUVTRjNWNTdETXRwQ1Fma0U0RW9oY1hvWUNSWkpUbVJ1UXhvUXVkOTEzOGItRXpuZjRLUTFWNzgwRGF4RTZPaF9ZaklKTWt6QkVOU2k2ZkZIZWk2TGxWNndDbExvYktyc3EtdWdFSHR60gGyAUFVX3lxTFBwUlBWVUJFcEFpZkJfOFBxcHQzSGxoLVN3X1JHSnlKenl5UEZ2MUQxaWplc2hEY0lZNmtNWnp1ZzJ1QUhtWFctTlJraC0tZ01oMnFoYmNSZHJsejkyeWF3ZnV3aDQtVzAyOXNBckxBN3paYzc1MmR0WkdHM3R6OXVVSkY0RFduaW9sTVh0V3BCaXZjdThERmpBTW81em5BV2hPMVltOGZQb1ZDdEl6VWVkWXc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-01T15:20:58Z",
    "media": 2,
    "judul": {
@@ -68,6 +85,23 @@
    "sumber": {
     "nama": "Wartakotalive.com",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFRORlUtUFlPbllWZW5mdzZ5a3pwOHpyc0xlRWpMZ1NsZ3NubWZsTVBmVjhhaVVnQWtESHJaS1hpdFZWZ3QtRl9vbnNaaWpXTDkzaS1Cem5WSGVVTXpReW9EM1dMMDYtUzFKZ1FldkZlNjcxZ0ZqNFVWUHl6V1c5cGlSRTR6MHNoVl9xSW5HckNXNWhIN3RBYkw4RGNEd3BKLUZYMkM5bjBrNmx5MV9namFJaEFSdGM4V2Y2NTVROHJGelNZRnZhai1n?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T14:39:04Z",
+   "media": 2,
+   "judul": {
+    "id": "Peringati Satu Tahun Rumah Sehat BAZNAS, Puluhan Warga dan Ojol NOC Ikuti Cek Kesehatan Gratis",
+    "en": "Peringati Satu Tahun Rumah Sehat BAZNAS, Puluhan Warga dan Ojol NOC Ikuti Cek Kesehatan Gratis"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Swara Pendidikan",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcEJ0ancwUVJrc3c3WWs2UkxzdnZObmtaaUhLQlpQTjVNa2F4TWltek9IaDhGOFJVUHVCbmZSdmFRbzdCZjFwNzZMaWRpRWNBNGlWUkx6aWFNa29pS3ZDSmlWT2dOUlFCV19iSEFhY1FTSUdRemJtYUtSM0NyLWJVRnlqMUNqZTVmUlE3ZzVodl83U0JOdDZVOTkya24wYXloQ3ZfR3dycjYwWEtfaVE5d0U0dGpPRWwtQ2dVTklYUDJLbTRoYW5Dcjd1VVZmVzQ?oc=5"
    }
   },
   {
@@ -106,6 +140,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-01T19:46:59Z",
+   "media": 1,
+   "judul": {
+    "id": "5 HP RAM 6 GB untuk Ojol dengan Harga Mulai Rp1.245.000 dan Baterai Besar",
+    "en": "5 HP RAM 6 GB untuk Ojol dengan Harga Mulai Rp1.245.000 dan Baterai Besar"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "gadget.qoo10.co.id",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZ3RfS1hmN2FvbHFwb2J1dVhJX2tWSDAzOFF5RXZVV2dRQnB0Y0JsOFNFbjl5LUhoMnVnemgybTl4M1BQemhrblh5UEFBdEloOW1pYVZVV1ZYZDRodW5QeDZHT2tvckNtVVNkSXhFcm9qdERP?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-01T17:37:24Z",
    "media": 1,
    "judul": {
@@ -140,6 +191,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-01T17:23:16Z",
+   "media": 1,
+   "judul": {
+    "id": "Dari Ranjang Rumah Sakit, Akbar Supratman Menyapa 500 Ojol Palu Lewat Video Call",
+    "en": "Dari Ranjang Rumah Sakit, Akbar Supratman Menyapa 500 Ojol Palu Lewat Video Call"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kaidah.ID",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWZpSUt0V1JoNHBXYlAzaTdMSmRsalpWajdlbW9tZjhWbFBKSDZ1THN5eWJNd0Y3dWMxN0Y4bE1ZS1RXT3RNNmRRazh0ZjBXVXFoNlI2VVBCSWJzWkNveG1qMlR5M0Z6RE5xWFlNclRDdjAwcUN2VldXTW1kXzN0WHlwZ2pSbHF1SkNJTDdYMGpLaWo3cjZJSjRDcG1uaE45OF9LWVg0NEhrS2hMejFiNVdoZVZoWmg0OVE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-01T17:13:38Z",
    "media": 1,
    "judul": {
@@ -153,23 +221,6 @@
    "sumber": {
     "nama": "Radarnonstop.co",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQW9aV3dBaEVYaHEzZ1M0Z05qaXdGYUdBTkNEd0daZV9kNC1aaHIyQTgxRElZY082OVUzaFNzLXczdll6RTRGbFlpQ0YtbWNUWWs1b2hvWlFMVmhQb25Ka0Y3UklkbTFGMEcxOWVSWnNoNWtjTmZNS3lBRUZDdHY2Xy1uMVNWRDh4MW9aMXRpc0RScHU5bnVIdGRwdGp5eUp4LXBxMjlR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T16:56:23Z",
-   "media": 1,
-   "judul": {
-    "id": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap",
-    "en": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "ANTARA News",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlljc05fZEE2Y2tDR01vQ1p6ZGJXaVFPajFwSWFHdXMxOGlLZjJYLTBTVG5ldVd2WGVlLWM4QjVIZW9ybkcwampXZ01sbzc5TEtGSXo3X0VSeG9Xb296bEpOM0dWaGRReWN1ZUJ4ZXZiLXplRm1ITnBYOTEwRlMtVmhjQ3B0Z18yQzJtMkFUSE5PMzlJektoNDVyOWJuN08wY2FSRU03YnhkdG5pclBn0gGyAUFVX3lxTE54SmRfZVRVWnFjLU1yQ2ZUMkZFemlRZ0ZiNE55NWs0ZGYzY2FoNUxMUmJiaENJZ0FuU3RfLWlWWktoekUyR1k3MWZIRUtrakNDc1pwWEhYQUxpUTFHZkY3SnFwallKQUp6UFd2UDRFYWQyWERnbXROTVJDS3RvemEzTGdaamxiamVyOXktb3dOYkVrRDFZaFdtdHpiYzJzTDB0bXl0cEcyam5felNLQ1N3N0E?oc=5"
    }
   },
   {
@@ -276,23 +327,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-01T14:39:04Z",
-   "media": 1,
-   "judul": {
-    "id": "Peringati HUT Pertama Rumah Sehat BAZNAS, 55 Warga dan Pengemudi Ojol Ikuti Pemeriksaan Kesehatan Gratis",
-    "en": "Peringati HUT Pertama Rumah Sehat BAZNAS, 55 Warga dan Pengemudi Ojol Ikuti Pemeriksaan Kesehatan Gratis"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Swara Pendidikan",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcEJ0ancwUVJrc3c3WWs2UkxzdnZObmtaaUhLQlpQTjVNa2F4TWltek9IaDhGOFJVUHVCbmZSdmFRbzdCZjFwNzZMaWRpRWNBNGlWUkx6aWFNa29pS3ZDSmlWT2dOUlFCV19iSEFhY1FTSUdRemJtYUtSM0NyLWJVRnlqMUNqZTVmUlE3ZzVodl83U0JOdDZVOTkya24wYXloQ3ZfR3dycjYwWEtfaVE5d0U0dGpPRWwtQ2dVTklYUDJLbTRoYW5Dcjd1VVZmVzQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-01T14:28:41Z",
    "media": 1,
    "judul": {
@@ -340,23 +374,6 @@
    "sumber": {
     "nama": "Tribunnews.com",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlk3TlZITzlCamhtM3h6bGdGYW1SeXNvYmJqcUZ3ZlhLS19OakxZYTBBamdDcjFaV1dlRzQxQzBUal85NzlEVWdtanN0Nl8yWG1zYS1FcTZNTzJ2b21ONGxINHQxb2ZpaHVYZHd3SmZEZHlTa29iaFBrSnh6N2RSZ1pkSDU4RXRmOWFQUGh1Y2NKQkNDU19YdzlKUG5kVk1mRDEwUDFOOV9nclQ2LUwwYg?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T13:58:28Z",
-   "media": 1,
-   "judul": {
-    "id": "Hanoi menguraikan serangkaian solusi untuk pencegahan dan pengendalian banjir, serta adaptasi terhadap perubahan iklim.",
-    "en": "Hanoi menguraikan serangkaian solusi untuk pencegahan dan pengendalian banjir, serta adaptasi terhadap perubahan iklim."
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Vietnam.vn",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1BUUU5VdTV6RG5WLWJib0NjUkRzcG84LUJvOWFkWVV5SFlkd2xtV2dKaDZRYmQ2UzFCeXdjNFNZaFZMWl83WHVRcjE3SFl1WWV0OVR2Zmx2Y3FTZmQ5UkFIbEoxR2dzaUc0dVVsbHh5Zm9MWkswOWdtd2NkT0paQldkYW1QRUhzeGZHMDdxWllhcF9Ycnd2OHRjeHlfT1BQeFVDbXp3?oc=5"
    }
   }
  ]
