@@ -1,5 +1,5 @@
 {
- "w": "2026-12-01T14:48:28Z",
+ "w": "2026-12-01T15:52:18Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -38,6 +38,40 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-01T14:11:46Z",
+   "media": 2,
+   "judul": {
+    "id": "Geger Puluhan Driver Ojol Jadi Korban Orderan Fiktif di Cilacap",
+    "en": "Geger Puluhan Driver Ojol Jadi Korban Orderan Fiktif di Cilacap"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "bsinews.id",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yeDhhVTJzSHF2aXJpVnBaTFZBUElCQ1BmR2JzckRjRjlxWHJ5YXlpRk8tNkYzTF9kMXRxdEl2VHJINFBqT3FCcTdDQnRMTnRtM0pDNTJWVVROREhVZHA2WnNra0FMdW1mOGc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T14:10:26Z",
+   "media": 2,
+   "judul": {
+    "id": "Polantas Menyapa, Satlantas Polres Majalengka Ajak Pengemudi Ojol Jadi Pelopor Keselamatan Berlalu Lintas",
+    "en": "Polantas Menyapa, Satlantas Polres Majalengka Ajak Pengemudi Ojol Jadi Pelopor Keselamatan Berlalu Lintas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "jurnalpolisi.co.id",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnJPSklzQnBSS3QxbmNtOFlzTlBZS2FyZC04NGkxT01CTE5mMVA5RVZiSDIyaVNwN3RndFRpUmtQaDJOcWQ2Tjg1UlFsSUM3cVdBYVJ0Qk9hcFE2OTQ1ZTlORTU1cGVQaXM4MG1iMUVPNlZSUlRwOFVGaHJhMm1hVjFQd0VBam52TDAybEJSVU9WME1raFg2cWdHTmRSb3p5bVk2aEQwdEdwc0JHbDViRFMwSVNZb3FqQ2VBTUxtQ1NPREFRN21aLXNmcng?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-01T11:30:50Z",
    "media": 2,
    "judul": {
@@ -51,6 +85,57 @@
    "sumber": {
     "nama": "Infokini.id",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjJya3ZZMFdnNU1GSW5xUE9mbmZtek5fVWRyWXZndlNKX2V3MDBCLVU3VzdabXhjeE82dkhQLXFqLVRIOWxOeEpIZnQzRGRzVVdZTVFaMkZhajRLRFZqeXRBOVNtd0JOb0VEaFkzNEdHVjFFVFlmYW03UzhoS1h4VUF1aGFMMm9FRFZRNEJfeENfQ29jT3pQZnBIcHhrS0QtNmZ0Q2tLOVk?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T04:43:01Z",
+   "media": 3,
+   "judul": {
+    "id": "Sah! Harga Resmi BBM di SPBU Pertamina, Shell & BP per 1 Desember 2026",
+    "en": "Sah! Harga Resmi BBM di SPBU Pertamina, Shell & BP per 1 Desember 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikFinance",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZmpBSHg3SkJOU0pnNmJhTkRESUtpZ29oeENIYWZjelhHMmpCdEpXNlQzWDZ3VjNla0puX3VGWDgzT29ZR1dSNERNN19qSTBYQllJUzFiVzdlanJPLUo5cXhoa0dialhHNmoxV0dHQnFSWXJULW5wN0Rfblk1dGtaODVxUW1YMW5qbkpmMWJZY2hjTTRlVm5LSNIBngFBVV95cUxPeEMzMEFiMTEyODdQTm0xS0x5b25DWUI3OGRnUUV3OElnQ1FZYzFYX290ZmhhbzlqUjdTeUNSeTRvUVYtVDdQWFBoSS04NUNVQ19YNU9tV3dEeDR1RTloZXdwSzdhZnhuWmthVzZiUEtzNjlXU2xZZ2prbXV4QmoxLW5CSFRTUjV1Zmo3YWpRRUo2YkZ4aU1GSWxHWVRtZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T15:00:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Gasak Sepeda Motor Ojol di Jakarta Barat, 2 Pencuri Ditangkap Polisi",
+    "en": "Gasak Sepeda Motor Ojol di Jakarta Barat, 2 Pencuri Ditangkap Polisi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "JPNN.com Jakarta",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWE0bU9ocUkyYkJxbE9iamNRb2k4ZWhDdGVMOHFfRlhyUGJuNWxtTGJPMHVjVDcxRXNTcEFpSTAtOThRbWRBVGdmMnpFVS16OXZVbm1INXB3Ynllc2VkdHRxRG84Q1U2QmNTVm00M2RmYVBYS25kZmtCSm1qTS02R0hCenkzM29YUl9MVm5yNXY5aTc3cGZxems3LXRmaXVVaGhPNjg5NE9EUQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T14:39:04Z",
+   "media": 1,
+   "judul": {
+    "id": "Peringati HUT Pertama Rumah Sehat BAZNAS, 55 Warga dan Pengemudi Ojol Ikuti Pemeriksaan Kesehatan Gratis",
+    "en": "Peringati HUT Pertama Rumah Sehat BAZNAS, 55 Warga dan Pengemudi Ojol Ikuti Pemeriksaan Kesehatan Gratis"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Swara Pendidikan",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcEJ0ancwUVJrc3c3WWs2UkxzdnZObmtaaUhLQlpQTjVNa2F4TWltek9IaDhGOFJVUHVCbmZSdmFRbzdCZjFwNzZMaWRpRWNBNGlWUkx6aWFNa29pS3ZDSmlWT2dOUlFCV19iSEFhY1FTSUdRemJtYUtSM0NyLWJVRnlqMUNqZTVmUlE3ZzVodl83U0JOdDZVOTkya24wYXloQ3ZfR3dycjYwWEtfaVE5d0U0dGpPRWwtQ2dVTklYUDJLbTRoYW5Dcjd1VVZmVzQ?oc=5"
    }
   },
   {
@@ -85,23 +170,6 @@
    "sumber": {
     "nama": "Vietnam.vn",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1BUUU5VdTV6RG5WLWJib0NjUkRzcG84LUJvOWFkWVV5SFlkd2xtV2dKaDZRYmQ2UzFCeXdjNFNZaFZMWl83WHVRcjE3SFl1WWV0OVR2Zmx2Y3FTZmQ5UkFIbEoxR2dzaUc0dVVsbHh5Zm9MWkswOWdtd2NkT0paQldkYW1QRUhzeGZHMDdxWllhcF9Ycnd2OHRjeHlfT1BQeFVDbXp3?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T12:30:05Z",
-   "media": 1,
-   "judul": {
-    "id": "Polantas Menyapa, Satlantas Polres Majalengka Ajak Pengemudi Ojol Jadi Pelopor Keselamatan Berlalu Lintas",
-    "en": "Polantas Menyapa, Satlantas Polres Majalengka Ajak Pengemudi Ojol Jadi Pelopor Keselamatan Berlalu Lintas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "zonakabar.com",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORUt5UlU1cEluS3NzUV9ZNGEtSHFzSHFYczVwNVhHVTAxZ1RFOVViNkljSjg5aVY3d0FHNFB0VDlJdDVnQzlrcmNOaDItVENoQVBVVWZjM2sxaXpJRVJUSDdKRWxjaDlkdzJQSVVIZHIweVo2b2RXUHNwMXpMSTVOQ194OHVaVWotN0MtUkQwV3ctTGlCOUlZbzdITVJwS0xYdWNGZnpfcUgydktfQThSQ0xpWGhObGpRNTFmSHNkdlI4eHBDVHc?oc=5"
    }
   },
   {
@@ -170,74 +238,6 @@
    "sumber": {
     "nama": "TINTAHIJAU.com",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFVuc1IyQkU3Nl85S2sySFAxcDR4djlXelJXSnFVZkVPUzZia0JXNTVOdzBXRFUwQnNHM1VjT2U1MDNKaFpqWkRoc2xiVWh0UEdYQnYwQmtVeGVSOUFmeFRiNGIzSXVhWVRBWU5Cdkw1V09PV0ZOVmRLenpJTUNJdHhWbTI5a210a2dIQWZBb3ZIR3BncHBsMk9fZ3R2NXE2eVJpRktxbkE3STZ3Qk5adFhHOC1OSURt?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T10:51:06Z",
-   "media": 1,
-   "judul": {
-    "id": "Pindah Tugas, Puluhan Ojol Antar Kapolres Purwakarta",
-    "en": "Pindah Tugas, Puluhan Ojol Antar Kapolres Purwakarta"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "tvberita.co.id",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1NCTzhnNHl6cFpBZy1heVRBamxvMmVxSHNNYk8tOGVCd2k0ZlV6TlFXbkdlaUx2MklWTmF2d2podFY1c0RDc1Zwc3ppeUNhZGhiVHF2R3lsWGJOWGp3cVdWVmZPS1ZLWjZiSFRqSHZUMF9HbXhkNmNzMUhMTzgxUlR0Unc5TVdfalRNUg?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T10:39:50Z",
-   "media": 1,
-   "judul": {
-    "id": "5 HP RAM 6 GB Pilihan untuk Menunjang Kerja Driver Ojol",
-    "en": "5 HP RAM 6 GB Pilihan untuk Menunjang Kerja Driver Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "www.suaralandak.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GX0ZwSVllbktzQlRHSjNOV1hjTHY2MkN6M2dLTENJcjlpTEl6NEVtRHJsSXNteVRiVzBXOGtJUENnSDEyUkFSeGVCVHBLOEI3cl9VTDg5WHZPOE9obVlVbnVR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T10:35:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Apakah Ada HP RAM 6GB yang Murah Untuk Ojol? Ini 5 Rekomendasi Paling Terjangkau",
-    "en": "Apakah Ada HP RAM 6GB yang Murah Untuk Ojol? Ini 5 Rekomendasi Paling Terjangkau"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Suara.com",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN2JOM2hfMVlFT3N4VDA2bWVLZHpVUThLdmdycFcwQ3p5Y1R3M0plWWlwdU5XbWlTV3RIdGZYRUhhZVNLM3ViOXY3ZWp6Qy1mR1VTa3pZSDBKRzVaZXJldG9ia3o4Z2xjcWtJdnRBUnJFYzFXYWJvVUNvYV8zNE1RdVFVeFRYR2ZPTUpKNGFfa3NrdEZ0YTlJRFA4SlJEMGRYa3JRVWx3NFRJX19GaWFEbXE5SnhjYVlteW5qMURPRTFVQ1XSAcMBQVVfeXFMT05HdjBDOHB1b0tid0tLM0dMdjNrTTJvS2tJRG1nRGRiLTdMOWxYWHM2U3lrbjN0X2Z0NWZHX0M3QUNjYkcwLTA3N293ZVdKS216czFJclZRMks4My0xLTcxTk9xRS16MUhfUGtYVndjOFFTWjJwNV9GdHZWQ1RDZ1FheEszSEMyam92NkpoTGp4MDZ6dGJqOS1OMmpWNHZQMGI5QjB2TWZiYUduSmFDczlXNGFtU0duZ09nSmVrWjBzN1VR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T10:32:20Z",
-   "media": 1,
-   "judul": {
-    "id": "Menerangi Harapan: Dari berjualan kentang dan bekerja sebagai pengemudi ojek online hingga kuliah, inilah kisah-kisah anak muda yang gigih.",
-    "en": "Menerangi Harapan: Dari berjualan kentang dan bekerja sebagai pengemudi ojek online hingga kuliah, inilah kisah-kisah anak muda yang gigih."
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Vietnam.vn",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGlYVmFXSkJVMGdrU2M5OGVvVU9RbXg1NVl1aHN1RjdiSXNwS3VTYWJGeEpjakUxVVYwRk1keW42RGlCTlpZZkpWZUhDMEpKbXFndDE0MFpjY243S1NOV3JFQnVlaGJqaXVWRzFwRkVGb3ozallxWFo5Nm1GSUI2QnozZklScGtBdFB3N25nSnhJcTNRVkVnOFByUTlRSXRleGVrcVFQQ2ViX2lMN2ZmZnprMWF4ZkgzbUtyMkI2blhXdw?oc=5"
    }
   }
  ]
