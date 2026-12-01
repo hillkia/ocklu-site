@@ -1,22 +1,22 @@
 {
- "w": "2026-12-01T12:42:27Z",
+ "w": "2026-12-01T13:44:54Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
-   "waktu": "2026-12-01T09:44:00Z",
-   "media": 5,
+   "waktu": "2026-12-01T10:52:00Z",
+   "media": 7,
    "judul": {
-    "id": "Beri Dukungan Moril, Kapolda Metro Jenguk Ojol Korban Kecelakaan di Jaksel",
-    "en": "Beri Dukungan Moril, Kapolda Metro Jenguk Ojol Korban Kecelakaan di Jaksel"
+    "id": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan",
+    "en": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Gakorpan News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWhoMFdpaXQtQ3FBekpReUtlN0UxZ3VaclBPbFFPVElaVXNHLW9qVnBSOGFTeHZOUm9La1M3SFRDUFlZbXhHU0M1R2hyYVAxMnFLWUdWcUNmR0tGWWJDTzJCaWpCVFlvYzU0THh6U0tiSjhDWkk2Ti1IQk9YOVVIelJ5bzVfOFA4YVZzcGhxbjVwdw?oc=5"
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2ZfOVJ6U2lXajJPc25XTXJPWm51MDdpOG1wWmxoem9oMHJ6VUg5UXZOemJZSFJIZklOXzhndVBNWkVEVWF6Q2dHb2QtQVp6TDIwekFQclNPSWdKZlZONWhiYTdvci1ObWN5X01XYURWdzJoN293YlZ1dHhJc01SNWZ3Z1FwQ3lveW1JQXN1WERhUGxLdEFWcnl2dmRoYTloMkFnVDBKOWgwX01mZm84WTNOQzhQRnM?oc=5"
    }
   },
   {
@@ -68,6 +68,57 @@
    "sumber": {
     "nama": "Indonesiadefense.com",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlVLZE5XQm5ldng3a2xwbFhvZVY0VXlNU3Q0d0l5UzVTMEJBRXVGMGkyai1TZkdfaDJ1cG4xUXpFOVNtQV81cHlkcVltOFg5bl9VY3hyYm9ERkRiZWdRQjNnY2t3cHF6MnYzc25wUXBzNWpTd1pRbDV1WUdaREI2aXhmUkFHSVh3S1l5dHc5d2dfeEF0RWlGRTFUdXNjRWVlM1FF?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T12:30:05Z",
+   "media": 1,
+   "judul": {
+    "id": "Polantas Menyapa, Satlantas Polres Majalengka Ajak Pengemudi Ojol Jadi Pelopor Keselamatan Berlalu Lintas",
+    "en": "Polantas Menyapa, Satlantas Polres Majalengka Ajak Pengemudi Ojol Jadi Pelopor Keselamatan Berlalu Lintas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "zonakabar.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORUt5UlU1cEluS3NzUV9ZNGEtSHFzSHFYczVwNVhHVTAxZ1RFOVViNkljSjg5aVY3d0FHNFB0VDlJdDVnQzlrcmNOaDItVENoQVBVVWZjM2sxaXpJRVJUSDdKRWxjaDlkdzJQSVVIZHIweVo2b2RXUHNwMXpMSTVOQ194OHVaVWotN0MtUkQwV3ctTGlCOUlZbzdITVJwS0xYdWNGZnpfcUgydktfQThSQ0xpWGhObGpRNTFmSHNkdlI4eHBDVHc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T12:02:46Z",
+   "media": 1,
+   "judul": {
+    "id": "Motor Listrik untuk Ojol dan Kurir, Benarkah Lebih Menguntungkan daripada Motor Bensin?",
+    "en": "Motor Listrik untuk Ojol dan Kurir, Benarkah Lebih Menguntungkan daripada Motor Bensin?"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "INTRIK.ID",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG1CUGdLaUpPRFo5anpmN0pTREw0NkdwY1UzT29GWjBrWDFRNDJON0M4Y2Z5YmRwdWJEam5GUHNHMy1NR2REb2JYamxFMU1XZjQwMGYxUzFMV3pBaldMVUxrQ0h3bFFGWEl0UVhNQ2tXX29FV1FGUnFyRkFzX2dZWUdTUThacnBIekJFUHJBZzh3aW1zTzBmdG93SWNfdjlBWkNjY1JHOA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-01T11:54:56Z",
+   "media": 1,
+   "judul": {
+    "id": "Daftar Penerima Beasiswa Grab Scholar 2026 Jenjang SD hingga S1 Diumumkan, Simak Cara Cek Namanya",
+    "en": "Daftar Penerima Beasiswa Grab Scholar 2026 Jenjang SD hingga S1 Diumumkan, Simak Cara Cek Namanya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "eduinsights.id",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHltS1BKSkRhV0l4blJjMy1MSGNRSVZ0dmRfZHlkNXBOTDVSTTNWaDlKbjY1Sm93OGJyMTZkSUphemFJTzlmaWFuNW5jdEw1aE9ZYlhkMFJGRy1yYkxJbVVPdkVDT1AwSi1aOUNJLWx0aVNvQ3ozLVNaZ29RMWQ0a202S05lZjVIa2syZ2FVbUlXaF9VblVTbXpKZnV4c05KSDBQdnl4X2xXZHZSSjB1Vnl5VnJOLUpPRGgyUQ?oc=5"
    }
   },
   {
@@ -157,6 +208,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-01T10:32:20Z",
+   "media": 1,
+   "judul": {
+    "id": "Menerangi Harapan: Dari berjualan kentang dan bekerja sebagai pengemudi ojek online hingga kuliah, inilah kisah-kisah anak muda yang gigih.",
+    "en": "Menerangi Harapan: Dari berjualan kentang dan bekerja sebagai pengemudi ojek online hingga kuliah, inilah kisah-kisah anak muda yang gigih."
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGlYVmFXSkJVMGdrU2M5OGVvVU9RbXg1NVl1aHN1RjdiSXNwS3VTYWJGeEpjakUxVVYwRk1keW42RGlCTlpZZkpWZUhDMEpKbXFndDE0MFpjY243S1NOV3JFQnVlaGJqaXVWRzFwRkVGb3ozallxWFo5Nm1GSUI2QnozZklScGtBdFB3N25nSnhJcTNRVkVnOFByUTlRSXRleGVrcVFQQ2ViX2lMN2ZmZnprMWF4ZkgzbUtyMkI2blhXdw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-01T09:53:27Z",
    "media": 1,
    "judul": {
@@ -187,125 +255,6 @@
    "sumber": {
     "nama": "detik suara rakyat",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFhGYWR5OXJ1MFp3cFNiVlZtMEFoc3Qya3hVZmNIRzY2NnpjZXRmTHJPMnliY2xiZjRKTTZMQkJCSWZxdi1zR0dpbXcxWGxJcEkyYl80ZWFtMmc0LTY1MVh0RS1DTVV0Wm1KXzlEQlA1UGEtYkh5UHljYjQ4X3M1UmZCbnNSYmNiNlNGVFZrN2I0SWlFNTVvLVdaY3E0ajFlOGJ0WDVqS3lVd09PcW9uMTlocE1KZEg5ZXZfOQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T09:47:41Z",
-   "media": 1,
-   "judul": {
-    "id": "Ngamen di Pinggir Jalan, Pinkan Mambo Anti Terima Saweran dari Ojol hingga Lansia: Aku Lebih Kaya",
-    "en": "Ngamen di Pinggir Jalan, Pinkan Mambo Anti Terima Saweran dari Ojol hingga Lansia: Aku Lebih Kaya"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "TribunStyle.com",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSmFDdU9NOFZRTlNabGl2N0JOTUdCbkdDOVp6S1pOY0RQX2hEYnZGemtrRmZJeGtPUkNqNHFQSktWNzhFRldzLUVtQ0RQanpIeXowQUtRem1CRWlfWHdBSldwdm1FM0lEVkxacGNNTk1xMWpWaFFnYkprWU1nODBMR2ZNbTViQ1JlS3BaY2tDUlRVb01BaEg2ZWdjbGliRUw3UlNDaUF2cXNaNVpHM3pLSThWY094RDBwaXBTTGxjTFFLUlpON0N5dVVkSDRWaHVnM3dB?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T09:45:38Z",
-   "media": 1,
-   "judul": {
-    "id": "Hutan Gundul Perparah Banjir Kota Bima, 2.945 Jiwa Terdampak",
-    "en": "Hutan Gundul Perparah Banjir Kota Bima, 2.945 Jiwa Terdampak"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Lombok Post",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUWRHbE9WWmltbU1aM09jRTRXTmx2bTEyRk1MLWc2RnFLaXdia09YbXZGRHVNT2tyQjBSa0JhYWZBcC0yN0lJc2FKYmNEb2FMRW91Y0p3VVk3UGlFeGUxTy1pUmJyOXh6QWt6ZW9KOWVQUjRyc0w0b3dhZHBOWEdtNWp1X0JBQ1hLZF9YSjU2LUJ6SkNXcGtfT1N3YUc2aWtsUkRCU2lSdERYb01uMi1UU9IBtgFBVV95cUxQdllRSEt6Q2ROWmJ4YXkyVXl0UWo0MkpvdUdYdm8xeVJNOFRDbmc0QUY0UjRkYjdWRzhFUkpzOE9CWmlIWkNFclk2Y0tPTGZGaWhqa0ozOF9sb21CbHB3Xy1LS18wNUlhYkVaQ2w3LUpzR2EweEhVSDE5dnliV1J3MU9BaGFOYy1oY3lPaUxERkdZTHFGN0RmYU1VX1ZGQ0JsZ2kyWklXVTgwR25tMS02ZDZZekdlZw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T09:23:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Polisi Bersama Masyarakat, Kapolresta Jambi Gaet Ojol dan Opang Jadi Duta Polri untuk Jaga Kamtibmas",
-    "en": "Polisi Bersama Masyarakat, Kapolresta Jambi Gaet Ojol dan Opang Jadi Duta Polri untuk Jaga Kamtibmas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "bidikindonesianews",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdXNRSU1xWVFCby1sRnFTaThZc3R0dm5LNU9zTmtRWG9qbEQ3cGNOUE1Jd1RqM2owZ2J0V19YMkRZd20yRGJFVGdzQ1YxQlNYS1plNGI5MnZ0TXlOekZrbVhiRWd6WFJWX2xFbXRESEszbk41NnF2Q2pRVHNTQ3lJVGZoTUtJR3JELW83WjdQYXphT2FYWmhadVlsalBIWjFQLTZBQTVfdHRhZHdVTzUwblk1VlpSM2JYVjRmQmdBNE9fWXlSY2dkUk9MLTRDdw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T09:03:50Z",
-   "media": 1,
-   "judul": {
-    "id": "Kasus Korupsi Jalan Tol Terpeka Lampung, Kejati Eksekusi Uang Pengganti Kerugian Negara Rp9,22 Miliar",
-    "en": "Kasus Korupsi Jalan Tol Terpeka Lampung, Kejati Eksekusi Uang Pengganti Kerugian Negara Rp9,22 Miliar"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Lampungpro",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaG5hRkVMSG9OUDAweGJ0aUxaNkNPOUpka2ZsUlBoWF9iZnJoSjVJczFwMUJLRzlNMG5vUUh2dHN4cldCYXdFZzJjWXNNLU9nTVBpV0lKUHpHTWVGdjZxaG9HNWdVQWtjV2NZSC1kUXFVNkJ4Q3NlZl9lTTU3NDRtWUVmb2tMWjFSaVNfX1VWSUM2YmZKdFAwZExzcXR3QVh2M0xmVDBuSDVuWk1DLUJHN1ZGQnhQZVpmSGpOeUZqSWtvRmwtS2c?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T08:53:21Z",
-   "media": 1,
-   "judul": {
-    "id": "Harukan Pelepasan AKBP Indra Feri Dalimunthe di Polres Bangka, Personel hingga Ojol Ikut Mengantar",
-    "en": "Harukan Pelepasan AKBP Indra Feri Dalimunthe di Polres Bangka, Personel hingga Ojol Ikut Mengantar"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Bangkapos.com",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmlqSUNjX2s4MDVuVktpY1NBUmZBVmFsdXFjYUZnNEFvOXYySTdVaUJyX0ZzLUIyTXNTdXJoaTBBcEV0dnk4TWY4azhibkNMWlVBWUZYVzhVNXZaWGRaSkhvaVRkdlRiejZlRGljcHM4NXR1SVh1Vy02a004MkQ3elVSM3h5SDRPdWdaZFdKZVdfelBxQUJwcG9Kc1R1dzAzQTBVSnNKOGZ3OWg5ZWtvejJzUzNLRkdwejhRRDdCOWFsTkZ6LXVab0xXSVZmazh4bnJLYy1LbUU?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T02:46:15Z",
-   "media": 2,
-   "judul": {
-    "id": "AISI Perkuat Edukasi Keselamatan Berkendara di Masyarakat",
-    "en": "AISI Perkuat Edukasi Keselamatan Berkendara di Masyarakat"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Peradaban.id",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yY2xzckJuZ2dfbzNwY00yS2FrdVd1dFZxaXlZc1dSTTgwQmY0ZlpxbzIxYzhuZGpGNFMtMjZvT2lvM2xIbEZlVXJPamdGZmwxeTl1MTIwcVlsUW5vd21yWXI2Yi12U1ZKUXJrY1hlbFpGcFZU?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T08:30:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Temui Ojol dan Organda di Temanggung, Kapolda Jateng Terima Banyak Masukan",
-    "en": "Temui Ojol dan Organda di Temanggung, Kapolda Jateng Terima Banyak Masukan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Suara Merdeka",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRWRhQmVlTUlveDJjdU5QdVE5S3g2WlhUb0ZEb2xnY3ppWDZkdmpoTlVudDdXQ09KVGhQam5IX19MMUhCVGl2NVZWRzNUWEtwVUNrWFdaTllCVVVNUEduXzdOa3g2MUQtRGVSbnFzaFJyRTM0Vmh6ZW1FNHM2RUVhMVIxb1ZJcmhZWDRiTHpyQVlxc3B3ZkZfVklGSTR4MHNURGh0N1J0bVNPMDNxcHNDdWxkMWdOY2V4c3RFWjlfeENlMlE?oc=5"
    }
   }
  ]
