@@ -1,7 +1,75 @@
 {
- "w": "2026-12-02T13:21:24Z",
+ "w": "2026-12-02T13:40:19Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T08:44:24Z",
+   "media": 7,
+   "judul": {
+    "id": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027",
+    "en": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ESlZ4T0VBUU9ZRHhCWVpEQnU0S3gwYlpFUHRINUZRSEN0UDdOci14ek10SG5uaXFJQVVZUzVLZlg1bVd1TUFvSkVoM1E5V1dfUTBYTUJmTE5qckFNMHFXTFR3?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T05:36:12Z",
+   "media": 6,
+   "judul": {
+    "id": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026",
+    "en": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "cwibc.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15NDNhekZDazh1RzRCYjRqZmU4MGpKYU81cm5aSEpHd1pLRHZhTy1MUm9GV0pGUVRyeTJkeGhMeW50bG1uck5UY1lzTXJZN3RvVWdFSi1mOWlfODM1eFpuSHJBS3J2QQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T10:01:00Z",
+   "media": 4,
+   "judul": {
+    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
+    "en": "Ministry of Defense's Bacadnas Prepares Komcad Training for Motorcycle Taxi Drivers, Farmers, and Fishermen"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "NTVNews.id",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd0pBbGZJQW5UX0hudk5pUDRIMmYxZHN2Z05xd0loWnJPdS1tLWtRbkFEaVRtVXVUOXBQUUlsYncwSjJ1NTJVa1dYbE9aSnJrLUhObEVWdXZ5bXJsYWVQQlZuVGNjMHpMaWk1aDFSOHdIOTRtOWdPRW9OTWIyYzNKQlJNYmZFUE1HTjR1b3UyTjJsZEpr?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T13:18:25Z",
+   "media": 3,
+   "judul": {
+    "id": "Ojol Diduga Dikeroyok Rombongan Pengantar Jenazah di Bontang, Polisi Telusuri CCTV",
+    "en": "Motorcycle Taxi Allegedly Robbed by Funeral Procession Group in Bontang, Police Review CCTV"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Memonesia.com",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTBtZGF0NVByWDNsXzhPeXJVNmdSa0EyZVFPOHFZTmtaZHJfRWRVeWVrS2poeU9qa08xTVozVUV6dll6VS01TlRNU3ppTWQ1ODc1Z2tMVVZVb05QajNGczJyM0I2bE1WV282NDBpTml4VjZBaVJ6SlpyUEpZT3BJUHM4eC1YajYyeGFoRDl6ajYwcDhjM0tQWHBzR0pyM0laVzJz?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-01T18:30:54Z",
@@ -17,6 +85,40 @@
    "sumber": {
     "nama": "Kicaunews",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0swX0VvNk5LcWJqNnp2dDdWQWJtN2xTc2IxelIyZTRaSWVpM1dTQjBDd0pUSXk2ajc5WUlCR0FGOE44UzZsWGlCMDhXUWx2QXZPclc0UXVKN2xzdEYtMlBTT3hvQjc2WlBaWnZkTVNRV0lKc3FJWXBqYkJqbGg5bE45a2k2T1lYaTN6NDhtOHVRN1JVRGlWS1VaaGNNRS0wbVVucU01eTRBS2xweC1leXJPUG1uQWtpNVFV?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T10:12:13Z",
+   "media": 3,
+   "judul": {
+    "id": "22 Driver Ojol di Cilacap Jadi Korban Orderan Fiktif, Akun Terancam Sulit Dapat Pesanan",
+    "en": "22 Motorcycle Taxi Drivers in Cilacap Fall Victim to Fake Orders, Accounts Threatened with Difficulty Receiving Orders"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikcom",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjhzWWNZSWNKUnJ6ZGxyejluc0w3QTYtbEQ3X1pDLVNadGdpZUdlTmg0dHhNM0FzUjRfSTVtZmlTdEk2R1dsRnY2WW8zRU01SU14RU4ya0ZjMFpnZUJPUi1hX2lFWlotUmlQNTd4Y0hycUEwZkdyMllaaTdsZkZBRlY5YTRZdFNoMUJ5S29ERWtlWk02MG4yMWxucWphMzhVX1J6NDNlaHFTZWJhU3NqVVlhbVFVbkFNdHfSAb8BQVVfeXFMTUpRdjhBSS12VkJvUGRBVVY5cWM5UkVXeEUwbmUwc0NtUVU2NElwS3NqUDF2YU55Z1VTaWExcWJDcTB4V0g3UWlwaWlaZmh0WExqcFhZNndYbll4MkFpNE5uY08wZ3hROWRWM0NrR1FTV1FtN3VrR2tSNzRXN3dxQllTbWc4X29LWXYzSk1XbmhfZk5wMlJKZkhZQU54OHpwTzQ4U2lGOVZlUFZOdFp1SDVpTllTTnNiWVMzYkRqaVk?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T08:41:37Z",
+   "media": 3,
+   "judul": {
+    "id": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026",
+    "en": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "bsinews.id",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzemtiZmUyb3ZYcmc5UW5CaEM2Sy1BQWpNLV9XSUMxQzJ3UlVMWHNDR3dzNFd4WG5fM1ExTnNsdW9lYWdlc0oyRFA1LUtwNDRNSHNpd2FNYlNZY09q?oc=5"
    }
   },
   {
@@ -89,36 +191,104 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T01:35:38Z",
-   "media": 3,
+   "waktu": "2026-12-02T08:09:00Z",
+   "media": 2,
    "judul": {
-    "id": "22 Driver Ojol di Cilacap Jadi Korban Orderan Fiktif, Akun Terancam Sulit Dapat Pesanan",
-    "en": "22 Motorcycle Taxi Drivers in Cilacap Fall Victim to Fake Orders, Accounts Threatened with Difficulty Receiving Orders"
+    "id": "Janda Dua Anak Jadi Ojol, Servis Gratis Dinsos Kota Jambi Bikin Uang Belanjanya Terselamatkan",
+    "en": "Janda Dua Anak Jadi Ojol, Servis Gratis Dinsos Kota Jambi Bikin Uang Belanjanya Terselamatkan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Tribunjateng.com",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnVzX1NkOUVWWFl1TXlDZUlHamhGWW93N0s3bVFFUzMydnhvZzZJVVpvWVZyaWxqMTZEQV9PRm1ENUlVVlByZEY0TmNUSzZUbzVCb1dFektPaHhORGFtd21PVUxzOHdMRllJOTZoR29lZ1NCR3lXX3MzTU1ETG5QUDBqVUgwSnBCYllENk9aa3FCRWFIdktsQklfUVpFM2JVMUN1Nk5COGFUSWxzUUU1b2VYZ1NicnJHNlU2cXZ3Ry1VcWtnblJSWkpQYjRwR2ZNTkE?oc=5"
+    "nama": "Jambi Ekspres",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNUswZmhXQjZ1V3RtclU3TkpCeGdEYWF1eG85OHVET0ZiU280U1c0TFZ1UWhwYllDQVo1V0RQT3pCQldKSXc4ZlJFZE1GUnFOR2NtNHU4LVFVVFlkS19qMGNFdkl4Mm1iOTNwcjJ0dmM1VU1kSVE4UlRETVNSTlhBUXR5T2hTc2JoZDIweDdsVG1vRTcwYkgzTC1Ra00wU3Y2bERzMWhNb2U3STZySjNpYk90YkN3c29qWWRDSGRFMU84SjNBWWpyQXNLZENHNXg4aFhvamRhNWQ3UWFCR3ZFdUpR0gHPAUFVX3lxTFBjS21JU29ZM2IzZXVoaG9VRlpfZ0pmMjdmVmJpMVNfLUdOeXJFMTVQQUhpRGRoOXl5cnpuMVdZazVTVFdDLVZsM0RXZGtZLXJTV3ZyRjZ0NG5HX2JWb3FXVFRHSlNWQVhuWVhQYndNOGxUQTFCNUN4aW9iektNQmF4c0FBR200amNTblRIUi1Pazd2M04xX29IbTliQXItb0VTaE1qR0VCaHY4YVJvMnhCbG94ZzlEdG1IWWhidEx0aXlxOGdTQ3ZTdzJXUjE3OA?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T05:18:29Z",
-   "media": 2,
+   "waktu": "2026-12-02T12:45:02Z",
+   "media": 1,
    "judul": {
-    "id": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026",
-    "en": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026"
+    "id": "Korupsi Anggaran BBM, Dua Hakim Adhoc Vonis Bebas Eks Kadis DLH Tebingtinggi dan PPTK",
+    "en": "Korupsi Anggaran BBM, Dua Hakim Adhoc Vonis Bebas Eks Kadis DLH Tebingtinggi dan PPTK"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "SuaraGarut.ID",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGeDF5NHhObkxDejlPZzJSTy1LYVJqbU5VbUNPYzV2cFJ0U2ptLWU5TlUxWnVCLUFKRGxfU1VNeG5kTzhmWGMtSnFmOXl4RVZSRV9BVkpCSTJ1cjczdmxR?oc=5"
+    "nama": "Opung News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzFUNERFQkdwMVNRNzBueGliOFR1YVB1R215bEVDajZBdWhxcWowcU1NVHRMVUhvSWZsbW9UbXNfSlhmdmVyWjV3eFNnaGwtVWtUZmlrakNlQW9JbmJROUo1UGljN1NOWGc0TGxxVlRFLVhnUzlXX3FQU0QzSU13c0p6R0RxNzNPMk53OF9SUS1RaEZlZ19fVmRyUUYwMmxrYjBWREx2M0hOYUU?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T12:09:00Z",
+   "media": 1,
+   "judul": {
+    "id": "inDrive Ungkap 49 Persen Pengguna Ojol Surabaya Nilai Tarif Belum Adil",
+    "en": "inDrive Ungkap 49 Persen Pengguna Ojol Surabaya Nilai Tarif Belum Adil"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "jatimupdate.id",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1cxb053SXJzRXg4WlkxUGRfNWg0RlpBUjg2ak1RMFVKSUFnWjhCTzFxSkg3dXFSc1VJblhlZ3FMS3VKMnNRN0hXRkFiRDE1RzE4RFRVSnJlaUpsS0FkYzBpWFE0WDNYMEh2WXVId0haSnZObUlhallhOHl3UVFmdk1kVm1SdlVfT1gwZ1NxcVFMQmJjWGwta0tEdWxNN0VLWkNrVUl5cw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T12:05:11Z",
+   "media": 1,
+   "judul": {
+    "id": "Kecelakaan di Batam Hari Ini, Driver Ojol Terkapar Samping Truk Tanah di Jalan Gajah Mada",
+    "en": "Kecelakaan di Batam Hari Ini, Driver Ojol Terkapar Samping Truk Tanah di Jalan Gajah Mada"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunbatam.id",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc0lncUZHaG5tNHo5a3BtcG51VVZRV2lucVI3Y3JjYV82XzJUaGh4S2Q2WDhWR1E2VTFtQmROVGR6SDhIZGNMVmRFcy1sbWNQX3pVMjRJM3NUSEhyUjgwUGJnNXAxTzBwRkF6VjFTeHFNdVhuV1ZVbGJnajUzQ000YjJzWEZBdGZCTlhkTmVBVnBUMFNLNmpiSDlEcmJqVjF3SGJVTEs4UFBxLTZWR3dWWUV6STVjbUJKRVlXaHdoX2pfUjNTZjhweGdkNFZZZTZ3?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T10:59:26Z",
+   "media": 1,
+   "judul": {
+    "id": "Bahlil Pasang Tarif Tinggi Ekspor Listrik",
+    "en": "Bahlil Pasang Tarif Tinggi Ekspor Listrik"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Liputan6.com",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2pzMUVFNE0yM29iZE9hWWF2bDdpUWFZYzMzSXVZMTZTaWdJVnlncWVnN1BSaXdnWGozMWJhaVA5anNkdHhrVkVOZzhTSW9fcHgtcHFXUUtjTUQ5ZlRLSW9TVWFKd2k3MTFvc0JvclNwa1EwQjFOVXZRQ1dzbjdGTnlPeDdWR2k4TlFCblA2SdIBhAFBVV95cUxOVHNCczQwTnJVVTVBQWdZTXR3aF9VZEtfWTJCVnlOZGtGMHNfRmNOYnd6aFJMaFE4TFViRWJNNDZjeUo0X1IzMkQxWXVUZXRxbHptblVFNUs2NEw3anJiN25qZ0N3RkhoSEpVX3U4QUkzUzUyNmdQXzZReTY1U1J3RXZnOFo?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T10:52:32Z",
+   "media": 1,
+   "judul": {
+    "id": "Provinsi Khanh Hoa menghapus persyaratan pendaftaran untuk ojek online, pengemudi Grab, dan pengirim barang.",
+    "en": "Provinsi Khanh Hoa menghapus persyaratan pendaftaran untuk ojek online, pengemudi Grab, dan pengirim barang."
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQzUtYzg5NFFwMTZzS0FiRzZ6dllQQmZyMC1QYnNtNjVCM185UFBlTlBxNUxnSFBVNkh2NndoUmdIa0pYS1RyRG45VDZDTUg5Z01fV2lyaGFHQ1F3UW9UZGZNb1R3dTR5ZkZNWG43dTgycFhlZFZmRzlUbm5WSXNUSWwwOUc2UQ?oc=5"
    }
   },
   {
@@ -140,23 +310,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T03:12:16Z",
-   "media": 2,
-   "judul": {
-    "id": "Ojol Diduga Dikeroyok Rombongan Pengantar Jenazah di Bontang, Polisi Telusuri CCTV",
-    "en": "Motorcycle Taxi Allegedly Robbed by Funeral Procession Group in Bontang, Police Review CCTV"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kaltim Post",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTgwbmJ5SzVjVi1wajZuYWNCNkxTN3NoeDJmeTJ5UlNaMzBwQWxPTmNUUWk3TEZObDd2alVZcjNwMjlFeGtqZUl6eTY1emt2V3pWTHktRlYtcDUxS2s4UFJ4X0VOT1ZISnBWZ1doWDBaT25MRkx2R3d5c2FzT2l4SEVGYWJlLUg2c0gxcFBHVVJrRTFITTg2SmR1LUQ1dWdGWFBxSGZYZVU5bmNFQmUwNWl0X1VuZGlkdEFz0gHAAUFVX3lxTE1pQVhLUDJxcjJ2SFlyQy1GYW1jVEdWNHNwQ1R6dXNPQmpuaVJvYUZZWnlfSGN0Rks2X1BxM215ZlhDYkJkYTVsaXh3X1haTGFwSk9YM056YmNhX19zVEVTZnVHNHZmSk1xUjZGVlliY29RbU43U2lETUpSME41empVaGdJNmg3d2c1RWxGYzFJMTA4OVg1RUE2eGFhYjdWMVFxRnBiUmxhbWhaSXZydXE4VmxNYVMwcUVOcDhYQ3drag?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-02T03:12:15Z",
    "media": 2,
    "judul": {
@@ -174,36 +327,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T02:38:49Z",
-   "media": 2,
-   "judul": {
-    "id": "Digeruduk Ojol Maxim, DPRD Karawang Beri 4 Rekomendasi ke Aplikator",
-    "en": "Maxim Motorcycle Taxi Attacked, Karawang Regional Council Gives Four Recommendations to the Operator"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Radar Karawang",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1Vkd3luYTk0aExqaVNtX0g2bER3d3JxM04xc3BPeW1qdENRODBFcGhwTzJOeXVMWVdZejBhTjZHUURwX1h6eFIyYWxJZVg5RXRzQUpEQTU3TmxIbWt4NHdBRFZ2RTU0MWx5b184U28yVDc0OFd2Mk9iQXZCYnhzemJrQQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T05:14:00Z",
+   "waktu": "2026-12-02T09:12:31Z",
    "media": 1,
    "judul": {
-    "id": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026",
-    "en": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026"
+    "id": "Keributan di jalan raya kembali menyita perhatian warga. Kali ini, seorang driver ojek online (ojol) diduga terlibat perkelahian dengan pengemudi mobil Toyota Reborn di Simpang Tiga Jalan Restu–Sumarsono, Kota Medan, Rabu (2/12/2026) siang.\n\nBerdasarkan informasi yang beredar, insiden tersebut didug",
+    "en": "Keributan di jalan raya kembali menyita perhatian warga. Kali ini, seorang driver ojek online (ojol) diduga terlibat perkelahian dengan pengemudi mobil Toyota Reborn di Simpang Tiga Jalan Restu–Sumarsono, Kota Medan, Rabu (2/12/2026) siang.\n\nBerdasarkan informasi yang beredar, insiden tersebut didug"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObThwZEczRlN1ZDJjcE1RbXZpakRuaDV2azZMTnZGOWNhTGNjczBpZjBtdUtETUpvMEtIT2VMNDFpdkNULXJFREVucW1CQWlMNW50dlNMbEF1UHJ3TXhkcllSZUNKYjVYeGFLWkZWeW1ybGtWbzlBZDNhR1BZaG93bHNmY2NVYmdzSjZLa2E3UUxuS1lBZlJqaXMyenZGM1daT3RfZmFuVzdsWkNPam8xMXI0eXpqaVRVTkJQaFhBaXpNQnZhaVFF?oc=5"
+    "nama": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOE1Gdm5mZUtGUUc0OUx5TUxrVlFmLV9DNGVoU0xDVVFIRWpOclhPaEF1cWF1OWVSYUZlM1E1MmZjcnZ0QlAzZTI4T2NraHdlY2VTcDk4YjFvbXVfMHZvTFFza20xVmVuT1QxWTB6b1FTaDBVcTcyS203TmUzQUV5aXVkVm55SXdmX2wybGQ2RE9CUVhPWUlScmIxY1Y4eUJuYnpsNGZWSHI3WWsxcDRlRG9pa1FSNFpWalFVM3pUTkNwcUZMS3dlQ09tRVVpSFA1SnZvV2x3bkhLeHlwOXc?oc=5"
    }
   }
  ]
