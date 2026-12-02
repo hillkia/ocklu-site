@@ -20,7 +20,7 @@ function tampil(x){var d=document.getElementById("dasbor");d.hidden=false;d.text
  g.append(el("p","Jangan janjikan pasti laku. Bilang jujur: ini iklan murah, hasilnya bisa dilihat di laporan."));d.append(g);
  var u=x.umkm||[],aktif=u.filter(function(m){return m.bayar_aktif}).length;
  var s=el("div");s.className="c";s.append(el("div","UMKM yang Anda bawa: "+u.length+" · sedang bayar: "+aktif),el("div","Bagian belum dibayar: "+rp(x.komisi.belum_dibayar)),el("div","Bagian sudah dibayar: "+rp(x.komisi.sudah_dibayar)),el("div",x.bagian));d.append(s);
- if(u.length){var t=el("table"),hd=el("tr");["UMKM","Barang","Daftar","Status"].forEach(function(h){hd.append(el("th",h))});t.append(hd);u.forEach(function(m){var r=el("tr");[m.nama,m.barang,m.daftar,m.bayar_aktif?"bayar s.d. "+m.lunas_sampai:"belum bayar"].forEach(function(v){r.append(el("td",v))});t.append(r)});d.append(t)}
+ if(u.length){var t=el("table"),hd=el("tr");["UMKM","Barang","Daftar","Status"].forEach(function(h){hd.append(el("th",h))});t.append(hd);u.forEach(function(m){var r=el("tr");[m.nama,m.barang,m.daftar,m.keadaan||(m.bayar_aktif?"bayar s.d. "+m.lunas_sampai:"belum bayar")].forEach(function(v){r.append(el("td",v))});t.append(r)});d.append(t)}
  d.append(el("p","Simpan halaman ini (link pribadi Anda). Jangan dibagikan ke orang lain."))}
 var tk=new URLSearchParams(location.search).get("t");
 if(tk){fetch(A+"?r=ojol_saya&t="+encodeURIComponent(tk),{cache:"no-store"}).then(function(r){return r.json()}).then(function(x){if(x.galat){var h=document.getElementById("h");h.hidden=false;h.textContent=x.galat;return}tampil(x)}).catch(function(){})}
