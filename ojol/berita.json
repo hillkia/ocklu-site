@@ -1,5 +1,5 @@
 {
- "w": "2026-12-02T05:18:35Z",
+ "w": "2026-12-02T07:26:58Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -17,6 +17,23 @@
    "sumber": {
     "nama": "Kicaunews",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0swX0VvNk5LcWJqNnp2dDdWQWJtN2xTc2IxelIyZTRaSWVpM1dTQjBDd0pUSXk2ajc5WUlCR0FGOE44UzZsWGlCMDhXUWx2QXZPclc0UXVKN2xzdEYtMlBTT3hvQjc2WlBaWnZkTVNRV0lKc3FJWXBqYkJqbGg5bE45a2k2T1lYaTN6NDhtOHVRN1JVRGlWS1VaaGNNRS0wbVVucU01eTRBS2xweC1leXJPUG1uQWtpNVFV?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T04:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Rayakan Libur Nataru 2027 di Jakarta, Pemprov Tawarkan Wisata Gratis dan Tarif MRT hingga Transjakarta Rp1",
+    "en": "Rayakan Libur Nataru 2027 di Jakarta, Pemprov Tawarkan Wisata Gratis dan Tarif MRT hingga Transjakarta Rp1"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://tribratanews.polri.go.id/article/rayakan-libur-nataru-2027-di-jakarta-pemprov-tawarkan-wisata-gratis-dan-tarif-mrt-hingga-transjakarta-rp1"
    }
   },
   {
@@ -89,11 +106,62 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T02:58:00Z",
+   "waktu": "2026-12-02T05:18:29Z",
    "media": 2,
    "judul": {
-    "id": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap",
-    "en": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap"
+    "id": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026",
+    "en": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "SuaraGarut.ID",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGeDF5NHhObkxDejlPZzJSTy1LYVJqbU5VbUNPYzV2cFJ0U2ptLWU5TlUxWnVCLUFKRGxfU1VNeG5kTzhmWGMtSnFmOXl4RVZSRV9BVkpCSTJ1cjczdmxR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T03:14:36Z",
+   "media": 2,
+   "judul": {
+    "id": "Pernah Gugat MBG ke MK, Rega Felix Kini Jadi Driver Ojol Usai Kampusnya Ditutup: Izin Dicabut",
+    "en": "Pernah Gugat MBG ke MK, Rega Felix Kini Jadi Driver Ojol Usai Kampusnya Ditutup: Izin Dicabut"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TribunStyle.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT0ZlOXF5bFpxZGhpOFA0NjFyOGo3OE92enBMT1pwRmRzaWxYT3FKVUUya0FkMldfRnM1N0YzeGRUWEd2amI5QjhtQ1g3VVRhdXYtcWdRYXV6eFNiVDRfWW1HZkVUdlJMWG1hXzlFbVJ3TGRnMUl1SDlTVnJ5OVhMeVlla1JTQ1BkUTczSG5ScnpWLUZUSGp1V19LWmFxMWhBazk2c0JleDVJWmM3YmlxZXZFSy14ZE9qMzNFLTJraEJpNmMzNlRhSk1salJUUQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T03:12:16Z",
+   "media": 2,
+   "judul": {
+    "id": "Ojol Diduga Dikeroyok Rombongan Pengantar Jenazah di Bontang, Polisi Telusuri CCTV",
+    "en": "Ojol Diduga Dikeroyok Rombongan Pengantar Jenazah di Bontang, Polisi Telusuri CCTV"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kaltim Post",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTgwbmJ5SzVjVi1wajZuYWNCNkxTN3NoeDJmeTJ5UlNaMzBwQWxPTmNUUWk3TEZObDd2alVZcjNwMjlFeGtqZUl6eTY1emt2V3pWTHktRlYtcDUxS2s4UFJ4X0VOT1ZISnBWZ1doWDBaT25MRkx2R3d5c2FzT2l4SEVGYWJlLUg2c0gxcFBHVVJrRTFITTg2SmR1LUQ1dWdGWFBxSGZYZVU5bmNFQmUwNWl0X1VuZGlkdEFz0gHAAUFVX3lxTE1pQVhLUDJxcjJ2SFlyQy1GYW1jVEdWNHNwQ1R6dXNPQmpuaVJvYUZZWnlfSGN0Rks2X1BxM215ZlhDYkJkYTVsaXh3X1haTGFwSk9YM056YmNhX19zVEVTZnVHNHZmSk1xUjZGVlliY29RbU43U2lETUpSME41empVaGdJNmg3d2c1RWxGYzFJMTA4OVg1RUE2eGFhYjdWMVFxRnBiUmxhbWhaSXZydXE4VmxNYVMwcUVOcDhYQ3drag?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T03:12:15Z",
+   "media": 2,
+   "judul": {
+    "id": "Foto : KPK Limpahkan Berkas 3 Tersangka Korupsi Digitalisasi SPBU ke JPU Halaman 1",
+    "en": "Foto : KPK Limpahkan Berkas 3 Tersangka Korupsi Digitalisasi SPBU ke JPU Halaman 1"
    },
    "isi": {
     "id": "",
@@ -101,7 +169,7 @@
    },
    "sumber": {
     "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFAzNF8tSHRjTURsamFnUUVYQ2gxQ09rMmluNm1tOEpaTTJlNFVQTWpaMkpVQmt6U0NmVU9wMTRQYUZ4ZlF5YklCV3V0ajQxaXVzbVdvblh5cDlBemdER0tqRElKMl9VM1RZSXFycnJPc2tCNWhOSTE1cnNVVS1YZE9QM2ppekZnMy1RbS1MbzJRLWlIZmdwRXF2bjN1Vy1BRFl3TFk4T1JQTExNSGllUVY5VlZMZmNKUGc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZU1oQWdIY3p2OUJVT0daRlA0b1JfTkxxZF9WVUY5dUFTQ2FBT0FJQUw1OEdrMVlNX1lNcEpVRkxXWW1lYW9rbEtqeVo4Y0U0X1YxdnBNbkM4aGJoSU93M2E5TEpfMzdZN2paQUJfVnh3YURlanNzWUhSS0kxei14QkN3ZFFFMERieFlWUmZWM2ljZTBkd1djcUlGZUUwSnpBUlNXSmlUMWNtYVpWY3lRVzZ2dDhSb0xCdXRBVVhmaTFDQTZl?oc=5"
    }
   },
   {
@@ -119,6 +187,74 @@
    "sumber": {
     "nama": "Radar Karawang",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1Vkd3luYTk0aExqaVNtX0g2bER3d3JxM04xc3BPeW1qdENRODBFcGhwTzJOeXVMWVdZejBhTjZHUURwX1h6eFIyYWxJZVg5RXRzQUpEQTU3TmxIbWt4NHdBRFZ2RTU0MWx5b184U28yVDc0OFd2Mk9iQXZCYnhzemJrQQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T05:14:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026",
+    "en": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObThwZEczRlN1ZDJjcE1RbXZpakRuaDV2azZMTnZGOWNhTGNjczBpZjBtdUtETUpvMEtIT2VMNDFpdkNULXJFREVucW1CQWlMNW50dlNMbEF1UHJ3TXhkcllSZUNKYjVYeGFLWkZWeW1ybGtWbzlBZDNhR1BZaG93bHNmY2NVYmdzSjZLa2E3UUxuS1lBZlJqaXMyenZGM1daT3RfZmFuVzdsWkNPam8xMXI0eXpqaVRVTkJQaFhBaXpNQnZhaVFF?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T04:49:57Z",
+   "media": 1,
+   "judul": {
+    "id": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan",
+    "en": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "digo.id",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNm1NLS1JZF9RdllxQ2dWV3RPbWlndC1LYkNQQUFOZ292aE1XZWJhX3R2c0tUWmM2bHdzMWw2cVdJU3JZZzRCOWsyWmxQSWszeU1lN2dxV2pGZU1leXFkbDNrZFVhV1IxUlVIYXFoTzVBaVpYdEpMcUFBTmdsYVcyVVZiWGJGcmt1MlZ2b1lhR2o0X3hxeXJLTjVTMUFISXk0VUZ3SExPNFdtZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T04:48:08Z",
+   "media": 1,
+   "judul": {
+    "id": "Rekomendasi Motor Listrik 2026, Update Harga Baru & Bekas",
+    "en": "Rekomendasi Motor Listrik 2026, Update Harga Baru & Bekas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "OLX Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUdnV1ZXdEZJemt6T25DTlN0cndPQjlJRXZfTE42VWpLT1Y5QnRqeFFUVFNSX0VPZUhfT01mVXVkamZUYVYybWQwZFdFSUlkTl8wNTk2enl2SjBXbmdEZ1hBSm43MDF4WWNNcWllQy1pYzc3LWN5MUdXS0haakNEZkRobkFqa012YmVPd2VMVW9FcFY4R09ORHkwV05INmtPbE9aUkJn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T04:28:38Z",
+   "media": 1,
+   "judul": {
+    "id": "Pengemudi Ojol di Jambi Keluhkan Biaya Oli Motor, Harus Keluar Rp75 Ribu Tiap Dua Pekan",
+    "en": "Pengemudi Ojol di Jambi Keluhkan Biaya Oli Motor, Harus Keluar Rp75 Ribu Tiap Dua Pekan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunjambi.com",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaWpuUlpRTFoyWjRfRG1sd2NtMGRPUkpyQU9uVEdxaTk5YVFyQXBlUnZQZGtsaU84SUFXZkZoZ29nR20xSzc0V0RVTGd3Qjcxb0ZaS29zRUp6NF9xaFVBc1VPTDRoZXFobG1fNkxIcExuZDJLc0Fxa0ZHc3FmT19xNUNDZG4xYm1rUjdSbUk1NXEwWVczaFVNMnRBMG1icGZDc1lja0lKVWFWc0NncU0za2pvR0tsYTlFSktTdFdNVlFOakFvbzY5dUY1MA?oc=5"
    }
   },
   {
