@@ -28,6 +28,11 @@ for q in K:
         topik = re.split(r"\s+[—–-]\s+", str(q.get("judul") or ""))[0].strip().lower()
         kk = re.sub(r"\s+", " ", f"{topik} di youtube")[:80]
         if 3 <= len(topik) and kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
+# owner 2 Des (No.1): halaman untuk SETIAP barang klien yang ada harganya (jas hujan, baju olahraga, dll.), supaya asisten AI bisa menyebut barang UMKM.
+for q in ambil("https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket?r=pasar&klien=1").get("penawaran", []):
+    if q.get("harga") is None: continue
+    kk = re.sub(r"\s+", " ", re.split(r"\s+[—–-]\s+", str(q.get("judul") or ""))[0].strip().lower())[:80]
+    if len(kk) >= 4 and kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
 
 # Produk yang sama/serupa di toko Gumroad owner (dicek 20 Nov; semua terbit). Dicocokkan dengan aturan skor yang sama.
 G = [("MCP Server Starter Kit — Build, Publish & Sell Your AI Agent", "mcp-starter-kit", "$12"), ("Learn Japanese or Spanish with AI — 30-Day Tutor Prompts", "ai-language-tutor", "$7"),
