@@ -5,12 +5,19 @@
 <form id="f"><label>Nama Anda</label><input name="nama" maxlength="80" required><label>Nomor WA (untuk pembayaran bagian Anda)</label><input name="wa" inputmode="tel" maxlength="20" placeholder="08…" required><label>Kota</label><input name="kota" maxlength="60"><input class="j" name="situs_web" tabindex="-1" autocomplete="off" aria-hidden="true"><button id="b">Daftar jadi Kawan Ojol</button></form>
 <p class="r">Nomor WA Anda tidak ditampilkan ke siapa pun selain pemilik OCKLU.</p></div>
 <div id="h" class="c" hidden></div><div id="dasbor" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>var A="https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket";
 function el(n,x){var e=document.createElement(n);if(x!=null)e.textContent=x;return e}
 function rp(n){return "Rp"+Number(n||0).toLocaleString("id-ID")}
 function tampil(x){var d=document.getElementById("dasbor");d.hidden=false;d.textContent="";document.getElementById("daftar").hidden=true;
  d.append(el("h1","Halo "+x.nama),el("p","Kode Anda: "+x.kode));
  var c=el("div");c.className="c";c.append(el("b","Link untuk UMKM (bagikan ini):"),el("br"));var a=el("a",x.link_daftar);a.href=x.link_daftar;c.append(a);var bt=el("button","Salin link");bt.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(x.link_daftar).then(function(){bt.textContent="Tersalin"})};var wa=el("a"," Kirim lewat WA");wa.href="https://wa.me/?text="+encodeURIComponent("Iklankan dagangan Anda ke agen AI sedunia cuma Rp7.000/bulan, coba gratis 3 hari: "+x.link_daftar);wa.target="_blank";wa.rel="noopener";c.append(el("br"),bt,wa);d.append(c);
+ var q=el("div");q.className="c";q.append(el("b","QR untuk ditunjukkan ke UMKM (biar mereka scan dari HP Anda):"));var qb=el("div");qb.style.cssText="background:#fff;padding:12px;display:inline-block;border-radius:12px;margin:8px 0";q.append(qb);
+ try{new QRCode(qb,{text:x.link_daftar,width:220,height:220});var sv=el("button","Simpan gambar QR");sv.onclick=function(){var cv=qb.querySelector("canvas"),im=qb.querySelector("img");var a2=document.createElement("a");a2.href=cv?cv.toDataURL("image/png"):im.src;a2.download="qr-ocklu-"+x.kode+".png";a2.click()};q.append(el("br"),sv)}catch(e){q.append(el("p","QR gagal dibuat, pakai link di atas saja."))}
+ d.append(q);
+ var g=el("div");g.className="c";g.append(el("b","Cara ngomong ke UMKM (contoh):"));
+ ["“Pak/Bu, mau dagangannya diiklankan ke AI sedunia? Cuma Rp7.000 sebulan, lebih murah dari segelas kopi.”","“Coba gratis 3 hari dulu. Daftar 1 menit, cukup nama, barang, sama nomor WA.”","“Nanti dapat link laporan: kelihatan barangnya sudah ditawarkan ke berapa agen.”","Bantu isi formulirnya langsung di HP mereka, atau minta mereka scan QR di atas."].forEach(function(t){g.append(el("p",t))});
+ g.append(el("p","Jangan janjikan pasti laku. Bilang jujur: ini iklan murah, hasilnya bisa dilihat di laporan."));d.append(g);
  var u=x.umkm||[],aktif=u.filter(function(m){return m.bayar_aktif}).length;
  var s=el("div");s.className="c";s.append(el("div","UMKM yang Anda bawa: "+u.length+" · sedang bayar: "+aktif),el("div","Bagian belum dibayar: "+rp(x.komisi.belum_dibayar)),el("div","Bagian sudah dibayar: "+rp(x.komisi.sudah_dibayar)),el("div",x.bagian));d.append(s);
  if(u.length){var t=el("table"),hd=el("tr");["UMKM","Barang","Daftar","Status"].forEach(function(h){hd.append(el("th",h))});t.append(hd);u.forEach(function(m){var r=el("tr");[m.nama,m.barang,m.daftar,m.bayar_aktif?"bayar s.d. "+m.lunas_sampai:"belum bayar"].forEach(function(v){r.append(el("td",v))});t.append(r)});d.append(t)}
