@@ -1,5 +1,5 @@
 {
- "w": "2026-12-02T04:14:35Z",
+ "w": "2026-12-02T05:00:15Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -17,6 +17,57 @@
    "sumber": {
     "nama": "Kicaunews",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0swX0VvNk5LcWJqNnp2dDdWQWJtN2xTc2IxelIyZTRaSWVpM1dTQjBDd0pUSXk2ajc5WUlCR0FGOE44UzZsWGlCMDhXUWx2QXZPclc0UXVKN2xzdEYtMlBTT3hvQjc2WlBaWnZkTVNRV0lKc3FJWXBqYkJqbGg5bE45a2k2T1lYaTN6NDhtOHVRN1JVRGlWS1VaaGNNRS0wbVVucU01eTRBS2xweC1leXJPUG1uQWtpNVFV?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T02:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Terjebak Banjir 2 Jam di TB Simatupang Jaksel, Warga: Mau Putar Balik Juga Stuck",
+    "en": "Terjebak Banjir 2 Jam di TB Simatupang Jaksel, Warga: Mau Putar Balik Juga Stuck"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://megapolitan.kompas.com/read/2026/12/01/22452841/terjebak-banjir-2-jam-di-tb-simatupang-jaksel-warga-mau-putar-balik-juga"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T02:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Banjir Kepung Jakarta Selatan, Pondok Labu Terendam hingga 1,5 Meter",
+    "en": "Banjir Kepung Jakarta Selatan, Pondok Labu Terendam hingga 1,5 Meter"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikNews",
+    "url": "https://news.detik.com/foto-news/d-8779245/banjir-kepung-jakarta-selatan-pondok-labu-terendam-hingga-1-5-meter"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T02:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Lumpur Tersisa di Mana-Mana, Warga Pondok Labu Berbenah Usai Banjir",
+    "en": "Lumpur Tersisa di Mana-Mana, Warga Pondok Labu Berbenah Usai Banjir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikNews",
+    "url": "https://news.detik.com/foto-news/d-8779371/lumpur-tersisa-di-mana-mana-warga-pondok-labu-berbenah-usai-banjir"
    }
   },
   {
@@ -136,40 +187,6 @@
    "sumber": {
     "nama": "Inilahjateng",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0wyeXAtdVNvZmE3b2szMTN5V1RZVVhxVTZVb1BvLWVtMFNwNlNYcUtrRVA0TTk3emo4cWl5aFNEMzRpVEdRMGxLeGN0QkRIVDFpc0k2Rm5LeUtBTEJ4cHlqY3pxOHIyWG9hek03OVh5dGpqbjdSZHJlRXAteGdsY1hyVHMyU3c2TFV0SGNhenpnWEtnMkNRdUJSUFYyNTNPRm5SRTZFUnRRNkpxclowSkx5bVhTbVZjaVBz?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T00:51:20Z",
-   "media": 1,
-   "judul": {
-    "id": "Ojol Diduga Dikeroyok Rombongan Pengantar Jenazah di Bontang, Polisi Telusuri CCTV",
-    "en": "Ojol Diduga Dikeroyok Rombongan Pengantar Jenazah di Bontang, Polisi Telusuri CCTV"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Bontang Post",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3R4X1BYNjNvVDlVeDl3MmU2XzVub3hZTUJWRFFiUkV3SFdGT3pJVVdKNzlvZ2s5d0phZkg1MndrSVowN200b2JRdDNUcE5rTEMxSVA3dVo3YmE4dHMtU1BZRlVHVF9vZHU1dS1ZYk01X2l6eWY2STFXN21DS3VfVWhEQ29uamo1NkNMY01BZ0VWcEVYVktrNkV4cE5ZRUxTVWR6c3RHeUE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T00:49:39Z",
-   "media": 1,
-   "judul": {
-    "id": "Pernah Protes MBG, Reza Felix Ngojol, Tak Lagi jadi Dosen gegara Kampus Ditutup, Gugat Pemerintah",
-    "en": "Pernah Protes MBG, Reza Felix Ngojol, Tak Lagi jadi Dosen gegara Kampus Ditutup, Gugat Pemerintah"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "TribunTrends.com",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdTA1aWxxelFMZWV0SDRVWENjX2hXdTZwWmcwSDlrelAtNVVEUUtkRndSMFQ4c0ZIUzdIUDlwUWZTVU5KT01fUVdXbEgzcXBQTnRnWWlQcVNuaFVhVm9WaWFtZ29rUUVGY2NZMU84N1dYN1pCN3JqZmlXaW93LUZnZzJfd0xvdUpwdTk2QURYYlE1OWEyVVQtUVkwSG1kZnE2UlNhNWVYV0E4MkpneFRqUldOR29nQmtVWE9fYUo3TjlWU0ExZUhNUGpTWlJ6cFNjWVE?oc=5"
    }
   }
  ]
