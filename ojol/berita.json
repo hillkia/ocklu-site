@@ -1,7 +1,24 @@
 {
- "w": "2026-12-02T14:48:38Z",
+ "w": "2026-12-02T15:05:41Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T14:00:00Z",
+   "media": 5,
+   "judul": {
+    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
+    "en": "Ministry of Defense's Bacadnas Prepares Komcad Training for Motorcycle Taxi Drivers, Farmers, and Fishermen"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Informasi.com",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGhURU5NLVZ0Y1Z0UmdkVzZENDVuLXdYcHhwX0U4T0poMHk1Vi1Rdnk1eEhXcmxnRlhud3h1dDJpSkx1b3RaRGFnekk4eUJkX3NhQTV4VjNfRnZmSUp2OXVsbW1xRkxGLXBzbVVmcjRIeGJqZTAwUVlwZElKajhhM1B5dkhaaExUUDMxSHhxSG5PZDV1VmZKbUJEWWoyQzZfcTQ1N3FGMHFYUTdtY3c?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-02T08:44:24Z",
@@ -38,23 +55,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T10:01:00Z",
-   "media": 4,
-   "judul": {
-    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
-    "en": "Ministry of Defense's Bacadnas Prepares Komcad Training for Motorcycle Taxi Drivers, Farmers, and Fishermen"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "NTVNews.id",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd0pBbGZJQW5UX0hudk5pUDRIMmYxZHN2Z05xd0loWnJPdS1tLWtRbkFEaVRtVXVUOXBQUUlsYncwSjJ1NTJVa1dYbE9aSnJrLUhObEVWdXZ5bXJsYWVQQlZuVGNjMHpMaWk1aDFSOHdIOTRtOWdPRW9OTWIyYzNKQlJNYmZFUE1HTjR1b3UyTjJsZEpr?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-02T13:18:25Z",
    "media": 3,
    "judul": {
@@ -85,6 +85,23 @@
    "sumber": {
     "nama": "Kicaunews",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0swX0VvNk5LcWJqNnp2dDdWQWJtN2xTc2IxelIyZTRaSWVpM1dTQjBDd0pUSXk2ajc5WUlCR0FGOE44UzZsWGlCMDhXUWx2QXZPclc0UXVKN2xzdEYtMlBTT3hvQjc2WlBaWnZkTVNRV0lKc3FJWXBqYkJqbGg5bE45a2k2T1lYaTN6NDhtOHVRN1JVRGlWS1VaaGNNRS0wbVVucU01eTRBS2xweC1leXJPUG1uQWtpNVFV?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T14:49:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Cegah Gesekan Ojol-Opang dan Bahas Ancaman Curanmor, Kapolsek Bojongsoang Turun Langsung Temui Pengemudi Ojek",
+    "en": "Cegah Gesekan Ojol-Opang dan Bahas Ancaman Curanmor, Kapolsek Bojongsoang Turun Langsung Temui Pengemudi Ojek"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "SUARA PAKTA",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJYTV2SWxsQzZKMi1kQWRVUTAzdHZuZTgtcVUtZEtOTGVydjlvWlAxWlMwZzB2WllsbEMzS0ZqTlRkejFaVF83eHZkUHpCM1FVaXIxaC1ZUHRrbEMtZGNVQ1hHVjM3ck41Mk9GNnp3UVdsTnRHZTFaQ2txUDYyRjA?oc=5"
    }
   },
   {
@@ -204,6 +221,23 @@
    "sumber": {
     "nama": "Jambi Ekspres",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNUswZmhXQjZ1V3RtclU3TkpCeGdEYWF1eG85OHVET0ZiU280U1c0TFZ1UWhwYllDQVo1V0RQT3pCQldKSXc4ZlJFZE1GUnFOR2NtNHU4LVFVVFlkS19qMGNFdkl4Mm1iOTNwcjJ0dmM1VU1kSVE4UlRETVNSTlhBUXR5T2hTc2JoZDIweDdsVG1vRTcwYkgzTC1Ra00wU3Y2bERzMWhNb2U3STZySjNpYk90YkN3c29qWWRDSGRFMU84SjNBWWpyQXNLZENHNXg4aFhvamRhNWQ3UWFCR3ZFdUpR0gHPAUFVX3lxTFBjS21JU29ZM2IzZXVoaG9VRlpfZ0pmMjdmVmJpMVNfLUdOeXJFMTVQQUhpRGRoOXl5cnpuMVdZazVTVFdDLVZsM0RXZGtZLXJTV3ZyRjZ0NG5HX2JWb3FXVFRHSlNWQVhuWVhQYndNOGxUQTFCNUN4aW9iektNQmF4c0FBR200amNTblRIUi1Pazd2M04xX29IbTliQXItb0VTaE1qR0VCaHY4YVJvMnhCbG94ZzlEdG1IWWhidEx0aXlxOGdTQ3ZTdzJXUjE3OA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T13:54:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Dua Anak Ojol Wanita Kehilangan Jaminan Kesehatan Gratis, Dinsos Kota Jambi Ungkap Penyebab Dinonaktifkan",
+    "en": "Dua Anak Ojol Wanita Kehilangan Jaminan Kesehatan Gratis, Dinsos Kota Jambi Ungkap Penyebab Dinonaktifkan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Jambi Independent",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNlBaSVNhTE56dGg0LVdnbDg3cWZFTURaX0JFdE01UjJGejFMVkJFNXVEQ0FSU29rd2ZCTnpLY1NGY0FZM09pZEQtSzVGb2pSN0RaRWlsbVZTSThFMjJld2E3V3JSRFh0aFJteFRNcHhIZzZfTTZQZ1pyUGZnR3Z2RDYxMS02MWx2cHMySmhtaVhMSXBiT3d4dWVwOU1uNThXMzhQbEJEWi1KclNCV2ZlUnQzUzdpSHlHWjd2c1B3VER1MkJackRuSFhEVDNob3lpZ00wR19iSXJORVI0ai11MzV2MFItYXpjV2taVnZpTWNCOUXSAeQBQVVfeXFMTkRMT1A5cVpxRVMxaVJaeHVBY2hJb1FZbVhRWEwzYnROMVpUNnhzWWlDeFJScXJNQ0sySEYyRWhwOWM0Qjc4dWdmRTVjOUhvaXF3MVpJVUp3WFphMnpXdVlxb0cyclZzMlZhc19qc3FIdjcxdDFVYjRFUkpDZXBsaVdLMGxKVEQxSngtS0tqR2lLajREbG5ubHQza25rbWxKRXBrT2htM3RwQ243VWNpNW56Y1E0eHRZWTJMQUxFNFZ2LWQzZ1lZOVgzT3RvZHhocElaWHZKeWkwUy1aTV80NkxScVBH?oc=5"
    }
   },
   {
