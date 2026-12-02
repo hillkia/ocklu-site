@@ -1,11 +1,11 @@
 {
- "w": "2026-12-02T03:12:24Z",
+ "w": "2026-12-02T04:14:35Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
    "waktu": "2026-12-01T18:30:54Z",
-   "media": 10,
+   "media": 11,
    "judul": {
     "id": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan",
     "en": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan"
@@ -38,6 +38,40 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-02T02:58:00Z",
+   "media": 2,
+   "judul": {
+    "id": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap",
+    "en": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFAzNF8tSHRjTURsamFnUUVYQ2gxQ09rMmluNm1tOEpaTTJlNFVQTWpaMkpVQmt6U0NmVU9wMTRQYUZ4ZlF5YklCV3V0ajQxaXVzbVdvblh5cDlBemdER0tqRElKMl9VM1RZSXFycnJPc2tCNWhOSTE1cnNVVS1YZE9QM2ppekZnMy1RbS1MbzJRLWlIZmdwRXF2bjN1Vy1BRFl3TFk4T1JQTExNSGllUVY5VlZMZmNKUGc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T02:38:49Z",
+   "media": 2,
+   "judul": {
+    "id": "Digeruduk Ojol Maxim, DPRD Karawang Beri 4 Rekomendasi ke Aplikator",
+    "en": "Digeruduk Ojol Maxim, DPRD Karawang Beri 4 Rekomendasi ke Aplikator"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Radar Karawang",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1Vkd3luYTk0aExqaVNtX0g2bER3d3JxM04xc3BPeW1qdENRODBFcGhwTzJOeXVMWVdZejBhTjZHUURwX1h6eFIyYWxJZVg5RXRzQUpEQTU3TmxIbWt4NHdBRFZ2RTU0MWx5b184U28yVDc0OFd2Mk9iQXZCYnhzemJrQQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-01T17:43:00Z",
    "media": 3,
    "judul": {
@@ -55,6 +89,40 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-02T03:43:23Z",
+   "media": 1,
+   "judul": {
+    "id": "Polisi Bongkar Dugaan Penyelundupan Pertalite dari Banggai ke Taliabu, 4 Orang Diamankan",
+    "en": "Polisi Bongkar Dugaan Penyelundupan Pertalite dari Banggai ke Taliabu, 4 Orang Diamankan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Haliyora.id",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakpzcGFqbVVIdjN0a3F1bTFidkhwbmhwTkV0TW9XajNNR2JDdVphY1lTX3YzeTR6NzFlNWUwamlON0F6Y0RyakVfTjY2YXVHX3FLUDl5N1NlWldaM29QTUYzSnF1amJKSy0wWllNTmNxUk5RekJzay1fdVlHNWdLUEdtaXpZQldkMTZoRXphQXZPczhqTzlmdlBFRXRLMWtocGFZdVIzNExGYnBTbHdKR0otT0IwTzFOd1Aw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T01:38:15Z",
+   "media": 1,
+   "judul": {
+    "id": "Dialog dengan Kapolda, Komunitas Ojol dan Organisasi Angkutan di Temanggung Sampaikan Sejumlah Kendala",
+    "en": "Dialog dengan Kapolda, Komunitas Ojol dan Organisasi Angkutan di Temanggung Sampaikan Sejumlah Kendala"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suara Merdeka Banyumas",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdUZiaUt4WFd4UDZMZU5WUWVwdHZKdjEyUEh6eXdzbnlILTJCMkNZVWRjV0wyN2RYTkllUkQ0VWNISUYybnlnVGI1SkNGNFV3cXFXR3VhVGRtU0JhUm85NnZLRzZOdFBZNTd6TzhrSGNzdU0xajRKWjh5MUVwY1FzMXhSeTVraW9QMUxMVFlMcUtjbkNYNndMVEdlcDNRa1dfSWplRXJ0QnBGaS1MTXcweDV0WTdiMXhfd29FX1RiUmxlS3hwWjlZQ0p4UktnUHZ3XzJyZmFJZEV2dzBkOFFRVm5kb1ZwNkJCUm93WGhKZ9IB9AFBVV95cUxNc3dySjUwUHloeFBhSDE3c2p3aU0zUXh4dVd4WWZkOFM1X3VDSi1McTVSQmVYcFd4NVNuX0lBVGFWZDlrNkJGbENYdmpveHNLLXRsbUJORFBYNnk4Z09FcWF0alFNR0k4U1V3QUVKR0c4bEpYUkFyT3BQaUJqZ05yNTFPTllrYnBlQngxMWZLakRTVVU2MEg2UDI3NlZXSEtqZWt3RDU2OFZQdnZMSTlaMnZNLXZpRXJ0czU4QzltLVlFTER6cVVtUFVSRUVsNjRhenFFc0xqeFFkTlZfRG1UTlNOY2VEZ0JMeVhKLXVQUDJlOWFR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-02T01:30:00Z",
    "media": 1,
    "judul": {
@@ -68,23 +136,6 @@
    "sumber": {
     "nama": "Inilahjateng",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0wyeXAtdVNvZmE3b2szMTN5V1RZVVhxVTZVb1BvLWVtMFNwNlNYcUtrRVA0TTk3emo4cWl5aFNEMzRpVEdRMGxLeGN0QkRIVDFpc0k2Rm5LeUtBTEJ4cHlqY3pxOHIyWG9hek03OVh5dGpqbjdSZHJlRXAteGdsY1hyVHMyU3c2TFV0SGNhenpnWEtnMkNRdUJSUFYyNTNPRm5SRTZFUnRRNkpxclowSkx5bVhTbVZjaVBz?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T01:04:18Z",
-   "media": 1,
-   "judul": {
-    "id": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap",
-    "en": "KPK umumkan berkas 3 tersangka kasus digitalisasi SPBU telah lengkap"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "ANTARA News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEpISEZ5Y0t1VklNbFYtVl8wdGRRSXRLNjBaRkdKZVQySUY4MV9kUzZHODhvSGNyVFhtMXhfaXdjcGF2YUdFNnR3UW51M3Q5bGdpN0YzeDhjV1A4UVhOb3RlY0tHaFMxekVmblVHeU94T1pwNWROYWZ3ekNqQWQ1LVJkUlhHRmdhcG5KdGdmbmEtZlFkalRfemM4UXhoc0NyUXl3YXhtMXpzWmM5UEHSAbMBQVVfeXFMTzFLRnhJLTZIc1RfRElBU0xIZmd0SjBaU3RZQTh5bFZQaWFMWFRIUlF0OTlLZEJPUjA0eW9Kc19YWDZXa1Q0NWY2NVVHbmc5VlF4QkU3c2toRXpTTUh2Vjk0cXpadHVreWZLVjVoRGlkSURoNDd2eElrYl9XaDJlYTFiY0lxaElrVmlCanlCLXdQMXI0NnVnME9tTllZVVNaNmVTcFJRZTlhZXVqbDU0Zm82YkU?oc=5"
    }
   },
   {
@@ -119,23 +170,6 @@
    "sumber": {
     "nama": "TribunTrends.com",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdTA1aWxxelFMZWV0SDRVWENjX2hXdTZwWmcwSDlrelAtNVVEUUtkRndSMFQ4c0ZIUzdIUDlwUWZTVU5KT01fUVdXbEgzcXBQTnRnWWlQcVNuaFVhVm9WaWFtZ29rUUVGY2NZMU84N1dYN1pCN3JqZmlXaW93LUZnZzJfd0xvdUpwdTk2QURYYlE1OWEyVVQtUVkwSG1kZnE2UlNhNWVYV0E4MkpneFRqUldOR29nQmtVWE9fYUo3TjlWU0ExZUhNUGpTWlJ6cFNjWVE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-01T09:20:34Z",
-   "media": 4,
-   "judul": {
-    "id": "Foto : Kisah Rega Felix, Dosen Penggugat MBG Kini Jadi Pengemudi Ojol di Bandung",
-    "en": "Foto : Kisah Rega Felix, Dosen Penggugat MBG Kini Jadi Pengemudi Ojol di Bandung"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Radar Purworejo",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbDJKZkxPTmk4cUY4YkpaS2FNTVJEMk9OZUVoMWNtcmdZcjgxSFZGQjlQaEJFQnJyYzR1SGViLWhCcHA2ZFR5UlRyY09ScDA4STJJNVFrdmlSSTR4ektNN291cHhSZUVpdXZPbDVuNm83eVJxQVhyWUphdy15Xy1QUkdwVk03SG95S1FvU09aT2FhOGFvM1B1QTFxR3l6RlZkaEpzTU42OE1LVl9IMUpVYnFCTVIycEtrMmcxYXFiUkJ2SE4zSVFlY25IUXbSAdIBQVVfeXFMTzF4QUpfZDlPX0VUTkx1QmJCYy1pM3VnR0ktUE9wTC1fdk15ZU1TZ3JPd2o5RzFiQ1pIM3hsS3Z0SUE1cE1ZUERtRHM2QjA3RlRVSTdvOGJ4VUF4dFh1LUlPLTVPdW9mS0V1RXZwYmp3Qi1vYy1PSVRfMlU1bk8yb3BpSzdMeFIyUGNTT25OcTM3b2k3OFA0N0FjNWVsaE51VjZzTnRlM21qcGV4MEwzblpUMEpKZXNLaFB6X0pjUU9tRjZfMDRtQ1B6RG9OODBPZDhn?oc=5"
    }
   }
  ]
