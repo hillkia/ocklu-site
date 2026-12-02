@@ -5,7 +5,7 @@
 # Tanpa AI dan tanpa klaim palsu: isi hanya dari data produk yang dijual. Halaman lama tidak dihapus.
 import html, json, os, re, urllib.request, datetime
 
-UA = {"User-Agent": "OCKLU-niat/1.0 (+https://ocklu.com/niat/)"}
+UA = {"User-Agent": "OckluHyperMarket-niat/1.0 (+https://ocklu.com/niat/)"}  # 1 Des: lolos Pintu Tamu (rute status)
 HM = "https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket?r=status"
 TT = "https://njghzieuuopukuagrswu.supabase.co/functions/v1/tertau"
 ambil = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=45))
@@ -21,6 +21,18 @@ for kk in ["channel youtube keuangan dan investasi", "belajar investasi dan stra
     if kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
 P = [p for p in ambil(TT + "?r=data").get("produk", []) if p.get("status") == "dijual"]
 K = ambil("https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket?r=pasar").get("penawaran", [])
+# owner 1 Des: halaman untuk SETIAP klien channel (harga kosong + link YouTube/podcast) dibuat otomatis, bukan ditulis tangan.
+# Kata = topik di judul (bagian sebelum " — ") + "di youtube". Bukan kata pantauan, jadi tidak mengklaim "sedang banyak dicari".
+for q in K:
+    if q.get("harga") is None and re.search(r"(youtube\.com|youtu\.be|podcast)", str(q.get("url") or ""), re.I):
+        topik = re.split(r"\s+[—–-]\s+", str(q.get("judul") or ""))[0].strip().lower()
+        kk = re.sub(r"\s+", " ", f"{topik} di youtube")[:80]
+        if 3 <= len(topik) and kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
+# owner 2 Des (No.1): halaman untuk SETIAP barang klien yang ada harganya (jas hujan, baju olahraga, dll.), supaya asisten AI bisa menyebut barang UMKM.
+for q in ambil("https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket?r=pasar&klien=1").get("penawaran", []):
+    if q.get("harga") is None: continue
+    kk = re.sub(r"\s+", " ", re.split(r"\s+[—–-]\s+", str(q.get("judul") or ""))[0].strip().lower())[:80]
+    if len(kk) >= 4 and kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
 
 # Produk yang sama/serupa di toko Gumroad owner (dicek 20 Nov; semua terbit). Dicocokkan dengan aturan skor yang sama.
 G = [("MCP Server Starter Kit — Build, Publish & Sell Your AI Agent", "mcp-starter-kit", "$12"), ("Learn Japanese or Spanish with AI — 30-Day Tutor Prompts", "ai-language-tutor", "$7"),
@@ -63,9 +75,15 @@ for k in kata:
     gm = sorted([(skor(k["kata"], {"nama": g[0]}), g) for g in G], key=lambda x: -x[0])
     gm = [g for sc, g in gm if sc >= 1][:2]
     isi_g = ("<p>Juga tersedia di Gumroad: " + " · ".join(f'<a href="https://hillkia.gumroad.com/l/{g[1]}" rel="nofollow">{e(g[0])}</a> ({e(g[2])})' for g in gm) + "</p>") if gm else ""
+    konten = lambda q: q.get("harga") is None and bool(re.search(r"(youtube\.com|youtu\.be|channel|podcast)", f'{q.get("url") or ""} {q.get("judul") or ""}', re.I))
     hk = lambda q: f'{q["mata_uang"]} {float(q["harga"]):,.0f}'.replace(",", ".") if q.get("harga") is not None else "harga bisa ditanyakan"
-    isi_k = ("<h2>Dari penjual di Hyper Market</h2>" + "".join(f'<div class="p"><h3 style="margin:0 0 6px">{e(str(q.get("judul") or ""))}</h3><p style="margin:0 0 8px">{e(str(q.get("deskripsi") or "")[:300])}</p><p style="margin:0"><b>{e(hk(q))}</b>' + (f' · {e(str(q.get("penjual") or ""))}' if q.get("penjual") else "") + f' · <a href="/hypermarket/pasar/#p-{int(q["id"])}">Lihat & hubungi lewat OCKLU</a></p></div>' for q in kl)) if kl else ""
+    isi_kanal = "".join(f'<div class="p"><h3 style="margin:0 0 6px">{e(str(q.get("judul") or ""))}</h3><p style="margin:0 0 8px">{e(str(q.get("deskripsi") or "")[:300])}</p><p style="margin:0"><b>Gratis ditonton</b> · <a href="{e(str(q.get("url")))}" rel="noopener">Tonton channel di YouTube</a></p></div>' for q in kl if konten(q))
+    kl_barang = [q for q in kl if not konten(q)]
+    isi_k = (("<h2>Channel yang bisa ditonton</h2>" + isi_kanal) if isi_kanal else "") + ("<h2>Dari penjual di Hyper Market</h2>" + "".join(f'<div class="p"><h3 style="margin:0 0 6px">{e(str(q.get("judul") or ""))}</h3><p style="margin:0 0 8px">{e(str(q.get("deskripsi") or "")[:300])}</p><p style="margin:0"><b>{e(hk(q))}</b>' + (f' · {e(str(q.get("penjual") or ""))}' if q.get("penjual") else "") + f' · <a href="/hypermarket/pasar/#p-{int(q["id"])}">Lihat & hubungi lewat OCKLU</a></p></div>' for q in kl_barang) if kl_barang else "")
     for q in kl:
+        if konten(q):
+            ld["@graph"].append({"@type": "CreativeWork", "name": str(q.get("judul") or "")[:200], "description": str(q.get("deskripsi") or "")[:500], "url": str(q.get("url")), "inLanguage": "id", "isAccessibleForFree": True, "author": {"@type": "Person", "name": str(q.get("penjual") or "")[:80]}})
+            continue
         ld["@graph"].append({"@type": "Product", "name": str(q.get("judul") or "")[:200], "description": str(q.get("deskripsi") or "")[:500], "sku": f"hm-{int(q['id'])}",
             "url": f"https://ocklu.com/hypermarket/pasar/#p-{int(q['id'])}", **({"offers": {"@type": "Offer", "price": f'{float(q["harga"]):.2f}', "priceCurrency": q["mata_uang"], "availability": "https://schema.org/InStock", "url": f"https://ocklu.com/hypermarket/pasar/#p-{int(q['id'])}"}} if q.get("harga") is not None else {})})
     if cocok:
@@ -74,6 +92,7 @@ for k in kata:
     else:
         jawab = f"Orang sedang banyak mencari “{e(k['kata'])}”. OCKLU belum punya produk yang pas untuk ini. Kalau kamu penjual, pasang jualanmu di Hyper Market; kalau kamu butuh, sampaikan kebutuhanmu."
         if kl: jawab = f"Orang sedang banyak mencari “{e(k['kata'])}”. Ada penjual di OCKLU Hyper Market yang menawarkan barang/jasa terkait."
+        if kl and all(konten(q) for q in kl): jawab = f"Orang sedang banyak mencari “{e(k['kata'])}”. Ada channel YouTube berbahasa Indonesia yang membahas ini dan bisa ditonton gratis: " + ", ".join(sorted({e(str(q.get('penjual') or q.get('judul'))) for q in kl})) + "."
         isi = '<div class="p"><a href="/hypermarket/kebutuhan/">Papan kebutuhan Hyper Market</a> · <a href="/hypermarket/">Hyper Market</a></div>'
     if k.get("klien"): jawab = re.sub(r"^Orang sedang banyak mencari (“[^”]*”)(?: \(terlihat di [^)]*\))?", r"Untuk yang mencari \1", jawab)
     halaman = f'''<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

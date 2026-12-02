@@ -1,133 +1,48 @@
 {
- "w": "2026-11-23T13:04:21Z",
+ "w": "2026-12-02T13:21:24Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
-   "waktu": "2026-11-23T08:47:59Z",
-   "media": 14,
+   "waktu": "2026-12-01T18:30:54Z",
+   "media": 11,
    "judul": {
-    "id": "Baru 2 Bulan Beroperasi, Green SM Setop Layanan Ojol Listrik di Indonesia",
-    "en": "Just Two Months After Starting, Green SM Halts Electric Ojek Service in Indonesia"
+    "id": "Kapolda Metro Jaya Beri Dukungan Moril kepada Driver Ojol Korban Kecelakaan",
+    "en": "Metro Jaya Police Chief Provides Moral Support to Motorcycle Taxi Driver Victim of Accident"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "ChatNews.id",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Pd3VPeWhQVkNtU3lqR2JPZzBjV09SMEZqLXpnSE4wNk82cVdDZG40RVV2MHVhSlA2WENOLWhOdlk1X2t1OExsQjF4cS01ellvOEZWZ1NGSmtwQ3lJaGtV?oc=5"
+    "nama": "Kicaunews",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0swX0VvNk5LcWJqNnp2dDdWQWJtN2xTc2IxelIyZTRaSWVpM1dTQjBDd0pUSXk2ajc5WUlCR0FGOE44UzZsWGlCMDhXUWx2QXZPclc0UXVKN2xzdEYtMlBTT3hvQjc2WlBaWnZkTVNRV0lKc3FJWXBqYkJqbGg5bE45a2k2T1lYaTN6NDhtOHVRN1JVRGlWS1VaaGNNRS0wbVVucU01eTRBS2xweC1leXJPUG1uQWtpNVFV?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-11-23T08:54:00Z",
-   "media": 7,
-   "judul": {
-    "id": "Diduga Mengantuk, Sopir Ojol Tewas Seusai Tabrak Pohon di Jalan AH Nasution Bandung",
-    "en": "Diduga Mengantuk, Sopir Ojol Tewas Seusai Tabrak Pohon di Jalan AH Nasution Bandung"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "RRI.co.id",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUpOLU9id1pxclNxakhMbG05UVQ0QlJqYTRhdXdveE1mbUJ0UFgxWWRsWVRWUzRTeTNPNzczTmRBYzdYRi05UmlGTmxJdlNzalpET25VRGJraVh2aTZyQTBOaWZHSEppTWFGWUtXXzFXdWlMOVZQSUp1blphemg2V09UWEstaXN1cTd2Wm5jS3lqZEJWRVdMc004Q08tbUlNNHNOWXBYVEtZeEE1aFc1U1hBWDg?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T11:49:35Z",
-   "media": 3,
-   "judul": {
-    "id": "Pelaku Pengeroyokan Dua Anggota Polisi di Jalan Tol Sedyatmo PIK Penjaringan Ditangkap",
-    "en": "Pelaku Pengeroyokan Dua Anggota Polisi di Jalan Tol Sedyatmo PIK Penjaringan Ditangkap"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "lampuhijau.co.id",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYXRSUUhjdEw4NjFlcUQ5YXlsX0UyWFpCclVsaVh3MEFNeEtwZkh4SmE3cjUzeUpOUldmUE1VQ0xmU00yclB2Vml3a08zUnpiNHBkUHNFc2ZqbU5RMXlocjBoNjRmWDdvVHVsTTRkLVo3WGtwMlN4NXVHSVczSEwwaF9ZLS1odjRybTRSNEhMVU5nRHU5eGh2NjJBdjBrNkczY2hRdGlCTTJiWnd2TExpS2VjOFRJZWlKaHpDeXNIWG1jTFR3TUxjYWZlTGU2RzJRUzdUVQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T10:55:00Z",
-   "media": 3,
-   "judul": {
-    "id": "Tatap Muka dengan Ojol Disabilitas, Kapolda Sumut Serap Keluhan dan Beri Dukungan",
-    "en": "Tatap Muka dengan Ojol Disabilitas, Kapolda Sumut Serap Keluhan dan Beri Dukungan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Nadaviral.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlVlNlBmQWlycWVUZW1pU1NudjV6clZTN082TFV5dGRUelJYSXVkd3B0RjMzT3RSckxaZXdfazRibk1oMm1sMGtleW01SWQ4RlQzRWExNDBTMEJkUFdzR3lueVhDVFpDUC1pSG0tSk5vdGxEbktQckZfOFNDQ0JpdmZjTEN1RldrR1dRbFdqMUFjeDFqUVZvVmdIN043d2hCb3BIUURR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-22T15:30:00Z",
-   "media": 9,
-   "judul": {
-    "id": "Green SM Bike Setop Layanan Ojol di Indonesia Setelah Dua Bulan Beroperasi",
-    "en": "Green SM Bike Ceases Ojek Service in Indonesia After Two Months of Operation"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Warta Ekonomi",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGVubi1mMTVWejZjTklpbUJCSHUtRWdyVm5TU3k5X2tiNnI1bFB2QWJJd2ROTURGRW9fUTZmRWJqSTA4bUtONGRFRnIwVUdlZ1dONnpUNEFaYVlvaXdQeDhTWThCa3FBQlF4U3h2NGVRVkVoNWxtX05MaWFnTDNXaEc2TDRxUTA5QWRxc3NxdjRMRUZCNGh2SGxyeEx1ajRxMDNuOTBoTlFmU2R3c2hhRNIBtgFBVV95cUxQaGI2X2tzOXhzdWtmSVEtUW5nZWpLMWFrcVdVZlpadkxPRnZnU2hMNnhxaGJUQmhUeU1WbGo5bnR4V3lOdnJRS2l5bkM4Y25PRFFzZFo5YnN5QUV1N2gtNXoxcEY1bDgzUFFKUXhNZmkwSHRyYW1mUE5Xd3dGMjRVLVZTMThJZ1FGMUhUeFBnTkZkMEZlRjVBeE1CMHpLRnU5UjVHZEN2N2hpOTFzcnUyRE5LTFlSZw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T10:38:40Z",
-   "media": 2,
-   "judul": {
-    "id": "Keren! Polres Salatiga Gelar Servis Motor Gratis untuk Ojol Selama Operasi Zebra",
-    "en": "Keren! Polres Salatiga Gelar Servis Motor Gratis untuk Ojol Selama Operasi Zebra"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "rmol jateng",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGswRHloM0pUT0syOVg3bVIxSkhBYlFqRDZzeGpjako4SzY1RU5fckJhQ3NHOEhqcjlkd0NkTkhiR2pUakJTd3QybEtOQld6YlR6SVVudFlBSDRCYTk1XzNqMUMtclBPMmlFcGVja204TEVVY1FSanRLeG9fbUUxeWV3dHFPdnVCUEpPaHdNdHBKT2NRMHVVWjVsVDhDV1pjQ0xJTFhoTTBndGZqNWhNOUlBdFNYVFVwcXU3b2I5Wkg?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T09:00:14Z",
-   "media": 2,
-   "judul": {
-    "id": "Pemerintah Matangkan Proyek Kendaraan Nasional, Pindad Siapkan Mobil dan Motor Listrik",
-    "en": "Pemerintah Matangkan Proyek Kendaraan Nasional, Pindad Siapkan Mobil dan Motor Listrik"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "kontan.co.id",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGVoekNxTDIxLWd3VS1WVGVObDg0dXRGY0tpYTFUZ3JzNXY0OGFKazczOHRCa01hRzJ1cGhLMVU4V0U0ekJPUDlrVVltdlJLclZHWXhlcHl0aUo2RjRSa3dzYXY1RG9jc08tUTMwUHoweFFWaTNDSEpwdWIzb0lXcHNzNTV6dmxpOWNXU1JmbG1WM2fSAYwBQVVfeXFMTWR0YUU3X1l2cXJWMVhTdkJFZlgxQzdKdEFZX2Z1VnRrSTlZTURmUjgyd21wajVoX3FmNWtnZ3BFVDdYY0xqemdVTGNLMFhEUXJ4bXVrV3NDdHR6Qy03WnZIUXFfV3Z6TVdrWkppWGg1a0EzMWhNMTZxUVJwdVB2a0tNeGRXYTdySjJJV0s?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T10:47:55Z",
+   "waktu": "2026-12-02T04:50:00Z",
    "media": 1,
    "judul": {
-    "id": "Kurir Ojol Tewas Tenggelam Terseret Arus Banjir di Bulak Barat Depok Halaman 1",
-    "en": "Kurir Ojol Tewas Tenggelam Terseret Arus Banjir di Bulak Barat Depok Halaman 1"
+    "id": "Rayakan Libur Nataru 2027 di Jakarta, Pemprov Tawarkan Wisata Gratis dan Tarif MRT hingga Transjakarta Rp1",
+    "en": "Rayakan Libur Nataru 2027 di Jakarta, Pemprov Tawarkan Wisata Gratis dan Tarif MRT hingga Transjakarta Rp1"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://tribratanews.polri.go.id/article/rayakan-libur-nataru-2027-di-jakarta-pemprov-tawarkan-wisata-gratis-dan-tarif-mrt-hingga-transjakarta-rp1"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T02:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Terjebak Banjir 2 Jam di TB Simatupang Jaksel, Warga: Mau Putar Balik Juga Stuck",
+    "en": "Stuck in Flood for 2 Hours at Simatupang TB, South Jakarta, Resident Says: Trying to Turn Around Also Stuck"
    },
    "isi": {
     "id": "",
@@ -135,16 +50,118 @@
    },
    "sumber": {
     "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX1J1SkptQzFTTEc3aHpzcWNuMnBHWEJsWlU4SFUxYmhJNUtlVmlob1RPU013WVNIbkVFOGlCVXFJNWRqbUlMa1FzRlRFZ0tSQTdWanY3N2JFMzE3VUZiSjh2MWd3d0RFVllrTk03WVFKdUREMWRkZHdWcEVQSUJ5WjRuZTNHdTRlZDhmTTNqWFJCMnNpazBDQVZNeFkxT3Fiay10d0I4QXdoUktkaUJ0YnZOZVFRZGhvUE43WHpBb1FPMmtyc1hlbnM4VXc?oc=5"
+    "url": "https://megapolitan.kompas.com/read/2026/12/01/22452841/terjebak-banjir-2-jam-di-tb-simatupang-jaksel-warga-mau-putar-balik-juga"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-11-23T10:45:07Z",
+   "waktu": "2026-12-02T02:50:00Z",
    "media": 1,
    "judul": {
-    "id": "Berita Terkini Harian Kurir Ojol Tewas Tenggelam Di Depok Terbaru Hari Ini",
-    "en": "Berita Terkini Harian Kurir Ojol Tewas Tenggelam Di Depok Terbaru Hari Ini"
+    "id": "Banjir Kepung Jakarta Selatan, Pondok Labu Terendam hingga 1,5 Meter",
+    "en": "Banjir Kepung Jakarta Selatan, Pondok Labu Terendam hingga 1,5 Meter"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikNews",
+    "url": "https://news.detik.com/foto-news/d-8779245/banjir-kepung-jakarta-selatan-pondok-labu-terendam-hingga-1-5-meter"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T02:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Lumpur Tersisa di Mana-Mana, Warga Pondok Labu Berbenah Usai Banjir",
+    "en": "Mud Left Everywhere, Pondok Labu Residents Clean Up After Flood"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikNews",
+    "url": "https://news.detik.com/foto-news/d-8779371/lumpur-tersisa-di-mana-mana-warga-pondok-labu-berbenah-usai-banjir"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T01:35:38Z",
+   "media": 3,
+   "judul": {
+    "id": "22 Driver Ojol di Cilacap Jadi Korban Orderan Fiktif, Akun Terancam Sulit Dapat Pesanan",
+    "en": "22 Motorcycle Taxi Drivers in Cilacap Fall Victim to Fake Orders, Accounts Threatened with Difficulty Receiving Orders"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunjateng.com",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnVzX1NkOUVWWFl1TXlDZUlHamhGWW93N0s3bVFFUzMydnhvZzZJVVpvWVZyaWxqMTZEQV9PRm1ENUlVVlByZEY0TmNUSzZUbzVCb1dFektPaHhORGFtd21PVUxzOHdMRllJOTZoR29lZ1NCR3lXX3MzTU1ETG5QUDBqVUgwSnBCYllENk9aa3FCRWFIdktsQklfUVpFM2JVMUN1Nk5COGFUSWxzUUU1b2VYZ1NicnJHNlU2cXZ3Ry1VcWtnblJSWkpQYjRwR2ZNTkE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T05:18:29Z",
+   "media": 2,
+   "judul": {
+    "id": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026",
+    "en": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "SuaraGarut.ID",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGeDF5NHhObkxDejlPZzJSTy1LYVJqbU5VbUNPYzV2cFJ0U2ptLWU5TlUxWnVCLUFKRGxfU1VNeG5kTzhmWGMtSnFmOXl4RVZSRV9BVkpCSTJ1cjczdmxR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T03:14:36Z",
+   "media": 2,
+   "judul": {
+    "id": "Pernah Gugat MBG ke MK, Rega Felix Kini Jadi Driver Ojol Usai Kampusnya Ditutup: Izin Dicabut",
+    "en": "Having Sued MBG to the Constitutional Court, Rega Felix Now Becomes a Motorcycle Taxi Driver After His Campus Was Closed: License Revoked"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TribunStyle.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT0ZlOXF5bFpxZGhpOFA0NjFyOGo3OE92enBMT1pwRmRzaWxYT3FKVUUya0FkMldfRnM1N0YzeGRUWEd2amI5QjhtQ1g3VVRhdXYtcWdRYXV6eFNiVDRfWW1HZkVUdlJMWG1hXzlFbVJ3TGRnMUl1SDlTVnJ5OVhMeVlla1JTQ1BkUTczSG5ScnpWLUZUSGp1V19LWmFxMWhBazk2c0JleDVJWmM3YmlxZXZFSy14ZE9qMzNFLTJraEJpNmMzNlRhSk1salJUUQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T03:12:16Z",
+   "media": 2,
+   "judul": {
+    "id": "Ojol Diduga Dikeroyok Rombongan Pengantar Jenazah di Bontang, Polisi Telusuri CCTV",
+    "en": "Motorcycle Taxi Allegedly Robbed by Funeral Procession Group in Bontang, Police Review CCTV"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kaltim Post",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTgwbmJ5SzVjVi1wajZuYWNCNkxTN3NoeDJmeTJ5UlNaMzBwQWxPTmNUUWk3TEZObDd2alVZcjNwMjlFeGtqZUl6eTY1emt2V3pWTHktRlYtcDUxS2s4UFJ4X0VOT1ZISnBWZ1doWDBaT25MRkx2R3d5c2FzT2l4SEVGYWJlLUg2c0gxcFBHVVJrRTFITTg2SmR1LUQ1dWdGWFBxSGZYZVU5bmNFQmUwNWl0X1VuZGlkdEFz0gHAAUFVX3lxTE1pQVhLUDJxcjJ2SFlyQy1GYW1jVEdWNHNwQ1R6dXNPQmpuaVJvYUZZWnlfSGN0Rks2X1BxM215ZlhDYkJkYTVsaXh3X1haTGFwSk9YM056YmNhX19zVEVTZnVHNHZmSk1xUjZGVlliY29RbU43U2lETUpSME41empVaGdJNmg3d2c1RWxGYzFJMTA4OVg1RUE2eGFhYjdWMVFxRnBiUmxhbWhaSXZydXE4VmxNYVMwcUVOcDhYQ3drag?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T03:12:15Z",
+   "media": 2,
+   "judul": {
+    "id": "Foto : KPK Limpahkan Berkas 3 Tersangka Korupsi Digitalisasi SPBU ke JPU Halaman 1",
+    "en": "Photo: KPK Submits Files of Three Suspects in SPBU Digitalization Corruption Case to the Prosecutor's Office Page 1"
    },
    "isi": {
     "id": "",
@@ -152,126 +169,41 @@
    },
    "sumber": {
     "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16X1ViYzBNTEZLVzdtTHVZRG9QZk5qVTFkTk9hR3BMbzBvZVJGeHJQelhkMzdYbWxVa0lYSUNiNjRWbTRXRzVrQ3g3a0l0TUo3Z1pGZl84UnlteUlZMk03ZmNMeWFhcjB0R1ljY2tibw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZU1oQWdIY3p2OUJVT0daRlA0b1JfTkxxZF9WVUY5dUFTQ2FBT0FJQUw1OEdrMVlNX1lNcEpVRkxXWW1lYW9rbEtqeVo4Y0U0X1YxdnBNbkM4aGJoSU93M2E5TEpfMzdZN2paQUJfVnh3YURlanNzWUhSS0kxei14QkN3ZFFFMERieFlWUmZWM2ljZTBkd1djcUlGZUUwSnpBUlNXSmlUMWNtYVpWY3lRVzZ2dDhSb0xCdXRBVVhmaTFDQTZl?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-11-23T10:39:49Z",
-   "media": 1,
-   "judul": {
-    "id": "Hadapi Ancaman Banjir hingga Gempa, Pemkot Jaktim Perkuat Kesiapsiagaan Petugas",
-    "en": "Hadapi Ancaman Banjir hingga Gempa, Pemkot Jaktim Perkuat Kesiapsiagaan Petugas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Tribunjakarta.com",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdVo2WXhoVDk1Z1BpWUMzbGN1dkJLNWh5bVU3MDhjX1Rpd2JWRVRBcXJNQW1wa1RtMllRUnZ6QnR4ZVRfR0ZBcm5mM2lrS3N5OVFSWXNsQ0pfd1lWYUxkSnVVelVtc3lEV1JQSng2Q1M1cDg1Z0Z1VVI5X0pMeDE4QVhpT09QX0d1M2F3MFlCNy1YNjNyRHhlRjVvQkVkVkJvUTFRdXdEVzdwMXhEY2d3ZlUwSXYwRFhiMWJscF9JNkhuZw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T10:08:29Z",
-   "media": 1,
-   "judul": {
-    "id": "BNPB Laporkan Banjir hingga Longsor, Sejumlah Rumah Rusak dan Jalan Terputus",
-    "en": "BNPB Laporkan Banjir hingga Longsor, Sejumlah Rumah Rusak dan Jalan Terputus"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "rmollampung.id",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkZyNklTZVNpcVlfWTZmU2UybG1oSHdFWmFabmhvMGRiWTV4T3VNeXQxa2FNX0lENGxUWF9odERHejhXdDBqOGhQeFBpajFXMkVmamdFT3kzenVwZzRrcUNzQlNQMUpncEg3MWVuUHhSV3ZIVjlwMzdXVGFyVHU2S1hUeFpYZmVBWUl2N0UyZFZlYjJpM0N1RHUyM2NjN1E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T09:52:14Z",
-   "media": 1,
-   "judul": {
-    "id": "Banjir dan Longsor Melanda Sejumlah Daerah, BNPB Catat 14 Kejadian Bencana dalam Sehari",
-    "en": "Banjir dan Longsor Melanda Sejumlah Daerah, BNPB Catat 14 Kejadian Bencana dalam Sehari"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "www.vibizmedia.com",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU3F1akRLZU82MHFObE56M0hLN29FT1ZwMDR2VlgzN0JxSkEtSWxzOVRtTDhvR3U1WGQ2ZW9XS3E2YnV2TDZMX1I0WWlXZ0lESTByc0JzTFE1Yl9Yd2tSd2RVMG94ZXdUb1RiYjRQMEk4Vm1OMk5oNUU3dVlrWUMycmZyMXRxMDI0dWRYV1U5MlNfbzZzYnVJcjlBQWRKVzZ6YVFmRXVoeC1nLTJpaGItcDhoTEt6NTBKcXBocGNDcnVDOEhrUEVqR0k4VEJ1eWd1?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T09:44:11Z",
-   "media": 1,
-   "judul": {
-    "id": "Bahlil Tetapkan Target Cadangan BBM dan Elektrifikasi Desa",
-    "en": "Bahlil Tetapkan Target Cadangan BBM dan Elektrifikasi Desa"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Lensa Hukum",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yUHRQc0JCV3J0WFFEWGFSeW43X3ZVdE9UaVFHQW1WYkZLdlVsZ092SWpmWV94ampFWTNxTnJndGRZVTRvSjlxOVk2alJ1ekdyS3FFU2E4dXY0ZVNra2NVeGM5a0VoTmY3Y1hXODMydTdtZXNpOTRuV0p3?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T09:08:15Z",
-   "media": 1,
-   "judul": {
-    "id": "Strategi Iklan Brand Makin Kreatif, dari Jaket Ojol hingga Aplikasi",
-    "en": "Strategi Iklan Brand Makin Kreatif, dari Jaket Ojol hingga Aplikasi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Marketing.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DbkdHcVdYcnJHR25wRnpmRHhUYkxPSlAyZ3I1OHktUjI3Zl85VUE0ajJHRzRZVlRsems2RHNsRlFMOUwwYWdfZFJKQV9QcHFzel9rbWhYbS1Wd005TkNCdW5QdjRzOEFQckE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-11-23T03:00:53Z",
+   "waktu": "2026-12-02T02:38:49Z",
    "media": 2,
    "judul": {
-    "id": "Setoran Pajak Kripto Melorot di 2026, Pelaku Industri Soroti Skema Tarif 0,1%",
-    "en": "Setoran Pajak Kripto Melorot di 2026, Pelaku Industri Soroti Skema Tarif 0,1%"
+    "id": "Digeruduk Ojol Maxim, DPRD Karawang Beri 4 Rekomendasi ke Aplikator",
+    "en": "Maxim Motorcycle Taxi Attacked, Karawang Regional Council Gives Four Recommendations to the Operator"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "KONTAN",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcEk2U0IwWXE5OFNLUlMxQTJaV1o3cldBQ1BMUzdubjZ2amh2cUc3elkzdTM5QTdmN3VyR0I4UUNtS21ZNzZwVzdISVB1X3hSZ2NxUHZRU1NCSWcxSGpsY0o4bEJsOV9DVXBRdGUzaExOcW9RaTh3TFdKb1pzZV92UG43eF9xOGZnSF9zZ3VkUGl0VE9sTUNydE9hTzV5OUpjS2xvN0xGT0ZiOXFh?oc=5"
+    "nama": "Radar Karawang",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1Vkd3luYTk0aExqaVNtX0g2bER3d3JxM04xc3BPeW1qdENRODBFcGhwTzJOeXVMWVdZejBhTjZHUURwX1h6eFIyYWxJZVg5RXRzQUpEQTU3TmxIbWt4NHdBRFZ2RTU0MWx5b184U28yVDc0OFd2Mk9iQXZCYnhzemJrQQ?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-11-23T08:45:00Z",
+   "waktu": "2026-12-02T05:14:00Z",
    "media": 1,
    "judul": {
-    "id": "Green SM Bike Tutup di RI, Driver Ojol Punya Waktu Sampai 25 November",
-    "en": "Green SM Bike Tutup di RI, Driver Ojol Punya Waktu Sampai 25 November"
+    "id": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026",
+    "en": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "CNBC Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU1BmVDU2MXEtUEIyYkREb3A0WXl1Skk0WjBWOWVDY2R5S2hlN3ltbnhxaEphSFVnUmVOLXlHQnR4Ym9mcTluQkxpNGtHd25PYmw4U3BCcXhuSE1GQlpkWVBNQXZpeUtnV19aQ3Ezbmp5UW5LZGxxV2Q2b2VWMUphNkFPakRscDdFY2VTdlpCRFZ1b2w0bWxrWWhrUFNsaHp1bGxXLWZTU2ZTUlhqVURhVktXMXBMX1VhWnRLNGp0Y0k5dXo5OUx3?oc=5"
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObThwZEczRlN1ZDJjcE1RbXZpakRuaDV2azZMTnZGOWNhTGNjczBpZjBtdUtETUpvMEtIT2VMNDFpdkNULXJFREVucW1CQWlMNW50dlNMbEF1UHJ3TXhkcllSZUNKYjVYeGFLWkZWeW1ybGtWbzlBZDNhR1BZaG93bHNmY2NVYmdzSjZLa2E3UUxuS1lBZlJqaXMyenZGM1daT3RfZmFuVzdsWkNPam8xMXI0eXpqaVRVTkJQaFhBaXpNQnZhaVFF?oc=5"
    }
   }
  ]

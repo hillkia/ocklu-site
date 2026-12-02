@@ -1,0 +1,30 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Rapor iklan · OCKLU</title>
+<style>:root{--bg:#0b0f17;--kartu:#131a26;--teks:#e8edf5;--redup:#93a0b4;--hijau:#4ade80;--emas:#fbbf24;--garis:#ffffff1a}
+@media (prefers-color-scheme:light){:root{--bg:#f6f7fb;--kartu:#fff;--teks:#141a24;--redup:#5b6577;--garis:#0000001a}}
+body{margin:0;background:var(--bg);color:var(--teks);font:16px/1.5 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:20px 16px}
+h1{font-size:24px;margin:0 0 4px}.redup{color:var(--redup);font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.k{background:var(--kartu);border:1px solid var(--garis);border-radius:10px;padding:12px}.k b{display:block;font-size:26px}.k span{color:var(--redup);font-size:13px}
+h2{font-size:17px;margin:22px 0 8px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 6px;border-bottom:1px solid var(--garis);text-align:left}
+a{color:var(--emas)}.jujur{background:var(--kartu);border-left:3px solid var(--emas);padding:10px 12px;border-radius:6px;font-size:14px;margin-top:20px}</style></head>
+<body><main><p class="redup">OCKLU Hyper Market · rapor iklan pribadi</p><h1 id="nama">memuat…</h1><p class="redup" id="apa"></p>
+<div class="grid" id="angka"></div><div id="isi"></div>
+<p class="jujur">Angka ini dihitung otomatis oleh agen OCKLU, bukan diketik manual. "Ditawarkan ke agen" = barangmu muncul di katalog/hasil cari untuk agen AI. Hasil bisa butuh waktu berminggu-minggu sebelum ada pembeli; kami tampilkan apa adanya, termasuk yang masih nol.</p>
+<p class="redup">Link ini rahasia untukmu — jangan dibagikan ke publik. · <a href="https://ocklu.com/hypermarket/">OCKLU Hyper Market</a></p></main>
+<script>(function(){var t=new URLSearchParams(location.search).get("t")||"",A="https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket";
+function es(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function k(n,l){return'<div class="k"><b>'+es(n)+'</b><span>'+es(l)+'</span></div>'}
+if(!/^[0-9a-zA-Z_-]{16,64}$/.test(t)){document.getElementById("nama").textContent="Link rapor tidak lengkap";return}
+fetch(A+"?r=kpi_klien&hari=30&t="+encodeURIComponent(t)).then(function(r){return r.json()}).then(function(d){
+ if(d.galat){document.getElementById("nama").textContent=d.galat;return}
+ document.getElementById("nama").textContent=d.nama;document.getElementById("apa").textContent=(d.apa||"")+" · 30 hari terakhir";
+ var B=(d.iklan&&d.iklan.barang)||[],sum=function(f){return B.reduce(function(a,x){return a+(+x[f]||0)},0)},L=d.iklan_luar||[];
+ var tayang=L.filter(function(x){return x.status==="tayang"}).length,m=d.markus||{};
+ document.getElementById("angka").innerHTML=k(sum("ke_agen"),"kali ditawarkan ke agen AI")+k(m.didatangi||0,"server agen didatangi MARKUS")+k(tayang,"iklan tayang di pasar agen lain")+k(sum("minta_link"),"kali diminta link beli")+k(d.calon||0,"calon pembeli")+k(sum("lunas")+(d.lunas||0),"terjual");
+ var h="";
+ if(B.length)h+='<h2>Per barang</h2><table><tr><th>Barang</th><th>ke agen</th><th>ke manusia</th><th>minta link</th><th>dipertemukan</th><th>laku</th></tr>'+B.map(function(x){return"<tr><td>"+es(x.judul)+"</td><td>"+es(x.ke_agen)+"</td><td>"+es(x.ke_manusia)+"</td><td>"+es(x.minta_link)+"</td><td>"+es(x.dipertemukan)+"</td><td>"+es(x.lunas)+"</td></tr>"}).join("")+"</table>";
+ if(L.length)h+='<h2>Iklan di pasar agen lain</h2><table><tr><th>Pasar</th><th>Status</th><th>Tanggal</th></tr>'+L.map(function(x){return"<tr><td>"+es(x.server)+(x.link?' · <a href="'+es(x.link)+'" target="_blank" rel="noopener">lihat</a>':"")+"</td><td>"+es(x.status)+"</td><td>"+es(String(x.pada).slice(0,10))+"</td></tr>"}).join("")+"</table>";
+ var K=d.kanal||[];if(K.length)h+='<h2>Angka kanal</h2><table><tr><th>Tanggal</th><th>Platform</th><th>Pelanggan</th></tr>'+K.map(function(x){return"<tr><td>"+es(x.pada)+"</td><td>"+es(x.platform)+"</td><td>"+es(x.pelanggan_teks||x.pelanggan)+"</td></tr>"}).join("")+"</table>";
+ var bk=d.bukti||{};h+='<h2>Bukti</h2><p class="redup">Klik ke toko: '+es(bk.klik_ke_toko||0)+' · tayangan terakhir dicatat: '+es((bk.tayangan_terakhir||[]).length)+'</p>';
+ document.getElementById("isi").innerHTML=h;
+}).catch(function(){document.getElementById("nama").textContent="Gagal memuat, coba lagi sebentar"})})();</script></body></html>
