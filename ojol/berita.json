@@ -1,7 +1,24 @@
 {
- "w": "2026-12-03T11:30:46Z",
+ "w": "2026-12-03T16:07:11Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T05:56:26Z",
+   "media": 6,
+   "judul": {
+    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
+    "en": "Ministry of Defense's Bacadnas Prepares Komcad Training for Motorcycle Taxi Drivers, Farmers, and Fishermen"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Pikiran Rakyat NTT",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1A0NjJKdmNQcFFZZDBtUlM4YWNEaUZ2ZTlsSG42RG9IWUJIVFY5eHRpbERXQmMzMUpCSnIxRkEtd0lqOElRV0lzRDdLb1ZBZ0RtUmI5dmh3c1lnaENkamdTVEVxSXFxa0luMXRuUUgtWUprMWpxX3RGdFM1Zmp5ZVdkZ1NhcFdkbGJPaWJFRC1Db29vYkpFX2NsMTZ0TnNDS1F1N2R6amR3bWRQYjNFQTFlRnNUaE1IcDNVWklHQUl5Qm5EQ2pUczkyRDd3aUhOTld1bk5Ic2RzLWs?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-02T19:00:00Z",
@@ -17,6 +34,40 @@
    "sumber": {
     "nama": "Bisnis Indonesia e-Paper",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjNGRWl5ZE5jcF9uSHU0V1BSdUkyMFlTYVhrdENiQzN0bXRtTUN3V0JTUkR6NXNsaTlTTlUxclQ5bEdaVjRlcnR5VFdvMmNMdWNLU0k3QWRGVl9QMHZROTNhQ3plenZnSVU3dHI0ZFpvQ0lzdDFyY25jTzNzUmlSTnFrQWJqZ1I2MWtUUkl2U0xsMC11SDFfZnB4eHVuQUFTRkJ3d1lmTWJqOGlwczBpdnJMUlZ6OHc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T11:01:00Z",
+   "media": 2,
+   "judul": {
+    "id": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun",
+    "en": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "KajianBerita.com",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOEVxRWZJaWREZFI4eE83dHBqVDREMUU5OEY4Tm93cW5CalJaX0tuZ0huNlZ1eW0zUlZHVVUwUlB5QzN2T0Q0eTNRbzFPanRLd00zYjlHeTF2QTFoQzRYT1JvVnl1V2lFdHo2cVQzZXVvb2RXU09tam55a2EyU2J5VTNxSQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T10:42:39Z",
+   "media": 2,
+   "judul": {
+    "id": "Motor Ojol Hilang Saat Subuh di Palmerah, Dua Pencuri Ditangkap Berbekal CCTV dan Kunci T",
+    "en": "Motor Ojol Hilang Saat Subuh di Palmerah, Dua Pencuri Ditangkap Berbekal CCTV dan Kunci T"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Wartakotalive.com",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdzRKQ1pqa0NnQnhSN1F6WXF5S3ZXU2Jiclp0Yk53dk0xZHpaV2p0eFZTb29Pend2QTVWbGQtdnNqMUF2cDNhNlJzMXhQeV9fX28zVE5FOHJJM0dBaE5oUTY4U0lDc2lab0JRTG12RlB3U1lIWXhuMkZiS3cxX0RrRWRIUFZ5TWhqSlNobXpqUkh1M1Z1ZjlPazFhcTMtelhHS0hvWUZGSlR4UGwzV0w4ek83d3dBeEtyUHNXMzlTcXFUalZTZUdkdzVOMWN5T0ktZ0E?oc=5"
    }
   },
   {
@@ -38,6 +89,142 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-03T06:00:00Z",
+   "media": 3,
+   "judul": {
+    "id": "inDrive Ungkap 49 Persen Pengguna Ojol Surabaya Nilai Tarif Belum Adil",
+    "en": "inDrive Ungkap 49 Persen Pengguna Ojol Surabaya Nilai Tarif Belum Adil"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Media Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbDFqb1QxYmg5U1FCc3ZDMG40V2l3X0lGa2VrU1NpQ01TWHptOS1pRzN1Sk1jQWREbkpRSkFaME1CWXE4Z180U1B6eUJVRm5pVHZpamtJb3g5RHBRNEtCLWJOR2MtaC1YUEZKWDl3Slgyd3llS3d0TzZaa2hNRGpYYWhlb0hUNHdoX1M5bFJZZ0dHVEVadVJubXN4NGxTWG5BME9NMVd0YmpweFJXUnN3NDgwa2ZCTXNzMUFZRXgxSzRRYVhoUW90cXI1Z1Q5QkJLT0dQR3JvVmh5LVBQZE90YkZNemN1Zw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T08:43:10Z",
+   "media": 2,
+   "judul": {
+    "id": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan",
+    "en": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Poskota TV",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTndWRWpMRzI0R3NxQVpabDFfRjVoeGpKTm5IOGdxRlFvUDFnSEVhczZrR05IVEdFVVJCZkJGMEJoOXdIMk9FbGxxVDhtU2hfblh6QzRXOGFnMEVNMW56LVE4QWdZMUlYSm5MTlZxWV81NVZ0Tk82U215VWVZTEt0WkdvRXVCd3AwZXo4dzJZUnAzUFY1T2o4ajBQQ05QN1ZWeGQzb0xxSWFqR2Y0czVSSUNaSVFveDdDa2xmWV9wSnhWZHdfTUVIV29WN1loQkp2?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T08:14:21Z",
+   "media": 2,
+   "judul": {
+    "id": "BAZNAS Buka Ruang Curhat, 98 Perempuan Ojol Jalani Skrining Kesehatan Jiwa Gratis",
+    "en": "BAZNAS Buka Ruang Curhat, 98 Perempuan Ojol Jalani Skrining Kesehatan Jiwa Gratis"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Langit7.id",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXNKbkY5YzFLeTNJZGVzb3BoYlFKdTVrczEtMWQzWlVVbXdrRWRCQWZJZGZRYXgzRGg3eG1KVzYtSWtRQVV4V3dzazB1RXViaFFUWE1tZHhYRnZUcnJuNHZZSWRjUjJHTm1wUVNhTmgzUk5TVzUxcjZzUUs1RlN1aHRFazdtcE8yVFhpTEZrakl3VDIycjl0Q1pTZE10c2p2Zkg5MGtFSlXSAa8BQVVfeXFMTlV4Y1o2a3lNNDFPcVkxLWhUUThGb0RaSjdzUzlNLVE1UjAyTXRteHhvcnR3Xzl6TFB5WXFFaHd6TWhUYnZVODk0bWZRdGhDQzRTQnlqT1Nid0JMeURmb052V0I1bjN0NXpDdWVDejRzODNvamNIUVN4WDRuT1N0UXd6eG1TU29qNkY5SFZMbTBmMmE1Mm5QV3g2VEUySDF5Sl9BQUFVZmx2YVJabmM5NA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T08:09:21Z",
+   "media": 2,
+   "judul": {
+    "id": "DP3A Kaltim Siapkan Terminal Khusus bagi Pengemudi Ojol Perempuan",
+    "en": "DP3A Kaltim Siapkan Terminal Khusus bagi Pengemudi Ojol Perempuan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Benua Kaltim",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVlzbUNzWHdxLWNaQmdRTjk5ekRzU2d4cHZfejRkZzY1LUYzTjczeXpMNkdzc2laeklKWjcxeExINzZlMjR3QTJveXlNUE9mc1pHOFNLZ0JrV0JSUlY0Q05PWlg1QkRPNU9UQ2l1RnE5aFNjY3RHNm4yOWtyWlVOYU1fRzR1c1M5MWo3Q3NuaFVkTUU5bDI0ampTSF9HVUtTTUNobExENDk?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T08:09:11Z",
+   "media": 2,
+   "judul": {
+    "id": "Anniversary ke-5, Ojol Bojonegoro Bersatu Bagikan 1.000 Nasi Kotak kepada Pengguna Jalan",
+    "en": "Anniversary ke-5, Ojol Bojonegoro Bersatu Bagikan 1.000 Nasi Kotak kepada Pengguna Jalan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "SuaraBojonegoro.com",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZDhUZ1BVZm9SUVIzeHNTcE1uYk5JSnVUOWFHaVBEQXFXeXlsVW9ld0ktem5TMHprbzJxZmd2eGRaSFBMU2cwQ2RyNV9FU0VFaGdMMzUtd2toSkJPWnFhSVA2b1RMR0FsRjV4SUZsQXpYUU9EZjEzckFCNVR6ekZLMU5CdEs2ZE5oejNLQWRWT1d1OWxpM3pqbjEtVHEtMTAyRkZ4YVdfQjY2ZkNiN0dJa2lqamtoSGM?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T11:10:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Pemkot Serang Siapkan BPJS Ketenagakerjaan Gratis untuk 13 Ribu Pekerja Rentan, RT, RW hingga Ojol",
+    "en": "Pemkot Serang Siapkan BPJS Ketenagakerjaan Gratis untuk 13 Ribu Pekerja Rentan, RT, RW hingga Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kabar Banten",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZG5peDNhVnpVSi1HNnZhcGZ3aHJVbzdZVWlWcTMzeTdGT1NvcTJMMlNsLW5SaTlvbVRIOFd2ODhRdFpERk1OUkh1Qy1TRWZqN3ljM2ZNVC1JWE1tZVhkdTF1clQzbURQR25zd2c3cEJkY3hVUGVCaXc1MFlWbFMzWnFtZVVkTkhzM2k2eGlmZEhMMWNNdXFqQWdLMXRyeVQ2WHV0ZWtEM2gzbXhsZGRGZWVLVXFaZGhaNTNfa2V3aUk0bzV5MjlVTHFoYUFCRWhrcV9xNjd2cDFFZEpMZ1ltRWRTZk5UYWF1SjIzSFhQc21uckMzazdj?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T10:53:56Z",
+   "media": 1,
+   "judul": {
+    "id": "BNPB Ingatkan Ancaman Banjir dan Longsor, 28 Bencana Terjadi dalam Dua Hari",
+    "en": "BNPB Ingatkan Ancaman Banjir dan Longsor, 28 Bencana Terjadi dalam Dua Hari"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "https://benang.id/",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmc3UEJwRlkzZDdYcng4YXJSYS1yVlZRRHJwbWZoSEVCTC0wcFpLUk9qMmxjTk5GRkhSS0dPMmE2REN4RTVKRTVMbmNib2tVRThWS1lpU05TS1p3YzMtOFE0bEJBUVBQZXlfbVQzZk5BWTViZ3BQZGNlMGpYU0ozaERnYWoxMVlKQmI5SVFNaTVZRHJBenpiMg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T10:51:40Z",
+   "media": 1,
+   "judul": {
+    "id": "Viral Ojol Diduga Curi HP Korban Kecelakaan Truk di Flyover Pancoran, Aksinya Terekam Kamera",
+    "en": "Viral Ojol Diduga Curi HP Korban Kecelakaan Truk di Flyover Pancoran, Aksinya Terekam Kamera"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunjakarta.com",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVk9fUUdMbS1rWU9PUTZfX29hck9ndVd0aFAzQnQ5c21qLWdkeXNybTRKRUNLSmFqZWNhaXFQNDN4Ym5sRE9pWHVuay1VTFRjSkVkTW1YOXB6UmdJQ0RJMnQzZlFOdEhnaE1lUGkyOXVKb3FXdGJlZnlHc0VlMlJuTXoybmJlV05xLTlSdEx4N1lGWS1ScVlWSU93VXkwaU9IX0J5azY2SWY5VXRfbVUzU0Vtd2hJRHZaTFlxMzQxejNhVWdENDhweWN1X0J1LUxtZmI4?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-03T02:54:17Z",
    "media": 2,
    "judul": {
@@ -55,19 +242,104 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T14:00:00Z",
-   "media": 5,
+   "waktu": "2026-12-03T08:18:00Z",
+   "media": 1,
    "judul": {
-    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
-    "en": "Ministry of Defense's Bacadnas Prepares Komcad Training for Motorcycle Taxi Drivers, Farmers, and Fishermen"
+    "id": "Kenal Pamit Kapolres Purwakarta, AKBP Febri Nurzam Tinggalkan Jejak Kedekatan dengan Ojol hingga Masyarakat",
+    "en": "Kenal Pamit Kapolres Purwakarta, AKBP Febri Nurzam Tinggalkan Jejak Kedekatan dengan Ojol hingga Masyarakat"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Informasi.com",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGhURU5NLVZ0Y1Z0UmdkVzZENDVuLXdYcHhwX0U4T0poMHk1Vi1Rdnk1eEhXcmxnRlhud3h1dDJpSkx1b3RaRGFnekk4eUJkX3NhQTV4VjNfRnZmSUp2OXVsbW1xRkxGLXBzbVVmcjRIeGJqZTAwUVlwZElKajhhM1B5dkhaaExUUDMxSHhxSG5PZDV1VmZKbUJEWWoyQzZfcTQ1N3FGMHFYUTdtY3c?oc=5"
+    "nama": "VIVA Purwasuka",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcEZ4RS1qbUNxbXJLZ2dlTVVieWhBUlNFWXRkNGxJZjA1SF9xdi1IdDZwZ2dEQ1lKOUlxdEM1NXZCVVdBTmNQUXAxM1hDMWtmamZwUkljaVp4SmlfX2dFdXdOeXJzaHVUUUZ4ZXF4ZHoyUTdqWHBPSXdxZm1ORDBXUTU0R0VJOUxpeWhOZEQ2ZUd2ZHBKX0tOWjl3OVhIdFNFc3h0Rm1MNHd0S1dteDRhZlpzZHRtbjUwdzBWN2xiYXJPZF9CREZiUnl0emRpSkx1X0QzdkhGeldBSmV2MFlv0gHkAUFVX3lxTE1rZ285cW8zUFVreldPbG1XOWtlTll4QXgtcnNaNzhBYzVsaVhJQ3U3NFhsUnk2NEQ0N1F6UThRUlNVQy1PWElqV016RFpfUV9UZzFjcVZnMmdzVXlnSHBUSnNodW1URmNaQnM2N3dnRDdrS1VybWZoM0tCMFlrTVZaOEZSbl83NkY3QWZOeVVCbmpmWjdJSXVrVzVkOFBIMVYzVkhDWDZzcmttc1FIWmNIaFhQTFhFR2hiRTlKSUUtSU84NW1NbVpaLUpOdk5xT3haTk9HdV9kM1doczN1Xzd1WDQ1NA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T08:11:08Z",
+   "media": 1,
+   "judul": {
+    "id": "Awal Mula Anak Ojol di Medan Ketahuan Idap Penyakit Langka, Kini Sang Ibu Mau Donorkan Hatinya",
+    "en": "Awal Mula Anak Ojol di Medan Ketahuan Idap Penyakit Langka, Kini Sang Ibu Mau Donorkan Hatinya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribun-medan.com",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ1NFYTdDRG1jUkIwbzBNbzQwdUpXR3g4ZGNCWkRMd3BZMURiSFhQbTVxZzloYUNjRXNNUDRRQVVVdTJ4XzF5WXNwOUU0RVdaR3NYNDdnTkNScFZpazEyMzhiUFBrbVczUWhWRjFfV0RVTU9walFtTU4zaHFKWk9aSGVOSTQ1MmxCNm54cGpQVHJsMi1WNzltWHVHbGZBbHBTWlVEM2RzQUJhV1B4QW9DakFkeDMxc25kOUs2d0V4OHVZUWoxcHNoUlh6eFppa1JW?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T08:11:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Setelah 21 Tahun Tarif Transjakarta Tak Lagi Rp 3.500, tetapi Tak Semua Penumpang Bayar",
+    "en": "Setelah 21 Tahun Tarif Transjakarta Tak Lagi Rp 3.500, tetapi Tak Semua Penumpang Bayar"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWVTa3kwNzBWQnFnbFNmMkJMQ25Ic253dDBPSUY3Vm1zNUJXZi1xTGZwTTZrZjEtcWZBLUhVQ2F5MmxNcFJCbTlOYW9xLVR0amxpaXRYVzcxNGJQUVJMY3hWd0NOd1dVdzUtNUVDbzdScExtX1hwZVF6RnBZUmxXakpLYUxzb1QtOUxTMU5hSGRHV3lrT1dfeFVBVG5ON0xiQ1JsR0VxbHNOR0dlOWo1eU44QzlrOFpTMmtEZFFFZWVBakE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T07:42:04Z",
+   "media": 1,
+   "judul": {
+    "id": "Bayinya Harus Tranplantasi Hati, Driver Ojol di Medan Butuh Bantuan Beli Susu dan Popok",
+    "en": "Bayinya Harus Tranplantasi Hati, Driver Ojol di Medan Butuh Bantuan Beli Susu dan Popok"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribun-medan.com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONnRsQlNieUFfN1BETC1UMGJpOWVfaFpIaldKTEk2MURFYUVkR0dnX3htcGs4cnp3Z1d5NWhIdHlOYjNXd0dEVGxfS3pYbE50Vzc5TzZvOUNuZjk1YTJ5ejQ4QmFxRDFFb3FXSEx3bmpnU3JXU29hYUxiNmtGN3BPX1BHWlpaRmFoQW5yVklXcnRUZXZnc05BTnpfYi1uVjlvMUxaUTU1V29ZRjNyVi1CLTVFZFc4WHp1blR5bmI2ZWkySkFvUmIw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T07:39:31Z",
+   "media": 1,
+   "judul": {
+    "id": "KISAH Bayi 1 Tahun Asal Medan Harus Tranplantasi Hati, Sang Ayah Pengemudi Ojol, Kini Butuh Bantuan",
+    "en": "KISAH Bayi 1 Tahun Asal Medan Harus Tranplantasi Hati, Sang Ayah Pengemudi Ojol, Kini Butuh Bantuan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribun-medan.com",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNjRYR0pOSzRxZlRkNnAyUm04WF82c1lFeGZwMWd5MEdhMXVMWVRvMGVEWXlxemhZU2hGZHBhTGpUc3cxcXJLV0pKYUMtR2dhYWZsZVhxbC1YNkNLNjVWWEhFalAtaVpfVUxXTVdQQzhUcnZySzEyLUZ3LWllRUVfdVJnTHE1b1ZhYmI0di1LWDZibmNMc2RMVnhyLXlOOW5RTnd6MFdaSWx0SW0wZEowOGZaRkFxWW0tN25kbHdVVEFtUHhuR1YyT2J4Q3RFT2VRbE16aGlpVUZodW5TRzg2Mm5B?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T07:00:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Maxim Blokir Permanen Akun Driver Ojol Diduga Berbuat Asusila di Bandar Lampung",
+    "en": "Maxim Blokir Permanen Akun Driver Ojol Diduga Berbuat Asusila di Bandar Lampung"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kupas Tuntas",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEUzU0lUWmhabHhoT0pjcTVIMGYyYVRPQWJwclVDb05IR2c3OVhfTWhHWElPTHh1aU5DbE4wMTduMUlydWF2Sml2cWRneklBZ0NLNWluS3ZpX21iU29mSkRad3pEQ0xBamZ6eFFPendPUkFuc0QwcjczZEkxOFdncTJGN2tZR0l5TDNwRnM3U1JNcjdxTFA4dTVpbmhzMkVvdGwzUlhoUHZNNnlSUjZqN3RFUQ?oc=5"
    }
   },
   {
@@ -89,87 +361,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T02:26:03Z",
+   "waktu": "2026-12-03T06:37:00Z",
    "media": 1,
    "judul": {
-    "id": "Nasib pilu dialami seorang driver ojek online (ojol) GoFood di Kota Medan. Sepeda motor yang digunakannya untuk mencari nafkah dilaporkan hilang setelah diduga dibawa kabur dua orang saat dirinya sedang mengantarkan pesanan pelanggan.\n\nPeristiwa tersebut disebut terjadi pada Rabu malam (2/12/2026), ",
-    "en": "Nasib pilu dialami seorang driver ojek online (ojol) GoFood di Kota Medan. Sepeda motor yang digunakannya untuk mencari nafkah dilaporkan hilang setelah diduga dibawa kabur dua orang saat dirinya sedang mengantarkan pesanan pelanggan.\n\nPeristiwa tersebut disebut terjadi pada Rabu malam (2/12/2026), "
+    "id": "Perut Anak Terus Membesar karena Penyakit Langka, Ayah Ojol dari Medan Berjuang Cari Kesembuhan ke Jakarta",
+    "en": "Perut Anak Terus Membesar karena Penyakit Langka, Ayah Ojol dari Medan Berjuang Cari Kesembuhan ke Jakarta"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVpWWWgza0tZTi1RWlpTZGhjX3lleUMtQ1NGSWlKNm1MakhjdXZyWmtWNW1vQTVfNUlKZ19QWVl5TDVhSWdpbXhOYlBzWjQydlF5TEhuZFh2cUV0VDdIM0FCc0hPOGRxUHB3QTc2MDlhZk9sX29yN2ZIcE94NjZqckVqTHRwMDJMSjhUWlhpYWhiSGdIbmJjQmVvMGI2WmRfMnRqYy1uQS1ZWUh5bjNwT2J2Mk5fQ251R0tleDZiYkxSVFBhQjNYT2NNV0RvTHBwSWVBa3J3WGtaY2NY?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T02:09:52Z",
-   "media": 1,
-   "judul": {
-    "id": "3.915 orang dinyatakan tewas akibat banjir bandang Nepal",
-    "en": "3.915 orang dinyatakan tewas akibat banjir bandang Nepal"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "ANTARA News Yogyakarta",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2NFWVpTMFIzMjVfaG0wU0V3elJvNDJJb0JMQUNCZ0JIbjAta2I3VkxpWjFyaVdhNDVfZlFkVFVaSnZjMmtyZVVHeGprUzhBeV91ZXV6Wm5rOFozQnI4amtieU9zUmdRZWxIYTN6VlZPWFF1MVRzcmN0bGlmODRzSXd3Vm5VRnFLbUlINFpwNjFOQnQ0TzFFazY2MExaaU0?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T01:38:32Z",
-   "media": 1,
-   "judul": {
-    "id": "Irit Juga! Segini Konsumsi BBM SUV Honda yang Lebih Mewah dari CR-V",
-    "en": "Irit Juga! Segini Konsumsi BBM SUV Honda yang Lebih Mewah dari CR-V"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikOto",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdTJmaWxmWVpYaENOLXAwZmRKUk95azhCTEp4Tjl6bkUybFJFaEJRVjE3cldMR05NYXM0a3NTXzNxQXVlSTFNZ0pQemExN2VIRDNPLUVPUDg1NnZnaWdhMTIyTUFQTWRXYXNaMEFUTDBTR0tzTTVCbzdxN3JMRVBCR1JpdEhmZ2I0WGxUUGhwTjAxa1o5WnJ0S2pDaTNLREdCM3YyMFJBb9IBrAFBVV95cUxQMzIxV3Jwdms4bVJiWUVYZDdZbkxKY09KbEtlaU1OM1MwdnBHck9nLUNhY0hPTlo5RHdiZlJtbEVRYmFFNmNfT291emRPSlA5OGhVdWI1d2NGdGJoWlRORXVwOEdxSmtCbE04RGliY1F1UWRCZlBhN1NnTnJHMlNOeUF4TVdIYVRYR29jTG5LNWIyLWZwejJxeFlJdFM2QlpCMlpVdmFYX2ZZVExv?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T01:32:19Z",
-   "media": 1,
-   "judul": {
-    "id": "Targetkan Lebih dari 100 Ribu Tentara Cadangan pada 2027, Pemerintah Bakal Rekrut Ojol hingga Santri",
-    "en": "Targetkan Lebih dari 100 Ribu Tentara Cadangan pada 2027, Pemerintah Bakal Rekrut Ojol hingga Santri"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Pewarta Nusantara",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNHJ5MDNWMWhhbzRXWDAydHRtRzNHWlpwcEhUTFdYQlBvWTdxczlUdjIzMkZZWEJibUNjZ0I2b3VEVWJEYVNZV2t5N3JLdkJ6cFBSMnFOT0k1WDhDNWRDUlZPVTNIR0ttWFZmTzY2YjRyc1laZUQ1M3llZHQtNU1kNEdHUVlnZUpISmRNUDFXSWlVelVxc2NXalpwRWtDcDZsNHF0OGZEMjY2SDJ6QmJpaUZQU0lIbEMxaGhPcm5sQ0lGbkRBVkotVUNOYzJ3WHJwVFM5UGc2Zw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T05:36:12Z",
-   "media": 6,
-   "judul": {
-    "id": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026",
-    "en": "Kementerian UMKM Targetkan Aturan Turunan Status Ojol Sebagai UMKM Terbit 2026"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "cwibc.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15NDNhekZDazh1RzRCYjRqZmU4MGpKYU81cm5aSEpHd1pLRHZhTy1MUm9GV0pGUVRyeTJkeGhMeW50bG1uck5UY1lzTXJZN3RvVWdFSi1mOWlfODM1eFpuSHJBS3J2QQ?oc=5"
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLTdYWWJPSy1Ybm0yeVQwT21meUc2ckEtN3o3ZTBydlJxeXNDU0U2alVUXzZpWXJFNjdLZ0Z3M3FLSE9Mb25qSHhTZFZOTUZoTmlrb09qV0lhUzNaM0RybThveEpkMTM4TVF4c3A2ZXJYUFBjUlZndDAzd1pyZnFfeDZlN1U4NU80YnVudzlFSW03MnVYdlV2cG16bmJvNWNCeFFsdzVkcnNVbmE3VWZseVctLTVqWE5jQ3pnd1RBalJKZ2hwRTlHeUFOd1FKQkt1WVoxbWVrOEQyYjI0bi13Zw?oc=5"
    }
   }
  ]
