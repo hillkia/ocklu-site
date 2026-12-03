@@ -1,5 +1,5 @@
 {
- "w": "2026-12-03T21:23:25Z",
+ "w": "2026-12-03T22:14:20Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -174,6 +174,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-03T17:37:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Bencana Beruntun Melanda Sejumlah Daerah, Banjir Asahan Berdampak pada 2.045 Jiwa, Longsor Tutup Jalan Nasional di Aceh",
+    "en": "Bencana Beruntun Melanda Sejumlah Daerah, Banjir Asahan Berdampak pada 2.045 Jiwa, Longsor Tutup Jalan Nasional di Aceh"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "SINATA.ID",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSEZCNmxwTXZiQ25SaDhsRjZOS0MwYWhDdktXLUhsd2tGdkdDc1hnSEZpdVBoT0NmUERYX0xSMXZFNEtoeTJ2SFVzZVYycjhMcEJkX3U3SjNGMzF0NXlfSk9BbEREX0hacFVqdHZrTk1qSTF0d0hMc1lyaGpBM1ZWSFZIdERpMk9QTndoTjc5Uy1XdVZpQ2Z1Z3dmSS1BdVJNYXdkbGlFdVltTUhyN29WRERlQU1mdHVPWW44Wk1iMzhlUFljazdYOElpMzJKTlcyN3NKVA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-03T17:09:41Z",
    "media": 1,
    "judul": {
@@ -221,23 +238,6 @@
    "sumber": {
     "nama": "Media Indonesia",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbDFqb1QxYmg5U1FCc3ZDMG40V2l3X0lGa2VrU1NpQ01TWHptOS1pRzN1Sk1jQWREbkpRSkFaME1CWXE4Z180U1B6eUJVRm5pVHZpamtJb3g5RHBRNEtCLWJOR2MtaC1YUEZKWDl3Slgyd3llS3d0TzZaa2hNRGpYYWhlb0hUNHdoX1M5bFJZZ0dHVEVadVJubXN4NGxTWG5BME9NMVd0YmpweFJXUnN3NDgwa2ZCTXNzMUFZRXgxSzRRYVhoUW90cXI1Z1Q5QkJLT0dQR3JvVmh5LVBQZE90YkZNemN1Zw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T15:45:20Z",
-   "media": 1,
-   "judul": {
-    "id": "Pelajar, Mahasiswa dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh",
-    "en": "Pelajar, Mahasiswa dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Waspada Aceh",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2g1V0x3azl3TEdGQThtVVJXbWE4SGtrb29xb1RkcTF0UVU5dll1OXRYajBXeENPM3hsbWlTdU92NTVCWEJ0Q0NGTkdzSW43RmtIQzkxUk0xQS1yVlZNNnQyWEhqTUprTFN3Z3FLM2NPU0JKZlpieF9VWjVfbHpZV00yY2dnRXBza1NDQ202S25qTlo2d3hPN0Vn?oc=5"
    }
   }
  ]
