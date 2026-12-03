@@ -1,7 +1,41 @@
 {
- "w": "2026-12-03T16:07:11Z",
+ "w": "2026-12-03T16:33:40Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T10:40:00Z",
+   "media": 7,
+   "judul": {
+    "id": "KPK Duga PT Djarum Pecah Produksi Rokok untuk Hindari Tarif Cukai Lebih Tinggi",
+    "en": "KPK Duga PT Djarum Pecah Produksi Rokok untuk Hindari Tarif Cukai Lebih Tinggi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.tv",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSlpJOVcxYWRaTm9QR21tRXctWlFRT2Npa0V1bjZjZVFveXpma2dZZEc4WlM0aXExd2JKVHNneWE3QlJUaFRQOFVaVGM4ZHU4NlpNVmg0NDRJa0NkcWNKZ2ZlODZVaFR2QnI3ZndtU1VwcE1HLUw2cnd0RDFGTGptbXI1MktEQnFDdXJpTHZpOVZ6UFBUdDdDLUZjVktCeHBSOTduRGlRWjhBbUxXSnpSOEE2TEFIZEI1Z3AxWEZ1WdIBxAFBVV95cUxPRkZPV1VxTTdELWQ0RUxvNl9qMXdvTExSUi1Ua0J3SXZ6UWxZN0hfWm5RdW5QRFduTlJKaEd1UUZaQmVNTUpRclZlODhuTy0zUFl6UnRGVHhVRzg2d3BJTEZQNTYwM3VLVjczY3k0ajc5VXc1VmNSOGhnbnJMUnNTdHBvRG9DQmxnMDdaVU1kUkVHREdFUkZGZDJTTjBuWG5OamVnQXlDUmpELWo4T2VmWmY5VmpIYVJtcWQzNDFsUURyYUZT?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T15:14:00Z",
+   "media": 3,
+   "judul": {
+    "id": "Update Kasus Djarum: KPK Ungkap Dugaan Modus Akali Tarif Cukai Rokok",
+    "en": "Update Kasus Djarum: KPK Ungkap Dugaan Modus Akali Tarif Cukai Rokok"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "RM.ID",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFAxRkxpWkhYYklTOUtBZFJUaUVYclVlck1BMDNvaHktZmlWMDNTeEpxZ0J4WWRPdGt3eEpFUE5jOE9vb3IxczU2UXVQeks1Ry04R1NvcFQwQzZoQ08tYjBoT1V6NWJqX19fOHdhOV9VOUMzdjFsQmNGR1piVEFJeC10OU5XWmF1MUIydGliYmZDRG9zSXlVWG9lRlBWUXM?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-03T05:56:26Z",
@@ -68,23 +102,6 @@
    "sumber": {
     "nama": "Wartakotalive.com",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdzRKQ1pqa0NnQnhSN1F6WXF5S3ZXU2Jiclp0Yk53dk0xZHpaV2p0eFZTb29Pend2QTVWbGQtdnNqMUF2cDNhNlJzMXhQeV9fX28zVE5FOHJJM0dBaE5oUTY4U0lDc2lab0JRTG12RlB3U1lIWXhuMkZiS3cxX0RrRWRIUFZ5TWhqSlNobXpqUkh1M1Z1ZjlPazFhcTMtelhHS0hvWUZGSlR4UGwzV0w4ek83d3dBeEtyUHNXMzlTcXFUalZTZUdkdzVOMWN5T0ktZ0E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T06:06:44Z",
-   "media": 3,
-   "judul": {
-    "id": "KPK Bongkar Dugaan Modus PT Djarum Pecah Produksi untuk Tekan Tarif Cukai",
-    "en": "KPK Bongkar Dugaan Modus PT Djarum Pecah Produksi untuk Tekan Tarif Cukai"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "rmolsumsel.id",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVdUX0FQOGpKZEFaN1NvWkRldDdiY1o3MjVlU1F3V3Q5aV9mLW9KYjYzaFA5UGlETkpzeGlhZVBGY2NrTWxncmxRbUpqZHBKVmhpTWJpdjNCckxidC1EZndIOGZNQ2hPaHRXS2gwcVpyTXNoWGNSVUxSaF9YMnBXVkdGdFNoYjFMcS1tYXRXemxNczd6SXEzNWtYeTVpNTNa?oc=5"
    }
   },
   {
@@ -289,91 +306,6 @@
    "sumber": {
     "nama": "Kompas.com",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWVTa3kwNzBWQnFnbFNmMkJMQ25Ic253dDBPSUY3Vm1zNUJXZi1xTGZwTTZrZjEtcWZBLUhVQ2F5MmxNcFJCbTlOYW9xLVR0amxpaXRYVzcxNGJQUVJMY3hWd0NOd1dVdzUtNUVDbzdScExtX1hwZVF6RnBZUmxXakpLYUxzb1QtOUxTMU5hSGRHV3lrT1dfeFVBVG5ON0xiQ1JsR0VxbHNOR0dlOWo1eU44QzlrOFpTMmtEZFFFZWVBakE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T07:42:04Z",
-   "media": 1,
-   "judul": {
-    "id": "Bayinya Harus Tranplantasi Hati, Driver Ojol di Medan Butuh Bantuan Beli Susu dan Popok",
-    "en": "Bayinya Harus Tranplantasi Hati, Driver Ojol di Medan Butuh Bantuan Beli Susu dan Popok"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Tribun-medan.com",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONnRsQlNieUFfN1BETC1UMGJpOWVfaFpIaldKTEk2MURFYUVkR0dnX3htcGs4cnp3Z1d5NWhIdHlOYjNXd0dEVGxfS3pYbE50Vzc5TzZvOUNuZjk1YTJ5ejQ4QmFxRDFFb3FXSEx3bmpnU3JXU29hYUxiNmtGN3BPX1BHWlpaRmFoQW5yVklXcnRUZXZnc05BTnpfYi1uVjlvMUxaUTU1V29ZRjNyVi1CLTVFZFc4WHp1blR5bmI2ZWkySkFvUmIw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T07:39:31Z",
-   "media": 1,
-   "judul": {
-    "id": "KISAH Bayi 1 Tahun Asal Medan Harus Tranplantasi Hati, Sang Ayah Pengemudi Ojol, Kini Butuh Bantuan",
-    "en": "KISAH Bayi 1 Tahun Asal Medan Harus Tranplantasi Hati, Sang Ayah Pengemudi Ojol, Kini Butuh Bantuan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Tribun-medan.com",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNjRYR0pOSzRxZlRkNnAyUm04WF82c1lFeGZwMWd5MEdhMXVMWVRvMGVEWXlxemhZU2hGZHBhTGpUc3cxcXJLV0pKYUMtR2dhYWZsZVhxbC1YNkNLNjVWWEhFalAtaVpfVUxXTVdQQzhUcnZySzEyLUZ3LWllRUVfdVJnTHE1b1ZhYmI0di1LWDZibmNMc2RMVnhyLXlOOW5RTnd6MFdaSWx0SW0wZEowOGZaRkFxWW0tN25kbHdVVEFtUHhuR1YyT2J4Q3RFT2VRbE16aGlpVUZodW5TRzg2Mm5B?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T07:00:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Maxim Blokir Permanen Akun Driver Ojol Diduga Berbuat Asusila di Bandar Lampung",
-    "en": "Maxim Blokir Permanen Akun Driver Ojol Diduga Berbuat Asusila di Bandar Lampung"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kupas Tuntas",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEUzU0lUWmhabHhoT0pjcTVIMGYyYVRPQWJwclVDb05IR2c3OVhfTWhHWElPTHh1aU5DbE4wMTduMUlydWF2Sml2cWRneklBZ0NLNWluS3ZpX21iU29mSkRad3pEQ0xBamZ6eFFPendPUkFuc0QwcjczZEkxOFdncTJGN2tZR0l5TDNwRnM3U1JNcjdxTFA4dTVpbmhzMkVvdGwzUlhoUHZNNnlSUjZqN3RFUQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T00:43:14Z",
-   "media": 2,
-   "judul": {
-    "id": "Dua terdakwa korupsi BBM subsidi Tebing Tinggi divonis bebas",
-    "en": "Dua terdakwa korupsi BBM subsidi Tebing Tinggi divonis bebas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "rmolsumut.id",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53bV9mWWZiWHd4ZUxHYXRqWHhxeDF1Skt5cjg5WjRmYzZvaERyS0pvZlNJUkMwZGRWanRiRk5wMVc3a216eGlYekhMSmNHX2dqTDZ0Mk1mcUxTZFNWc3U2bERjMUoyVEhfbWxyS3V1NW5RazNySmtN?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T06:37:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Perut Anak Terus Membesar karena Penyakit Langka, Ayah Ojol dari Medan Berjuang Cari Kesembuhan ke Jakarta",
-    "en": "Perut Anak Terus Membesar karena Penyakit Langka, Ayah Ojol dari Medan Berjuang Cari Kesembuhan ke Jakarta"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLTdYWWJPSy1Ybm0yeVQwT21meUc2ckEtN3o3ZTBydlJxeXNDU0U2alVUXzZpWXJFNjdLZ0Z3M3FLSE9Mb25qSHhTZFZOTUZoTmlrb09qV0lhUzNaM0RybThveEpkMTM4TVF4c3A2ZXJYUFBjUlZndDAzd1pyZnFfeDZlN1U4NU80YnVudzlFSW03MnVYdlV2cG16bmJvNWNCeFFsdzVkcnNVbmE3VWZseVctLTVqWE5jQ3pnd1RBalJKZ2hwRTlHeUFOd1FKQkt1WVoxbWVrOEQyYjI0bi13Zw?oc=5"
    }
   }
  ]
