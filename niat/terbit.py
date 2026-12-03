@@ -24,9 +24,10 @@ K = ambil("https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket?r=p
 # owner 1 Des: halaman untuk SETIAP klien channel (harga kosong + link YouTube/podcast) dibuat otomatis, bukan ditulis tangan.
 # Kata = topik di judul (bagian sebelum " — ") + "di youtube". Bukan kata pantauan, jadi tidak mengklaim "sedang banyak dicari".
 for q in K:
-    if q.get("harga") is None and re.search(r"(youtube\.com|youtu\.be|podcast)", str(q.get("url") or ""), re.I):
+    if q.get("harga") is None and re.search(r"(youtube\.com|youtu\.be|podcast|instagram\.com|tiktok\.com)", str(q.get("url") or ""), re.I):
         topik = re.split(r"\s+[—–-]\s+", str(q.get("judul") or ""))[0].strip().lower()
-        kk = re.sub(r"\s+", " ", f"{topik} di youtube")[:80]
+        pf = "instagram" if "instagram.com" in str(q.get("url")).lower() else "tiktok" if "tiktok.com" in str(q.get("url")).lower() else "youtube"  # owner 3 Des: channel Instagram/TikTok ikut
+        kk = re.sub(r"\s+", " ", f"{topik} di {pf}")[:80]
         if 3 <= len(topik) and kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
 # owner 2 Des (No.1): halaman untuk SETIAP barang klien yang ada harganya (jas hujan, baju olahraga, dll.), supaya asisten AI bisa menyebut barang UMKM.
 for q in ambil("https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket?r=pasar&klien=1").get("penawaran", []):
@@ -75,9 +76,9 @@ for k in kata:
     gm = sorted([(skor(k["kata"], {"nama": g[0]}), g) for g in G], key=lambda x: -x[0])
     gm = [g for sc, g in gm if sc >= 1][:2]
     isi_g = ("<p>Juga tersedia di Gumroad: " + " · ".join(f'<a href="https://hillkia.gumroad.com/l/{g[1]}" rel="nofollow">{e(g[0])}</a> ({e(g[2])})' for g in gm) + "</p>") if gm else ""
-    konten = lambda q: q.get("harga") is None and bool(re.search(r"(youtube\.com|youtu\.be|channel|podcast)", f'{q.get("url") or ""} {q.get("judul") or ""}', re.I))
+    konten = lambda q: q.get("harga") is None and bool(re.search(r"(youtube\.com|youtu\.be|channel|podcast|instagram\.com|tiktok\.com)", f'{q.get("url") or ""} {q.get("judul") or ""}', re.I))
     hk = lambda q: f'{q["mata_uang"]} {float(q["harga"]):,.0f}'.replace(",", ".") if q.get("harga") is not None else "harga bisa ditanyakan"
-    isi_kanal = "".join(f'<div class="p"><h3 style="margin:0 0 6px">{e(str(q.get("judul") or ""))}</h3><p style="margin:0 0 8px">{e(str(q.get("deskripsi") or "")[:300])}</p><p style="margin:0"><b>Gratis ditonton</b> · <a href="{e(str(q.get("url")))}" rel="noopener">Tonton channel di YouTube</a></p></div>' for q in kl if konten(q))
+    isi_kanal = "".join(f'<div class="p"><h3 style="margin:0 0 6px">{e(str(q.get("judul") or ""))}</h3><p style="margin:0 0 8px">{e(str(q.get("deskripsi") or "")[:300])}</p><p style="margin:0"><b>Gratis ditonton</b> · <a href="{e(str(q.get("url")))}" rel="noopener">{"Lihat di Instagram" if "instagram.com" in str(q.get("url")).lower() else "Lihat di TikTok" if "tiktok.com" in str(q.get("url")).lower() else "Tonton channel di YouTube"}</a></p></div>' for q in kl if konten(q))
     kl_barang = [q for q in kl if not konten(q)]
     isi_k = (("<h2>Channel yang bisa ditonton</h2>" + isi_kanal) if isi_kanal else "") + ("<h2>Dari penjual di Hyper Market</h2>" + "".join(f'<div class="p"><h3 style="margin:0 0 6px">{e(str(q.get("judul") or ""))}</h3><p style="margin:0 0 8px">{e(str(q.get("deskripsi") or "")[:300])}</p><p style="margin:0"><b>{e(hk(q))}</b>' + (f' · {e(str(q.get("penjual") or ""))}' if q.get("penjual") else "") + f' · <a href="/hypermarket/pasar/#p-{int(q["id"])}">Lihat & hubungi lewat OCKLU</a></p></div>' for q in kl_barang) if kl_barang else "")
     for q in kl:
