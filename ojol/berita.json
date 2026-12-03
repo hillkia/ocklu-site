@@ -1,5 +1,5 @@
 {
- "w": "2026-12-03T17:01:57Z",
+ "w": "2026-12-03T17:07:47Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -55,6 +55,91 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-03T12:46:00Z",
+   "media": 3,
+   "judul": {
+    "id": "PLN IP Siapkan PLTS Jadi Pengganti Listrik Berbasis BBM - Pembangkit Listrik Diesel",
+    "en": "PLN IP Siapkan PLTS Jadi Pengganti Listrik Berbasis BBM - Pembangkit Listrik Diesel"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Head Topics",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU5WNXAzWnprT2tLUUVnZW12bDl2N2xWV0RiUHFYUmNPWTJHUWVCZXphVXZpWDJwU2N5LVUyMXNpRE1GZDZnTEFXUF9HUnYyM0tBNEdkcmhtRExLXzFUOVpqMklqVGRDVzd5dVZ3WGgtRmxqb1lyRXJaTEtaN0NtMEhub3FEb2lkeTZwR2gta1I2bW5NTzZPOVg0NA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T11:44:00Z",
+   "media": 3,
+   "judul": {
+    "id": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun",
+    "en": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "BITV Online",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVdlVE9lTXFrekUyMHIxVjJEZ253RUIwb2J2ZE1oeXhmUy1lZnVZS2x2WE5ZdU5VRnphNFc5TGZPWGRxMWZuZm93c0dVdHdsVW14Y1BNNUMxZHA4ZjRVM3F4dGR4MDFWYWF0WXQyVmJ4UkVkbFM5WFhwX0MtNHhyb2tId0U4MURZbF9RR1Z3dU5RLTdKUF9zaENKb2pDVWJKU2x5ajBPMTZ1SnowVTdUN1VCWDNIWC1BSEHSAboBQVVfeXFMUHc0QVhqNGRPNWFUanR0b0NPcXVLQ2RvT3ZMZDJmQjVFQlJwMndiYVFaYS1OU2hnVS1kRTdHTzZuaWVaUnVFUmFaQWJNanc2akhXTDdnaTd3bWI0Szlab1RaX1p2OTgzYVRsOUVzZF9fVHlZakJpaDVHaEJTSHhpZ2RzcWJNYjJsbUQ5c1NldUEyS3o2MXNsMHd1X1FRaGpuM25oQWJKS3cwZVFaYXJ6TS1zWm10SndWVEpR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T15:08:05Z",
+   "media": 2,
+   "judul": {
+    "id": "Bukan Sekadar Transportasi, Cahyo Sebut Ojol Jadi Urat Nadi Ekonomi Surabaya",
+    "en": "Bukan Sekadar Transportasi, Cahyo Sebut Ojol Jadi Urat Nadi Ekonomi Surabaya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Pikiran Rakyat Jatim",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdXVqQlFGd2g0YjkwZW12VnF6Mmszd3pyazFQVFdMMnU3Z1lmelE4RHBwbW90eGp0Q1NybmpEZW5FQlRQaE9NMkZuRVpyU29RMk5WVnB6aUsweGxhREphQjQ2eGJfd0d1RVVlTExnai1KbE9CUDhnM3M2MEZDRVJYOWFyU0JMVnBFVHBudHhSR05jTWRXZlFVNC1PVFoxYkVzNllEVWNxbEhYMU5HUTRodHZrUUxJOV9TU0hteVJUcFZfVUxqeTRHRkxXZFlkcEdYZVNacEYwT2RHS2M?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T14:25:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Prabowo: Di Tengah Banjir dan Karhutla, Ekonomi Indonesia Tumbuh 5,4%",
+    "en": "Prabowo: Di Tengah Banjir dan Karhutla, Ekonomi Indonesia Tumbuh 5,4%"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "https://www.rakyatpos.id/",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdVpfdFI2NXNrbXE1MmhuMDhkWmpFV3lXQlFtZVB1b0VfV1BobFRDdzdrOW1ZbVQwY1VDTWEtdnRXSDFmS1B4NEJKTXFkSGNOa1RkT0hfaHdTRUo1RlQ0SkdYTW90N21RUFFmMUJIYmhQVUJtREdsaG52TllCTURDQy1kWDV3T1JfUGM2Rlg4Y292UDZGTW03S0dKaUUxR1BmZFpNZkZR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T08:43:10Z",
+   "media": 3,
+   "judul": {
+    "id": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan",
+    "en": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Poskota TV",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTndWRWpMRzI0R3NxQVpabDFfRjVoeGpKTm5IOGdxRlFvUDFnSEVhczZrR05IVEdFVVJCZkJGMEJoOXdIMk9FbGxxVDhtU2hfblh6QzRXOGFnMEVNMW56LVE4QWdZMUlYSm5MTlZxWV81NVZ0Tk82U215VWVZTEt0WkdvRXVCd3AwZXo4dzJZUnAzUFY1T2o4ajBQQ05QN1ZWeGQzb0xxSWFqR2Y0czVSSUNaSVFveDdDa2xmWV9wSnhWZHdfTUVIV29WN1loQkp2?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-02T19:00:00Z",
    "media": 8,
    "judul": {
@@ -72,19 +157,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T11:01:00Z",
+   "waktu": "2026-12-03T12:15:02Z",
    "media": 2,
    "judul": {
-    "id": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun",
-    "en": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun"
+    "id": "Awal Mula Anak Ojol di Medan Ketahuan Idap Penyakit Langka, Kini Sang Ibu Mau Donorkan Hatinya",
+    "en": "Awal Mula Anak Ojol di Medan Ketahuan Idap Penyakit Langka, Kini Sang Ibu Mau Donorkan Hatinya"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "KajianBerita.com",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOEVxRWZJaWREZFI4eE83dHBqVDREMUU5OEY4Tm93cW5CalJaX0tuZ0huNlZ1eW0zUlZHVVUwUlB5QzN2T0Q0eTNRbzFPanRLd00zYjlHeTF2QTFoQzRYT1JvVnl1V2lFdHo2cVQzZXVvb2RXU09tam55a2EyU2J5VTNxSQ?oc=5"
+    "nama": "Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tV0lOakpab3BTc0daTnNUR0h6anYzbExnbEhXOVJoYWZhQmJaM2dJclk1cFVrdTdoVXN4YkxFYjZ4WjZUWTJ4X2pwUUc5cU15V0E?oc=5"
    }
   },
   {
@@ -123,19 +208,36 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T08:43:10Z",
-   "media": 2,
+   "waktu": "2026-12-03T15:45:20Z",
+   "media": 1,
    "judul": {
-    "id": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan",
-    "en": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan"
+    "id": "Pelajar, Mahasiswa dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh",
+    "en": "Pelajar, Mahasiswa dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Poskota TV",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTndWRWpMRzI0R3NxQVpabDFfRjVoeGpKTm5IOGdxRlFvUDFnSEVhczZrR05IVEdFVVJCZkJGMEJoOXdIMk9FbGxxVDhtU2hfblh6QzRXOGFnMEVNMW56LVE4QWdZMUlYSm5MTlZxWV81NVZ0Tk82U215VWVZTEt0WkdvRXVCd3AwZXo4dzJZUnAzUFY1T2o4ajBQQ05QN1ZWeGQzb0xxSWFqR2Y0czVSSUNaSVFveDdDa2xmWV9wSnhWZHdfTUVIV29WN1loQkp2?oc=5"
+    "nama": "Waspada Aceh",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2g1V0x3azl3TEdGQThtVVJXbWE4SGtrb29xb1RkcTF0UVU5dll1OXRYajBXeENPM3hsbWlTdU92NTVCWEJ0Q0NGTkdzSW43RmtIQzkxUk0xQS1yVlZNNnQyWEhqTUprTFN3Z3FLM2NPU0JKZlpieF9VWjVfbHpZV00yY2dnRXBza1NDQ202S25qTlo2d3hPN0Vn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T15:30:00Z",
+   "media": 1,
+   "judul": {
+    "id": "DPRD Jatim Cahyo Harjo Sebut Driver Ojol Dongkrak Pertumbuhan Ekonomi",
+    "en": "DPRD Jatim Cahyo Harjo Sebut Driver Ojol Dongkrak Pertumbuhan Ekonomi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "suara indonesia",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHBxMklFWEJRZmYwOWZab3h5WUhVSGlsaVItWjNBemdEY0habkZLQkU2TXljYTQxY1RkNVdkODVUUFk1dmR4TXdzNTBISHNBelg3Y1ZEUzB5eS1zM29QakdETXFjMy1zVDhGWTFyV2NGZ3hxTmRFYnFnZTV6SnplRnlfN1RrU1M1M29Uc1BWSHRRbEdWTVpPTnFwLW50eERGU3dZcnduQlVDSmVfN0dyWGgwRl9fU2lhNTBPSFhDaE8?oc=5"
    }
   },
   {
@@ -191,53 +293,121 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T11:10:00Z",
+   "waktu": "2026-12-03T13:46:00Z",
    "media": 1,
    "judul": {
-    "id": "Pemkot Serang Siapkan BPJS Ketenagakerjaan Gratis untuk 13 Ribu Pekerja Rentan, RT, RW hingga Ojol",
-    "en": "Pemkot Serang Siapkan BPJS Ketenagakerjaan Gratis untuk 13 Ribu Pekerja Rentan, RT, RW hingga Ojol"
+    "id": "Cahyo Harjo Dorong Keselamatan dan Kesejahteraan Pengemudi Ojol di Surabaya",
+    "en": "Cahyo Harjo Dorong Keselamatan dan Kesejahteraan Pengemudi Ojol di Surabaya"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Kabar Banten",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZG5peDNhVnpVSi1HNnZhcGZ3aHJVbzdZVWlWcTMzeTdGT1NvcTJMMlNsLW5SaTlvbVRIOFd2ODhRdFpERk1OUkh1Qy1TRWZqN3ljM2ZNVC1JWE1tZVhkdTF1clQzbURQR25zd2c3cEJkY3hVUGVCaXc1MFlWbFMzWnFtZVVkTkhzM2k2eGlmZEhMMWNNdXFqQWdLMXRyeVQ2WHV0ZWtEM2gzbXhsZGRGZWVLVXFaZGhaNTNfa2V3aUk0bzV5MjlVTHFoYUFCRWhrcV9xNjd2cDFFZEpMZ1ltRWRTZk5UYWF1SjIzSFhQc21uckMzazdj?oc=5"
+    "nama": "beritajatim.com",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDZQOG5mTnlYdGpwdGZ3TDRmNDhaaVZlNE0wSWRQamU2bXg5aGY2VDJ2cmh2QUJJRzdpcklYNkg3WmdoQnJUaEdraVA0R0t0YWZlTHFwZ0lKTkh1WUlCN3pVTnNZSTJGUXZ4T0lmaFpzN2VZc2c1a1N2NGdIbFRKNnVGM0w0NEZjMENqM3RXdUNMeDNRbUt4YVZyODV0Rk9r?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T10:53:56Z",
+   "waktu": "2026-12-03T13:44:47Z",
    "media": 1,
    "judul": {
-    "id": "BNPB Ingatkan Ancaman Banjir dan Longsor, 28 Bencana Terjadi dalam Dua Hari",
-    "en": "BNPB Ingatkan Ancaman Banjir dan Longsor, 28 Bencana Terjadi dalam Dua Hari"
+    "id": "Raperda Ojol Jatim Segera Disahkan, Tarif Dievaluasi Setiap Tahun dan Aplikator Bakal Diawasi",
+    "en": "Raperda Ojol Jatim Segera Disahkan, Tarif Dievaluasi Setiap Tahun dan Aplikator Bakal Diawasi"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "https://benang.id/",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmc3UEJwRlkzZDdYcng4YXJSYS1yVlZRRHJwbWZoSEVCTC0wcFpLUk9qMmxjTk5GRkhSS0dPMmE2REN4RTVKRTVMbmNib2tVRThWS1lpU05TS1p3YzMtOFE0bEJBUVBQZXlfbVQzZk5BWTViZ3BQZGNlMGpYU0ozaERnYWoxMVlKQmI5SVFNaTVZRHJBenpiMg?oc=5"
+    "nama": "Surya.co.id",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQS1nd04zcTREaHliSGVTVWs3TUdjbjNaUkFMdDRBSUV5WVIzTzZmVTdfWmRNU0tCSzdNbUhMalQ4Z2x6R0pTeGJicDFscTRDU283QncwWUNHLXQzOF9KV0ZCMU85NU1NTzhMN05LVXlINHNLSG4yazRBSlFMRlFzSHZYWkQ3RWotVmNSLVBJRndEbDNxVDhBRkQ0YW1MRUZUUk8tU2ZlOGRoSFdYU2FVUDdoSnhrb1o5OEpSMHFQeDN3T2NReWd6cER2UmlYVUVsMXdJ?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T10:51:40Z",
+   "waktu": "2026-12-03T13:20:00Z",
    "media": 1,
    "judul": {
-    "id": "Viral Ojol Diduga Curi HP Korban Kecelakaan Truk di Flyover Pancoran, Aksinya Terekam Kamera",
-    "en": "Viral Ojol Diduga Curi HP Korban Kecelakaan Truk di Flyover Pancoran, Aksinya Terekam Kamera"
+    "id": "DPRD Jatim Dorong Edukasi Keselamatan dan Penguatan UMKM Ojol di Surabaya",
+    "en": "DPRD Jatim Dorong Edukasi Keselamatan dan Penguatan UMKM Ojol di Surabaya"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Tribunjakarta.com",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVk9fUUdMbS1rWU9PUTZfX29hck9ndVd0aFAzQnQ5c21qLWdkeXNybTRKRUNLSmFqZWNhaXFQNDN4Ym5sRE9pWHVuay1VTFRjSkVkTW1YOXB6UmdJQ0RJMnQzZlFOdEhnaE1lUGkyOXVKb3FXdGJlZnlHc0VlMlJuTXoybmJlV05xLTlSdEx4N1lGWS1ScVlWSU93VXkwaU9IX0J5azY2SWY5VXRfbVUzU0Vtd2hJRHZaTFlxMzQxejNhVWdENDhweWN1X0J1LUxtZmI4?oc=5"
+    "nama": "RRI.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYko1dFN3RjVxTEt3MkVTbFZWb1Juc3JVUzNaM2hnSktMMzdmemV3SWFDcHVFd2htaDVqTkM0YWhnSjFHNXJ2bEVhM3piSjhGQ1dzVmY2ZERycXJVdlRScnNrY092eURWUGo4TTRINDlFbV9fZUVsTklNRHZLSW80dWt6OUQ4Vkw2Vkg1dWU2ajh2N3VyUV84dldWV0I0czNZWkNSQ2NwQzJrckdKeV9aZ3VDNGpIdDJO?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T13:09:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Pemerintah Nepal Nyatakan 3.915 Korban Hilang Banjir Bandang Meninggal Dunia, Total Korban Lampaui 5.000 Jiwa",
+    "en": "Pemerintah Nepal Nyatakan 3.915 Korban Hilang Banjir Bandang Meninggal Dunia, Total Korban Lampaui 5.000 Jiwa"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suara Merdeka",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUnJ0dk5NUTlaWU8teG5JWkJnUlQtN0Q1TkMzczREOTRnNTQzSkg5ZGU4M0ZSb0JzUDlJLXd0QzA1NGRUcVQtekZYY3FoLXEybk9TcGZJN1pvQ25zVVBobnRjM0hPdXlYN3ktZFZmSndHa2F4WUpRMDhieGx4MWJCYkVWek5DZVhXUUxGNXFfUXkyY2d2a3p2SzVPUkVzTXo3QW42TDNLbTRMOVR5Q1J6VW5JaHltZEVHdzVWUkNTY1R5VUluOXdGb1lJcVZ1OWNSRzZFZl9hZkc0X29abVllMk5fc0RNSExUd2RMMW1idjdTUdIB9wFBVV95cUxNRDBHc1F0YTN3U0ZDU2dGWW9IOTFKYjU2NVM3MndNMVFHdS1SUVE0azhqeWtTM2J1UWtQblVWSGRZU1ZSTHotWW5GNy1ocTQ4UEdpd2kxME8xbWF3NF9MMnhrMnNxQ1JGU2JEVE04WVFTRzY1ZVZSdElGNTM3ZzRvLW9IRHNoaS1WaWlBQndCTkY1eTI2eDB4aVNPdHhGcG96MVZrZ0xXZExPRlptSnNNaEczNmdUUGM0SVNKU1lRRm5saDMtYTZ1dzA2ZHJFMFloNEVDRWpsZmJUY2xnME84UlBLeWNZMUotelBNVlU3QlNDYXB2Mkhv?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T13:05:39Z",
+   "media": 1,
+   "judul": {
+    "id": "DPRD gandeng Dishub Jatim gelar kampanye keselamatan bagi 100 Ojol",
+    "en": "DPRD gandeng Dishub Jatim gelar kampanye keselamatan bagi 100 Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Antara News jatim",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3ZiNU5uVzAxOHBCclRmXzJ4dE5zMUIwZlZSSzhlb1ZzbGNwQ2dsdFV1UFNnM1hER2JxYTJENE5JZWljdkR6d2I0UWNMYjdGNy13LXZjazk1cm5GM2FIM19KSE5hWlRWRGpOQ0RFUGUtT1pEcTdURmh0LWo3R3ZWa0tCUnhaTTh4ZXI5aVJoSkh3X1hkemZ3b2Y1N0RVN29rakk0Tk9xSlFoblZaREpz0gG0AUFVX3lxTFBiOU9QcEEtdF9kQTEzbU1hUFRFLUJ1U2I1TFkwcHdCdzQ2WVE4LTB5ZS1aQ3hQNl9feWU1LVlXM0kzM1BYdWpfVmZkRlJhT2xHVkNkaFZpYzlVSXYyUUNndnZBbVlud0F2SnZKX1o3SHo5T1RfNzNobzQ2bFo4LXpZbzlZdTREQ2NTdmUtb2tOcWZiQmhIMFpmRDlYRVhrMUg3NUJRRXdIYVFKTzZTeVIyS2tmLQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T12:37:58Z",
+   "media": 1,
+   "judul": {
+    "id": "Insentif Motor Listrik 2027 Berpotensi Dongkrak Penjualan",
+    "en": "Insentif Motor Listrik 2027 Berpotensi Dongkrak Penjualan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Limapagi",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NWtzUDBrVXBqQlJVaG1HUXVpeTgtTHFHcVMxc1QtR1VDb1JMWUxtRkJJZkRBT3JVV0ZZYzRmc0R6ZERSa2xrYkQzUE5zc013NXZWTUVYSVM2SWZxdGRLMg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T11:43:39Z",
+   "media": 1,
+   "judul": {
+    "id": "DPRD Jatim Targetkan Perda Ojol Disahkan 30 Desember 2026, Atur Tarif hingga Insentif Pajak",
+    "en": "DPRD Jatim Targetkan Perda Ojol Disahkan 30 Desember 2026, Atur Tarif hingga Insentif Pajak"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunjatim.com",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb1V1WHpVNXIwbHVYTGh5bWVaV2phbzJHWnphd3lEVm9kYzdwdmk5MnVNY3ZfWFZrNlRXVUtteFhHc0RCdjRhQ2pndzhoUWpDMFFGTjN5aWVPYkJTUEVsX0Z3bTdZZm9QclItekV0dVVhLUtrQTB5UW9rb1YwOUd4dDZhMHlDcHA3Vld2cHZCZV9GVk9UcVNaTjFNN3hLakhsUUJtZXdmUVdUZTlrOUpQWVFrQVF0TDJlcGdCY1U4OWs3Uk9qM1JsempYaFU?oc=5"
    }
   }
  ]
