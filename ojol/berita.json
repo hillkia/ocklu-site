@@ -1,5 +1,5 @@
 {
- "w": "2026-12-03T03:07:23Z",
+ "w": "2026-12-03T03:13:01Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -221,57 +221,6 @@
    "sumber": {
     "nama": "detikNews",
     "url": "https://news.detik.com/foto-news/d-8779371/lumpur-tersisa-di-mana-mana-warga-pondok-labu-berbenah-usai-banjir"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T14:35:04Z",
-   "media": 1,
-   "judul": {
-    "id": "Dua terdakwa korupsi BBM subsidi Tebing Tinggi divonis bebas",
-    "en": "Dua terdakwa korupsi BBM subsidi Tebing Tinggi divonis bebas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "ANTARA News Sumatera Utara",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWVmVUFxN0NjcjQxdHhhWG5EdmRfdnY5aWpZUHhJUEhNMlZjd2NVS2NfLUJSZ0FQRERnenBqdk9GV2x0ZDBpMWpTMlpBWVRGMHJxQlRxc05GbUs0Mks1N0pKbE9UaTVMclRxenlCMDI5QkV3c1NkX3p6WXNMSi1vZ0RJOFJNdkpUVzl3azZiNHk3N3NwdTZnWVF3bkt1RThLNTdBS0RKOUw0NUXSAasBQVVfeXFMTVVlZlVBcTdDY3I0MXR4YVhuRHZkX3Z2OWlqWVB4SVBITTJWY3djVUtjXy1CUmdBUEREZ3pwanZPRldsdGQwaTFqUzJaQVlURjBycUJUcXNORm1LNDJLNTdKSmxPVGk1THJUcXp5QjAyOUJFd3NTZF96ellzTEotb2dESThSTXZKVFc5d2s2YjR5NzdzcHU2Z1lRd25LdUU4SzU3QUtESjlMNDVF?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T08:09:00Z",
-   "media": 2,
-   "judul": {
-    "id": "Janda Dua Anak Jadi Ojol, Servis Gratis Dinsos Kota Jambi Bikin Uang Belanjanya Terselamatkan",
-    "en": "Janda Dua Anak Jadi Ojol, Servis Gratis Dinsos Kota Jambi Bikin Uang Belanjanya Terselamatkan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Jambi Ekspres",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNUswZmhXQjZ1V3RtclU3TkpCeGdEYWF1eG85OHVET0ZiU280U1c0TFZ1UWhwYllDQVo1V0RQT3pCQldKSXc4ZlJFZE1GUnFOR2NtNHU4LVFVVFlkS19qMGNFdkl4Mm1iOTNwcjJ0dmM1VU1kSVE4UlRETVNSTlhBUXR5T2hTc2JoZDIweDdsVG1vRTcwYkgzTC1Ra00wU3Y2bERzMWhNb2U3STZySjNpYk90YkN3c29qWWRDSGRFMU84SjNBWWpyQXNLZENHNXg4aFhvamRhNWQ3UWFCR3ZFdUpR0gHPAUFVX3lxTFBjS21JU29ZM2IzZXVoaG9VRlpfZ0pmMjdmVmJpMVNfLUdOeXJFMTVQQUhpRGRoOXl5cnpuMVdZazVTVFdDLVZsM0RXZGtZLXJTV3ZyRjZ0NG5HX2JWb3FXVFRHSlNWQVhuWVhQYndNOGxUQTFCNUN4aW9iektNQmF4c0FBR200amNTblRIUi1Pazd2M04xX29IbTliQXItb0VTaE1qR0VCaHY4YVJvMnhCbG94ZzlEdG1IWWhidEx0aXlxOGdTQ3ZTdzJXUjE3OA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T13:54:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Dua Anak Ojol Wanita Kehilangan Jaminan Kesehatan Gratis, Dinsos Kota Jambi Ungkap Penyebab Dinonaktifkan",
-    "en": "Dua Anak Ojol Wanita Kehilangan Jaminan Kesehatan Gratis, Dinsos Kota Jambi Ungkap Penyebab Dinonaktifkan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Jambi Independent",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNlBaSVNhTE56dGg0LVdnbDg3cWZFTURaX0JFdE01UjJGejFMVkJFNXVEQ0FSU29rd2ZCTnpLY1NGY0FZM09pZEQtSzVGb2pSN0RaRWlsbVZTSThFMjJld2E3V3JSRFh0aFJteFRNcHhIZzZfTTZQZ1pyUGZnR3Z2RDYxMS02MWx2cHMySmhtaVhMSXBiT3d4dWVwOU1uNThXMzhQbEJEWi1KclNCV2ZlUnQzUzdpSHlHWjd2c1B3VER1MkJackRuSFhEVDNob3lpZ00wR19iSXJORVI0ai11MzV2MFItYXpjV2taVnZpTWNCOUXSAeQBQVVfeXFMTkRMT1A5cVpxRVMxaVJaeHVBY2hJb1FZbVhRWEwzYnROMVpUNnhzWWlDeFJScXJNQ0sySEYyRWhwOWM0Qjc4dWdmRTVjOUhvaXF3MVpJVUp3WFphMnpXdVlxb0cyclZzMlZhc19qc3FIdjcxdDFVYjRFUkpDZXBsaVdLMGxKVEQxSngtS0tqR2lLajREbG5ubHQza25rbWxKRXBrT2htM3RwQ243VWNpNW56Y1E0eHRZWTJMQUxFNFZ2LWQzZ1lZOVgzT3RvZHhocElaWHZKeWkwUy1aTV80NkxScVBH?oc=5"
    }
   }
  ]
