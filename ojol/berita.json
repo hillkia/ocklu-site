@@ -1,7 +1,41 @@
 {
- "w": "2026-12-03T03:13:01Z",
+ "w": "2026-12-03T03:41:33Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T19:00:00Z",
+   "media": 8,
+   "judul": {
+    "id": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027",
+    "en": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Bisnis Indonesia e-Paper",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjNGRWl5ZE5jcF9uSHU0V1BSdUkyMFlTYVhrdENiQzN0bXRtTUN3V0JTUkR6NXNsaTlTTlUxclQ5bEdaVjRlcnR5VFdvMmNMdWNLU0k3QWRGVl9QMHZROTNhQ3plenZnSVU3dHI0ZFpvQ0lzdDFyY25jTzNzUmlSTnFrQWJqZ1I2MWtUUkl2U0xsMC11SDFfZnB4eHVuQUFTRkJ3d1lmTWJqOGlwczBpdnJMUlZ6OHc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T02:54:17Z",
+   "media": 2,
+   "judul": {
+    "id": "Dari Ojol hingga Petugas Kebersihan, Livin’ Berbagi Hadir untuk Pekerja Rentan",
+    "en": "Dari Ojol hingga Petugas Kebersihan, Livin’ Berbagi Hadir untuk Pekerja Rentan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunnews.com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2tXYm1RaEQ0YndhcURJTzEtQUtMWTcwWEhpUjhhT20wZFF2TGVySXlzVGpoZXBiNnhiQzVnQXFSS3o0aGJjSDFPcnR2cVhuV1cwTHhQRy02LVkyWWFoODlSRVNWQlpYMFNUQ1JSUks4RmI0cVBya2k5ZVBhdGxCZnlMQUJIOTBCWHJBSHY4SEhibEZaYjZ3X1p1NHRCc2Z5MFRxS19mREJQR0Zydl9adDduYjRaaWJKRE94X2p5cml0Nkt6Ymxj?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-02T14:00:00Z",
@@ -21,19 +55,53 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T08:44:24Z",
-   "media": 7,
+   "waktu": "2026-12-03T02:26:03Z",
+   "media": 1,
    "judul": {
-    "id": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027",
-    "en": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027"
+    "id": "Nasib pilu dialami seorang driver ojek online (ojol) GoFood di Kota Medan. Sepeda motor yang digunakannya untuk mencari nafkah dilaporkan hilang setelah diduga dibawa kabur dua orang saat dirinya sedang mengantarkan pesanan pelanggan.\n\nPeristiwa tersebut disebut terjadi pada Rabu malam (2/12/2026), ",
+    "en": "Nasib pilu dialami seorang driver ojek online (ojol) GoFood di Kota Medan. Sepeda motor yang digunakannya untuk mencari nafkah dilaporkan hilang setelah diduga dibawa kabur dua orang saat dirinya sedang mengantarkan pesanan pelanggan.\n\nPeristiwa tersebut disebut terjadi pada Rabu malam (2/12/2026), "
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Demokratis.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ESlZ4T0VBUU9ZRHhCWVpEQnU0S3gwYlpFUHRINUZRSEN0UDdOci14ek10SG5uaXFJQVVZUzVLZlg1bVd1TUFvSkVoM1E5V1dfUTBYTUJmTE5qckFNMHFXTFR3?oc=5"
+    "nama": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVpWWWgza0tZTi1RWlpTZGhjX3lleUMtQ1NGSWlKNm1MakhjdXZyWmtWNW1vQTVfNUlKZ19QWVl5TDVhSWdpbXhOYlBzWjQydlF5TEhuZFh2cUV0VDdIM0FCc0hPOGRxUHB3QTc2MDlhZk9sX29yN2ZIcE94NjZqckVqTHRwMDJMSjhUWlhpYWhiSGdIbmJjQmVvMGI2WmRfMnRqYy1uQS1ZWUh5bjNwT2J2Mk5fQ251R0tleDZiYkxSVFBhQjNYT2NNV0RvTHBwSWVBa3J3WGtaY2NY?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T02:09:52Z",
+   "media": 1,
+   "judul": {
+    "id": "3.915 orang dinyatakan tewas akibat banjir bandang Nepal",
+    "en": "3.915 orang dinyatakan tewas akibat banjir bandang Nepal"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "ANTARA News Yogyakarta",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2NFWVpTMFIzMjVfaG0wU0V3elJvNDJJb0JMQUNCZ0JIbjAta2I3VkxpWjFyaVdhNDVfZlFkVFVaSnZjMmtyZVVHeGprUzhBeV91ZXV6Wm5rOFozQnI4amtieU9zUmdRZWxIYTN6VlZPWFF1MVRzcmN0bGlmODRzSXd3Vm5VRnFLbUlINFpwNjFOQnQ0TzFFazY2MExaaU0?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T01:32:19Z",
+   "media": 1,
+   "judul": {
+    "id": "Targetkan Lebih dari 100 Ribu Tentara Cadangan pada 2027, Pemerintah Bakal Rekrut Ojol hingga Santri",
+    "en": "Targetkan Lebih dari 100 Ribu Tentara Cadangan pada 2027, Pemerintah Bakal Rekrut Ojol hingga Santri"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Pewarta Nusantara",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNHJ5MDNWMWhhbzRXWDAydHRtRzNHWlpwcEhUTFdYQlBvWTdxczlUdjIzMkZZWEJibUNjZ0I2b3VEVWJEYVNZV2t5N3JLdkJ6cFBSMnFOT0k1WDhDNWRDUlZPVTNIR0ttWFZmTzY2YjRyc1laZUQ1M3llZHQtNU1kNEdHUVlnZUpISmRNUDFXSWlVelVxc2NXalpwRWtDcDZsNHF0OGZEMjY2SDJ6QmJpaUZQU0lIbEMxaGhPcm5sQ0lGbkRBVkotVUNOYzJ3WHJwVFM5UGc2Zw?oc=5"
    }
   },
   {
@@ -89,6 +157,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-02T23:00:15Z",
+   "media": 1,
+   "judul": {
+    "id": "Oli dan Onderdil di Sukabumi Melejit, Ojol-Bengkel Kian Terjepit",
+    "en": "Oli dan Onderdil di Sukabumi Melejit, Ojol-Bengkel Kian Terjepit"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikcom",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWNZZTR5NDVOckM1dW5HeERMdGJiX3p6RXJNdWFOOTBrbzJtVVFUM2pLUXViVVh4UDFGMW5kMTR6dmhqTEI0S0IxclBPTnNkZUpVandETk9GajdnbTlZTU1uSGRFWXZrX2JWZjR2ZE5RUWtEc1J2eE14anhSRXJWdkNGRTd2VGR5M25udm9iYmlLMmRoYzRzdjV3Q3ZZOUh6WEZodzhKOU1KaEJV0gGyAUFVX3lxTE14TzJOd3VUZ1d0OWlWeXhkNXRNMXF1Vmt6M3hwdEZpRkliZmx6am1fSUVNM2trQXFLUEJkUlJScVp3T3BPYkNNT3RMQVRKcVg5d3BJSFpYM2NYeEJQX2JkS2JleUNJNFlsRFpPcEJIcHJOb0p0YVdYSWExSkxiMDFqNmt4cFlyQkFtMGx1SVVhYVJGZ2FQb1JicVgwaUVRVHltZE54QXlJejMyMXEtbnNlOUE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-02T16:07:50Z",
    "media": 2,
    "judul": {
@@ -102,6 +187,23 @@
    "sumber": {
     "nama": "Tribun-medan.com",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjJ3R2Eta0VlNm9jR2d4VmhEdlNDeGhLbUJnRzBWekZnRU1wdWdYeU9NYVNtSXFBb05QVTNSZDlWOFl0NDZobWV1T2xwMWZhamYxWkRYQXh0V0JQOTV0ekNMZHFQZExzeE9tS2VGd201bU51OG9hSlp3VTRnOXJHZEV4eDlTUERaWTlUSTlSM0JYS3JuNjRhQkdya1dWYTJWRnZtWWRqcl9HOGFTLUVtNjZ1b2djcmNsWnd2UmdlQU1IdE0?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-02T14:58:47Z",
+   "media": 2,
+   "judul": {
+    "id": "inDrive Ungkap 49 Persen Pengguna Ojol Surabaya Nilai Tarif Belum Adil",
+    "en": "inDrive Ungkap 49 Persen Pengguna Ojol Surabaya Nilai Tarif Belum Adil"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Pilar.ID",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56UU1RbUh4eXBDVWs4bjRRc3N6aWVpUlNSRzFsWFplYXY4aE1PVnprTEZqbTUzZ0xHNlp6MDl2cUpLUk11Ym9vZllrMVNyMTFyLXhKLXlFSVdJOFhQZzRPVmttV1htZ2Q0ZlNjMjBsVUJBdw?oc=5"
    }
   },
   {
@@ -157,70 +259,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T04:50:00Z",
+   "waktu": "2026-12-02T17:53:02Z",
    "media": 1,
    "judul": {
-    "id": "Rayakan Libur Nataru 2027 di Jakarta, Pemprov Tawarkan Wisata Gratis dan Tarif MRT hingga Transjakarta Rp1",
-    "en": "Rayakan Libur Nataru 2027 di Jakarta, Pemprov Tawarkan Wisata Gratis dan Tarif MRT hingga Transjakarta Rp1"
+    "id": "Robinsar bersama Forkopimda Kota Cilegon turut hadir dalam Doa dan Tabur Bunga bersama Ojol",
+    "en": "Robinsar bersama Forkopimda Kota Cilegon turut hadir dalam Doa dan Tabur Bunga bersama Ojol"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Tribratanews",
-    "url": "https://tribratanews.polri.go.id/article/rayakan-libur-nataru-2027-di-jakarta-pemprov-tawarkan-wisata-gratis-dan-tarif-mrt-hingga-transjakarta-rp1"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T02:50:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Terjebak Banjir 2 Jam di TB Simatupang Jaksel, Warga: Mau Putar Balik Juga Stuck",
-    "en": "Stuck in Flood for 2 Hours at Simatupang TB, South Jakarta, Resident Says: Trying to Turn Around Also Stuck"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://megapolitan.kompas.com/read/2026/12/01/22452841/terjebak-banjir-2-jam-di-tb-simatupang-jaksel-warga-mau-putar-balik-juga"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T02:50:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Banjir Kepung Jakarta Selatan, Pondok Labu Terendam hingga 1,5 Meter",
-    "en": "Banjir Kepung Jakarta Selatan, Pondok Labu Terendam hingga 1,5 Meter"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikNews",
-    "url": "https://news.detik.com/foto-news/d-8779245/banjir-kepung-jakarta-selatan-pondok-labu-terendam-hingga-1-5-meter"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T02:50:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Lumpur Tersisa di Mana-Mana, Warga Pondok Labu Berbenah Usai Banjir",
-    "en": "Mud Left Everywhere, Pondok Labu Residents Clean Up After Flood"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikNews",
-    "url": "https://news.detik.com/foto-news/d-8779371/lumpur-tersisa-di-mana-mana-warga-pondok-labu-berbenah-usai-banjir"
+    "nama": "Berita Cilegon",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa0NQdHAyVG4xYTZnbHMyN0ozYkxuajZPNmhKOWxNNUFCd2QtWHU0QUtfMW1PdUthMEU4dGduaVF4NG5UcjFnNmZwWGNLYlFzSElLQm5DZHMwenpJQ3AwcWZBY2VVZ3VaUjJ5ZmRtdWFiM2l5Uk9GYjBWV0hfdnhsU1NDc3JORG9qbHVFbTl1Wmw2TUpJY01lMVo1OVdKeE9TRjFZVXM1Nm9wYXNkWXhLdC0ya2kwYkVUZW5LcVZ4cGcyVE5YRkhreWk0a1ZFdXk0RVdlQjVERGZualE?oc=5"
    }
   }
  ]
