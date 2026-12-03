@@ -1,5 +1,5 @@
 {
- "w": "2026-12-03T22:19:59Z",
+ "w": "2026-12-03T23:06:10Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -106,6 +106,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-02T19:00:00Z",
+   "media": 9,
+   "judul": {
+    "id": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027",
+    "en": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Bisnis Indonesia e-Paper",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjNGRWl5ZE5jcF9uSHU0V1BSdUkyMFlTYVhrdENiQzN0bXRtTUN3V0JTUkR6NXNsaTlTTlUxclQ5bEdaVjRlcnR5VFdvMmNMdWNLU0k3QWRGVl9QMHZROTNhQ3plenZnSVU3dHI0ZFpvQ0lzdDFyY25jTzNzUmlSTnFrQWJqZ1I2MWtUUkl2U0xsMC11SDFfZnB4eHVuQUFTRkJ3d1lmTWJqOGlwczBpdnJMUlZ6OHc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-03T14:25:00Z",
    "media": 2,
    "judul": {
@@ -140,19 +157,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-02T19:00:00Z",
-   "media": 8,
+   "waktu": "2026-12-03T08:09:21Z",
+   "media": 3,
    "judul": {
-    "id": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027",
-    "en": "Maman Pastikan Aturan Turunan Perpres Ojol Terbit Sebelum 2027"
+    "id": "DP3A Kaltim Bidik Widya Gama dan Unmul untuk Terminal Ojol Perempuan",
+    "en": "DP3A Kaltim Bidik Widya Gama dan Unmul untuk Terminal Ojol Perempuan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Bisnis Indonesia e-Paper",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjNGRWl5ZE5jcF9uSHU0V1BSdUkyMFlTYVhrdENiQzN0bXRtTUN3V0JTUkR6NXNsaTlTTlUxclQ5bEdaVjRlcnR5VFdvMmNMdWNLU0k3QWRGVl9QMHZROTNhQ3plenZnSVU3dHI0ZFpvQ0lzdDFyY25jTzNzUmlSTnFrQWJqZ1I2MWtUUkl2U0xsMC11SDFfZnB4eHVuQUFTRkJ3d1lmTWJqOGlwczBpdnJMUlZ6OHc?oc=5"
+    "nama": "Benua Kaltim",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVlzbUNzWHdxLWNaQmdRTjk5ekRzU2d4cHZfejRkZzY1LUYzTjczeXpMNkdzc2laeklKWjcxeExINzZlMjR3QTJveXlNUE9mc1pHOFNLZ0JrV0JSUlY0Q05PWlg1QkRPNU9UQ2l1RnE5aFNjY3RHNm4yOWtyWlVOYU1fRzR1c1M5MWo3Q3NuaFVkTUU5bDI0ampTSF9HVUtTTUNobExENDk?oc=5"
    }
   },
   {
