@@ -1,5 +1,5 @@
 {
- "w": "2026-12-03T03:53:02Z",
+ "w": "2026-12-03T04:57:47Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -106,6 +106,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-03T01:38:32Z",
+   "media": 1,
+   "judul": {
+    "id": "Irit Juga! Segini Konsumsi BBM SUV Honda yang Lebih Mewah dari CR-V",
+    "en": "Irit Juga! Segini Konsumsi BBM SUV Honda yang Lebih Mewah dari CR-V"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikOto",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdTJmaWxmWVpYaENOLXAwZmRKUk95azhCTEp4Tjl6bkUybFJFaEJRVjE3cldMR05NYXM0a3NTXzNxQXVlSTFNZ0pQemExN2VIRDNPLUVPUDg1NnZnaWdhMTIyTUFQTWRXYXNaMEFUTDBTR0tzTTVCbzdxN3JMRVBCR1JpdEhmZ2I0WGxUUGhwTjAxa1o5WnJ0S2pDaTNLREdCM3YyMFJBb9IBrAFBVV95cUxQMzIxV3Jwdms4bVJiWUVYZDdZbkxKY09KbEtlaU1OM1MwdnBHck9nLUNhY0hPTlo5RHdiZlJtbEVRYmFFNmNfT291emRPSlA5OGhVdWI1d2NGdGJoWlRORXVwOEdxSmtCbE04RGliY1F1UWRCZlBhN1NnTnJHMlNOeUF4TVdIYVRYR29jTG5LNWIyLWZwejJxeFlJdFM2QlpCMlpVdmFYX2ZZVExv?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-03T01:32:19Z",
    "media": 1,
    "judul": {
@@ -136,6 +153,23 @@
    "sumber": {
     "nama": "cwibc.co.id",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15NDNhekZDazh1RzRCYjRqZmU4MGpKYU81cm5aSEpHd1pLRHZhTy1MUm9GV0pGUVRyeTJkeGhMeW50bG1uck5UY1lzTXJZN3RvVWdFSi1mOWlfODM1eFpuSHJBS3J2QQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T00:02:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Dilanda badai, lebih dari 20 ribu tenda pengungsi Palestina terdampak banjir",
+    "en": "Dilanda badai, lebih dari 20 ribu tenda pengungsi Palestina terdampak banjir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "ANTARA News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWUxRUkltTGFHTXJtcVlDWEplQ3FPZHlUa2pNYkRiUlQ0RlhiU0V5TktLMGpQdDVGRTZibFNJT2p4SmFJZjlCdmo1NDU0RU14VzFHRWlISXZyNE1CaUI3Ym5pVWpzLUlNbC1rbktSektJY3pnb21PY1UtRUlTUmZlRjJrdXJ6U3ZfSlFTRnNOLWdhTVN1UUVJaWYwNDE0dkRvZm9ZNEh0eVVXcTY1V050UG1UTGljQQ?oc=5"
    }
   },
   {
@@ -174,6 +208,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-02T23:25:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Rencana Prabowo Setop Impor BBM",
+    "en": "Rencana Prabowo Setop Impor BBM"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikFinance",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oeEhrZGF6bUVNelNKc1ZfVUFDd3VXcTVBUjg2bXhCNGZ6MlQtSlctQkYzMkUycHllZFF1cW5kbjZHOFJPY1d1b1lXQ3dVelNib0hoUkkwdWo0dWk1RVVfcmg0WUpJVUJlRWVwWWFxdng5Y3NjUU5wOExLaGtJaEHSAYQBQVVfeXFMTU9hY0I1OGp2MTFnampmbHhWZ0VaSEVYOVBjbHZjSDhWYlJyLTRQYThnWEpXMWcxQWRLUFc3S2NXTW5CUXFLcFpneGcyNDRGWEJmUTQxbk1rX3BiTmRuV0dmMXcyTGU0MW9ZU0hBM2hMSHpOWWxiRV84ZG5OekZIX1RyTXMy?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-02T23:00:15Z",
    "media": 1,
    "judul": {
@@ -204,74 +255,6 @@
    "sumber": {
     "nama": "Tribun-medan.com",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjJ3R2Eta0VlNm9jR2d4VmhEdlNDeGhLbUJnRzBWekZnRU1wdWdYeU9NYVNtSXFBb05QVTNSZDlWOFl0NDZobWV1T2xwMWZhamYxWkRYQXh0V0JQOTV0ekNMZHFQZExzeE9tS2VGd201bU51OG9hSlp3VTRnOXJHZEV4eDlTUERaWTlUSTlSM0JYS3JuNjRhQkdya1dWYTJWRnZtWWRqcl9HOGFTLUVtNjZ1b2djcmNsWnd2UmdlQU1IdE0?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T14:58:47Z",
-   "media": 2,
-   "judul": {
-    "id": "inDrive Ungkap 49 Persen Pengguna Ojol Surabaya Nilai Tarif Belum Adil",
-    "en": "inDrive Ungkap 49 Persen Pengguna Ojol Surabaya Nilai Tarif Belum Adil"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Pilar.ID",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56UU1RbUh4eXBDVWs4bjRRc3N6aWVpUlNSRzFsWFplYXY4aE1PVnprTEZqbTUzZ0xHNlp6MDl2cUpLUk11Ym9vZllrMVNyMTFyLXhKLXlFSVdJOFhQZzRPVmttV1htZ2Q0ZlNjMjBsVUJBdw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T14:49:00Z",
-   "media": 2,
-   "judul": {
-    "id": "Cegah Gesekan Ojol-Opang dan Bahas Ancaman Curanmor, Kapolsek Bojongsoang Turun Langsung Temui Pengemudi Ojek",
-    "en": "Cegah Gesekan Ojol-Opang dan Bahas Ancaman Curanmor, Kapolsek Bojongsoang Turun Langsung Temui Pengemudi Ojek"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "SUARA PAKTA",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJYTV2SWxsQzZKMi1kQWRVUTAzdHZuZTgtcVUtZEtOTGVydjlvWlAxWlMwZzB2WllsbEMzS0ZqTlRkejFaVF83eHZkUHpCM1FVaXIxaC1ZUHRrbEMtZGNVQ1hHVjM3ck41Mk9GNnp3UVdsTnRHZTFaQ2txUDYyRjA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T10:12:13Z",
-   "media": 3,
-   "judul": {
-    "id": "22 Driver Ojol di Cilacap Jadi Korban Orderan Fiktif, Akun Terancam Sulit Dapat Pesanan",
-    "en": "22 Motorcycle Taxi Drivers in Cilacap Fall Victim to Fake Orders, Accounts Threatened with Difficulty Receiving Orders"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikcom",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjhzWWNZSWNKUnJ6ZGxyejluc0w3QTYtbEQ3X1pDLVNadGdpZUdlTmg0dHhNM0FzUjRfSTVtZmlTdEk2R1dsRnY2WW8zRU01SU14RU4ya0ZjMFpnZUJPUi1hX2lFWlotUmlQNTd4Y0hycUEwZkdyMllaaTdsZkZBRlY5YTRZdFNoMUJ5S29ERWtlWk02MG4yMWxucWphMzhVX1J6NDNlaHFTZWJhU3NqVVlhbVFVbkFNdHfSAb8BQVVfeXFMTUpRdjhBSS12VkJvUGRBVVY5cWM5UkVXeEUwbmUwc0NtUVU2NElwS3NqUDF2YU55Z1VTaWExcWJDcTB4V0g3UWlwaWlaZmh0WExqcFhZNndYbll4MkFpNE5uY08wZ3hROWRWM0NrR1FTV1FtN3VrR2tSNzRXN3dxQllTbWc4X29LWXYzSk1XbmhfZk5wMlJKZkhZQU54OHpwTzQ4U2lGOVZlUFZOdFp1SDVpTllTTnNiWVMzYkRqaVk?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-02T08:41:37Z",
-   "media": 3,
-   "judul": {
-    "id": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026",
-    "en": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "bsinews.id",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzemtiZmUyb3ZYcmc5UW5CaEM2Sy1BQWpNLV9XSUMxQzJ3UlVMWHNDR3dzNFd4WG5fM1ExTnNsdW9lYWdlc0oyRFA1LUtwNDRNSHNpd2FNYlNZY09q?oc=5"
    }
   }
  ]
