@@ -1,5 +1,5 @@
 {
- "w": "2026-12-04T06:41:18Z",
+ "w": "2026-12-04T07:43:57Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -38,6 +38,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T06:21:12Z",
+   "media": 4,
+   "judul": {
+    "id": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun",
+    "en": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "infotoday.id",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZ003UGdmTE4yQzRZc1F4R2g4ejZXMU9obEd2dDNfZzdjMWxWbHN3aFVGTFJOcDlQeEtOY2gtNGlFMW92WmRXcF9kaXRTOUdueFJsaGFLZ2hkdDZBcE1KWkNB?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T01:30:00Z",
    "media": 3,
    "judul": {
@@ -51,6 +68,40 @@
    "sumber": {
     "nama": "CNBC Indonesia",
     "url": "https://www.cnbcindonesia.com/news/20261203192936-4-790996/update-kasus-djarum-kpk-ungkap-dugaan-modus-akali-tarif-cukai-rokok"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T02:41:44Z",
+   "media": 5,
+   "judul": {
+    "id": "Menteri Dody Gelar Apel Siaga Bencana, Alat Berat Disiagakan Hadapi Banjir dan Longsor",
+    "en": "Menteri Dody Gelar Apel Siaga Bencana, Alat Berat Disiagakan Hadapi Banjir dan Longsor"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TVRI News",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHR6aGlzZmwwSjdsR0ZrRUpZU3V1RFNoQWx6MEw5LXgxSU15d0dEUnJ6SnJtMDEwb3V5M0ZPQlIySG9Rc2otOXhibkc5dFJxMXBOenVjanFwME1QSkg5ZXI4UE9tSzU2YWx3SjQ4S1ctWHFkZnhnY051S014U3ZaRGZDeTF1d0xydUFuSkxCWjd5Mlp6Wld2ZUdFU1MyY2lpb2pLaGI0XzFxbXpCMW4wWjRJNlFLQ2h5c3ZZ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T06:10:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Legislator Minta BNPB Siaga Bencana: Jangan Baru Koordinasi Saat Banjir",
+    "en": "Legislator Minta BNPB Siaga Bencana: Jangan Baru Koordinasi Saat Banjir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikNews",
+    "url": "https://news.detik.com/berita/d-8781378/legislator-minta-bnpb-siaga-bencana-jangan-baru-koordinasi-saat-banjir"
    }
   },
   {
@@ -72,23 +123,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T02:41:44Z",
-   "media": 4,
-   "judul": {
-    "id": "Menteri Dody Gelar Apel Siaga Bencana, Alat Berat Disiagakan Hadapi Banjir dan Longsor",
-    "en": "Menteri Dody Gelar Apel Siaga Bencana, Alat Berat Disiagakan Hadapi Banjir dan Longsor"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "TVRI News",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHR6aGlzZmwwSjdsR0ZrRUpZU3V1RFNoQWx6MEw5LXgxSU15d0dEUnJ6SnJtMDEwb3V5M0ZPQlIySG9Rc2otOXhibkc5dFJxMXBOenVjanFwME1QSkg5ZXI4UE9tSzU2YWx3SjQ4S1ctWHFkZnhnY051S014U3ZaRGZDeTF1d0xydUFuSkxCWjd5Mlp6Wld2ZUdFU1MyY2lpb2pLaGI0XzFxbXpCMW4wWjRJNlFLQ2h5c3ZZ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-04T02:35:34Z",
    "media": 3,
    "judul": {
@@ -102,6 +136,57 @@
    "sumber": {
     "nama": "Atjeh Watch",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQTh3U0paZU1sbzN4dF8yN1pmajBMY2lJbzN2ZTg2TnRiRktxMm5kaHNxQlZPYzFuMDM4ck1Dem94OEYyLTEtcGRJc2Vmbml1TVRfdVRRcExkNnJIZG5JRFp0SDNOVVhDalJDV2lOU25iS1ZqQUU1cFk1UWo3bTZ1elJIME9mLTUtVUp6YndUOWJuLVhlRkNRNUtLMVk0LWFrblhYQVlLdDl1U3FXY1d3a2M4WFBfN0JNeDFkTmkyNXNybnlWdjBGSkhVUThabUdjMHRpWlUzZXhIQ0tBbEpqSA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T06:40:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Survei inDrive Ungkap Kebiasaan Warga Bandung Saat Tarif Ojol Naik Dua Kali Lipat",
+    "en": "Survei inDrive Ungkap Kebiasaan Warga Bandung Saat Tarif Ojol Naik Dua Kali Lipat"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "JPNN.com",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMG56dHlEY2pIdGNEWnFpcmsyTFoya0JzdWVSUlZyUTNoNDlMQ2tBbEQ5RmdFekFicUFJcmZPTFFkQV9wTHFQZVczTWd4YWMySHlJNjNCZnQ0VURZZXVrc2Vmakl3cVRnNDRSYTdtVnV6U0dvNFdKZnZ3a2p4V3owZ25QU0Q0d2U0NUMyWWFBcDNEMGNBck1VdThLMy1nMDI3ZlBKcmRVaVUwQ2lPVGRoTXRPRlVfeVNDMzJKYUtR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T06:18:54Z",
+   "media": 2,
+   "judul": {
+    "id": "KPK Bongkar Dugaan Akal-akalan PT Djarum Hindari Tarif Cukai",
+    "en": "KPK Bongkar Dugaan Akal-akalan PT Djarum Hindari Tarif Cukai"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Infobanknews",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaHdSa0o1S3pyeldQNjd0eE9lQjZHYldIVWVkNXF6S29uYlp3MjJfSzRwM0N5Q2MySDZ5Qm1wUUxzSXdieUU1cmhwS1NURE5ZYkhpUGpJZk9wZzBhNEt3V2IzZTBVeTQ5b0VHZnJvekxFUnFRMDg0MGhGQ0JFdnNzdktNNVFQVmdjQldabG5n?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T04:38:21Z",
+   "media": 2,
+   "judul": {
+    "id": "Harga Ojol Melonjak, Warga Surabaya Cenderung Berburu Tarif Lebih Murah",
+    "en": "Harga Ojol Melonjak, Warga Surabaya Cenderung Berburu Tarif Lebih Murah"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "iNews.ID",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFVNTDRQZHZRRkc0dDVPUVJTc3dkQmFMTnJvSTJNTTlHQ3Z0OVNPZXFkQUFTelNBR05aRzg1SmxBbFpyM2Z0bGphRXhRWDlULVFlR1hLdWQ2YWI4WjkwNlBpTFRjNHpYUkpUdE40MHM5RWpTcHdqQUpNeVBSWWZfanY5QWY1U085MDZwam8tZnNWRkt3RFdDVkpodGY1Z2QtaU1GaHgxOW5aVXdG0gGrAUFVX3lxTE8za2F4RERaeDExaF9HQVIwQ1E1VnJUWFNpckp1QXhJR19xcmZpblFVTXEzQ05KSFpzZG41bDd0X1oza1h5V0xYenkzZTZzTmFuNXVVWmVyb2FhdHdtb0diMXhraTd4VEJqUEZZMXVPNFo2eHhkV1ZHRlRzWEFJX3RRbVpqaE83WFUwQWpPREkzNFR4OG1yXzkwdUp4MjJKbkVBeDFVMTJTd285TQ?oc=5"
    }
   },
   {
@@ -174,36 +259,53 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T22:47:50Z",
-   "media": 2,
+   "waktu": "2026-12-04T06:43:09Z",
+   "media": 1,
    "judul": {
-    "id": "Cahyo Harjo Dorong Keselamatan dan Kesejahteraan Pengemudi Ojol di Surabaya",
-    "en": "Cahyo Harjo Dorong Keselamatan dan Kesejahteraan Pengemudi Ojol di Surabaya"
+    "id": "Ratusan Ojol Pasuruan Minta Kasus Bullying Diusut Tuntas, Siap Ikut Cegah Perundungan",
+    "en": "Ratusan Ojol Pasuruan Minta Kasus Bullying Diusut Tuntas, Siap Ikut Cegah Perundungan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "duta.co",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM3Bnc3d1ZVlBaTIwMm0yejk3eXBVQ1pBVEVvbkczMnNPSk9oanhuNmQyR0FfcDZTWWtKY0VFOGxURUFfQVg1dnAxbXdUSlVvVllYZlB6Y1F2cU02SlJhdWRCa1ZVZ3Z5SkxUNWkzSFdXUnZxVmduNVpodHNERXpKcw?oc=5"
+    "nama": "WartaBromo",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW9YeE9hZU1yUDFTbzFlaF90OW1nVElVdUxKV3JVWjRZRlE1UXR6WmI2SjFaaUJvRlZYalU0OEZFaVJ4YXJBRHJWSWZpQWhOT282anJfTzN4N25QazQxX3lLRWhJbWJ1a25maEdwaDIwTkR2bkxDREt5Q3dlbFlKVXc5QlpvYXFINDVXVnlvMFNOQUJtcnN0UTlqQ1FTZ3hyMUZCWGdVUk9mNFUxWFB4Z1RXLWdmRmpIZmhIeGN3YXE?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T04:48:35Z",
+   "waktu": "2026-12-04T06:40:34Z",
    "media": 1,
    "judul": {
-    "id": "Beda Veloz Hybrid dan XL7 Hybrid: Konsumsi BBM dan Fitur",
-    "en": "Beda Veloz Hybrid dan XL7 Hybrid: Konsumsi BBM dan Fitur"
+    "id": "Cegah Kejahatan di Titik Rawan Lakbok, Patroli Polisi Sasar Bank, SPBU hingga Pusat Perbelanjaan",
+    "en": "Cegah Kejahatan di Titik Rawan Lakbok, Patroli Polisi Sasar Bank, SPBU hingga Pusat Perbelanjaan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "OLX Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb25aUUNteTV3SmVEck92QkFGNzI1SW5YMVdDdzNScDNDOHJSRU9lRExaZUJHOFl3RmMzZ3Rjb3pzY3dpaWtaWFpqbjkyR1pLQng5RHZCanlGb1ZmNlZ5MGNqSDh4eVJ1dkp6MzNqN1Q4UE9TM1ZxRzJEZGRROG5wSHY5R0NqYlpPX1FvTVJ3RTBEeGZnbHJPSWZIZktQRmw1ekxj?oc=5"
+    "nama": "MIN.CO.ID",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU3BHNTlySFhBc2FYYm9oM1oydHhETTF1WlJtc0hncUZ1OVVYZW5fR3hydXQ3Wko1WlFvenNlQWRLenlIeHBqVk05TWpiMks4STV0X2FCcF9zZVprZFE3R1dEXzAwbUNHdm81cUJHWHB1ejNrQTVYMXNZZ1dSWUc0c1d1NVVMV1E1TXEtMkZuckdlWl9uSUViS2NUNTBCRm43eHUwT1lFakZkX2w1RnBTZlZ6LXRjQWVQX3dLODcxTElkUQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T06:08:59Z",
+   "media": 1,
+   "judul": {
+    "id": "Dekat dengan Masyarakat, Polsek Serpong Perkuat Kemitraan Bersama Pengemudi Ojol",
+    "en": "Dekat dengan Masyarakat, Polsek Serpong Perkuat Kemitraan Bersama Pengemudi Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Berita Jurnalis",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmYyWUdpT21lVkVUcktyakFzRXdHSjNPTUdrN0l5WXdwSzRQaWtER1dnQ3Vic0xVNERIdlY2My1KdDV2V1pwcU1qRTdQV0FzRjJnd3ZyN25jQlJSQnhDRkZsMGFGcTRiX1FqaEVmTlFYVUpnTU9femlMTUJ3T1BCY1dVbFZRNHhNQnZJOUgzRmdHMGJGNU5aSXc0c3JOXzhMQnlMNjZhcGlwMFBGRDFJ?oc=5"
    }
   }
  ]
