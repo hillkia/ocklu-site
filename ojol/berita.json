@@ -1,11 +1,11 @@
 {
- "w": "2026-12-04T03:34:03Z",
+ "w": "2026-12-04T04:37:05Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T01:30:00Z",
-   "media": 7,
+   "waktu": "2026-12-04T01:47:08Z",
+   "media": 10,
    "judul": {
     "id": "KPK Duga PT Djarum Pecah Produksi Rokok untuk Hindari Tarif Cukai Lebih Tinggi",
     "en": "KPK Duga PT Djarum Pecah Produksi Rokok untuk Hindari Tarif Cukai Lebih Tinggi"
@@ -15,8 +15,8 @@
     "en": ""
    },
    "sumber": {
-    "nama": "ANTARA News",
-    "url": "https://kupang.antaranews.com/berita/208155/kpk-menduga-pt-djarum-pecah-hasil-produksi-untuk-akali-tarif-cukai"
+    "nama": "infotoday.id",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfZUdGWS1BM1pXYTROcXZVdERBOFZDRWFwWmswNzk2akM1Q3Zzb2FuSTJ0dk91Y0hfamw4Z2Q0U08xaHJmMWkxUzRMOVk0UzhXNE9xM2pOVkwzTzNNa2Y3RTlXYmxfeFIwb0k4?oc=5"
    }
   },
   {
@@ -38,8 +38,25 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T01:45:00Z",
-   "media": 2,
+   "waktu": "2026-12-04T03:28:33Z",
+   "media": 4,
+   "judul": {
+    "id": "DP3A Kaltim Siapkan Terminal Khusus Ojol Perempuan, Bidik Kawasan Kampus",
+    "en": "DP3A Kaltim Siapkan Terminal Khusus Ojol Perempuan, Bidik Kawasan Kampus"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "BorneoFlash.com",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2JsaGt5M1kxV0Q0aW45a3JTbndvU3UtelRrcnVSeWlMbk5kMVNRdGJ0RTZTeHp1QVI5elhETFFEeHJtdXhyQXFzNzF0amF0Tjh6MGpuX0tuTGZVTk1Ddk1CYmRrQUNrLUc2ajFBUlhkUlFyNTFsLVRRbVhhcVpWNHdnRjhkTDZrNFVYclh3b2NNZVlVQ2hRMTJoaGdSRGxzSndPbFVOSGxFQQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T02:41:44Z",
+   "media": 4,
    "judul": {
     "id": "Menteri Dody Gelar Apel Siaga Bencana, Alat Berat Disiagakan Hadapi Banjir dan Longsor",
     "en": "Menteri Dody Gelar Apel Siaga Bencana, Alat Berat Disiagakan Hadapi Banjir dan Longsor"
@@ -49,8 +66,127 @@
     "en": ""
    },
    "sumber": {
-    "nama": "Medcom.id",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDNSQldLRURVbm1CVlg3U2UtbWwweTVNcmdyaGhJNEVKUFBBdTFRN0VJdFVxY0lEUnF0YzZiaUZMSldkWno0cmNoSkFBWl9IWlZMOTQ5dnladjdTNzlIVnlPUFIwcXkwd0V6bFlpcXplcXl1QlBiQ2pjcVlTc2RHNGdtZ3JsNHNkcHQ2NlBRREUxdjczMzBPUHQzR01RUDhtakFTSVM5UThuUktRSGpnb3V2THZPRDRkQjVOcDBrNjZuQVJyeFJGWjBPNA?oc=5"
+    "nama": "TVRI News",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHR6aGlzZmwwSjdsR0ZrRUpZU3V1RFNoQWx6MEw5LXgxSU15d0dEUnJ6SnJtMDEwb3V5M0ZPQlIySG9Rc2otOXhibkc5dFJxMXBOenVjanFwME1QSkg5ZXI4UE9tSzU2YWx3SjQ4S1ctWHFkZnhnY051S014U3ZaRGZDeTF1d0xydUFuSkxCWjd5Mlp6Wld2ZUdFU1MyY2lpb2pLaGI0XzFxbXpCMW4wWjRJNlFLQ2h5c3ZZ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T03:27:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Ratusan Ojol di Pasuruan Gelar Doa Bersama untuk Silva, Dorong Polisi Usut Tuntas Kasusnya",
+    "en": "Ratusan Ojol di Pasuruan Gelar Doa Bersama untuk Silva, Dorong Polisi Usut Tuntas Kasusnya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd1BNV0FoMG5saVc4dmxYdzBrNkM4cFZnXzRSS3dYN2ZsYUlhaVM1aXN0Z0pPc0lkMGluOGdpdlllZ1dRV1FwRHozeXlRc25vdEdBNF9XdWhQTi1YbktqaDVXMlVRM3NyOHZBUkRnY0VvbFVjV0tkYmh4Y3hmWUdUZFJZaGMyei1heEQxOGVOQmpGTXhHX2s1QlRvZ2ZLS3NrLTNDM1VHWW05TXZSZ1AzUFRKeElwVzVHWm5TTHlFMnRyN09BdGc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T02:35:36Z",
+   "media": 2,
+   "judul": {
+    "id": "DPRD Jatim Dorong Edukasi Keselamatan dan Penguatan UMKM Ojol di Surabaya",
+    "en": "DPRD Jatim Dorong Edukasi Keselamatan dan Penguatan UMKM Ojol di Surabaya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Jawa Pos",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2lHY3ZpRUVyNzJvWThlLXdOLVdwNHZ0VmNoREtIcjBpczNGaFhRY0piM2VrR3k3VlhQNkJOTXJpVV9ySjFqMGdsM29JOEc4c08zcnQ0WXhpSVVGWnp1QWNzemMyQnVFeXFlMzdoeHR2RGVQSzBzR3pNZUJSUld1Q3dQc25HdmNOVkVqa0Z2WWNiT1FPb0ZRY3BiYjZsQWs1NjlqOXQ4elRTNGhlSmZvZXNpNUxHaTctcWNoQg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T02:35:34Z",
+   "media": 2,
+   "judul": {
+    "id": "Pelajar, Mahasiswa dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh",
+    "en": "Pelajar, Mahasiswa dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Atjeh Watch",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQTh3U0paZU1sbzN4dF8yN1pmajBMY2lJbzN2ZTg2TnRiRktxMm5kaHNxQlZPYzFuMDM4ck1Dem94OEYyLTEtcGRJc2Vmbml1TVRfdVRRcExkNnJIZG5JRFp0SDNOVVhDalJDV2lOU25iS1ZqQUU1cFk1UWo3bTZ1elJIME9mLTUtVUp6YndUOWJuLVhlRkNRNUtLMVk0LWFrblhYQVlLdDl1U3FXY1d3a2M4WFBfN0JNeDFkTmkyNXNybnlWdjBGSkhVUThabUdjMHRpWlUzZXhIQ0tBbEpqSA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T02:35:19Z",
+   "media": 2,
+   "judul": {
+    "id": "Viral Ojol Diduga Curi HP Korban Kecelakaan Truk di Flyover Pancoran, Aksinya Terekam Kamera",
+    "en": "Viral Ojol Diduga Curi HP Korban Kecelakaan Truk di Flyover Pancoran, Aksinya Terekam Kamera"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TribunStyle.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ1dDRkV1cERRNzltX1lZU1dDQm12Q0E3Z0dPWkVuUDZBLWJIenlhOXN4MFVQcEVUWERMcmp3TG9GTDgtanNzUDkzSjctanpiNTB6cS1DWUE0LW55RHVNbUxOWFRWSmptVDN1NEhCT1pETXpsc0lxbTM4NEM5d3RLWmZpMVhKRks0YWFubFdkRktwNExMLVNaWS1pdjl0VGRORmJmSDNvUmJBdWd5Q2hROEx4WGRraFZGbHJmaFN5dTFWcU1jMkd0QlozTnJQZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T03:06:49Z",
+   "media": 1,
+   "judul": {
+    "id": "Kemenhub Perkuat Integritas Cegah Korupsi",
+    "en": "Kemenhub Perkuat Integritas Cegah Korupsi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TVRI News",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzIxTGZpTjA4QThSOXZOLW1lRERrN0VIZnRZcEJRa3Nlall5T3dhVGhGOUpIMndvMVZ4WXJfS29aUWR3ajExS0NFbVNGVEhoWEV3dVBtV3c5ZEN1VmVYbEFmY3JraXcwMTk4Q2g0Ykh0WXZJOUFwWVlwUE1rdDhxMzdqbDNzVU8zTXRHVURFaw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T03:00:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Driver NVIDIA 621.47 Justru Menambah Masalah Baru",
+    "en": "Driver NVIDIA 621.47 Justru Menambah Masalah Baru"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Gamebrott.com",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81MGFSNFVGVzBxZmhoS21rWlI0SkQ5RTVWZVRyMGRJZjFyVDFObFA5UVZpV05YRzhaNVRXMUtmLUdoNUhQdXpkMFlGRnlDZHAta2lZWklXSGdzOXJ0UmlQbG5wek00eS1LQmNkSldEdV9Cdk9Y?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T02:35:12Z",
+   "media": 1,
+   "judul": {
+    "id": "Tarif Fleksibel Jadi Kebutuhan, Pengguna Ojol Ingin Bisa Negosiasi Harga",
+    "en": "Tarif Fleksibel Jadi Kebutuhan, Pengguna Ojol Ingin Bisa Negosiasi Harga"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "rmoljabar.id",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3ZlQUFfYm05dTNMbzlaSmcwUXZCSTJaR3NmcWVGZUVpTkRWMC1xNDFBVWhaT2tabVZYX2R0b0Q5aXF1Q3pVTnJCNHVFSC1fbDl1MW9zdHVwc2tWRlBhRU9kMFlvUUd0LTZTbWN4TWh0MlZ0MEIzRHBCa3RPWFk3dmFiSzU1MFZoVEpwNVpwWEhUS0tLT2pkb0g4bHQ?oc=5"
    }
   },
   {
@@ -68,74 +204,6 @@
    "sumber": {
     "nama": "Portal Berau",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWTlQOFF5Vi1rbmdFQkdpZ1BXbGpEZktCMXBlNTBheEVzdFpsUHJDcFFJa1BBOWpKZ2NpOWI2ZGVha3NWbDdUWUhrbmw5U2RMRC1FTWpEYl9aemdUYnh1elltNHZtUWw5Rlp2b21CdklncUx2ckR6OUptV2FHX3I1aldCcEFkbVN3UTF6eXpDQkdmZXVhVVlqeWpvUGhROUNJSm53UnI3WjNzXzZtb3lpVTdoZFN6SXQzV2t2cENaQjRJdTU2eTdVRklqTG1SVG8?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T05:56:26Z",
-   "media": 6,
-   "judul": {
-    "id": "Bacadnas Kemhan Siapkan Pelatihan Komcad bagi Ojol, Petani hingga Nelayan",
-    "en": "Ministry of Defense's Bacadnas Prepares Komcad Training for Motorcycle Taxi Drivers, Farmers, and Fishermen"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Pikiran Rakyat NTT",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1A0NjJKdmNQcFFZZDBtUlM4YWNEaUZ2ZTlsSG42RG9IWUJIVFY5eHRpbERXQmMzMUpCSnIxRkEtd0lqOElRV0lzRDdLb1ZBZ0RtUmI5dmh3c1lnaENkamdTVEVxSXFxa0luMXRuUUgtWUprMWpxX3RGdFM1Zmp5ZVdkZ1NhcFdkbGJPaWJFRC1Db29vYkpFX2NsMTZ0TnNDS1F1N2R6amR3bWRQYjNFQTFlRnNUaE1IcDNVWklHQUl5Qm5EQ2pUczkyRDd3aUhOTld1bk5Ic2RzLWs?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T01:33:17Z",
-   "media": 1,
-   "judul": {
-    "id": "Ratusan Ojol di Pasuruan Gelar Doa Bersama Serukan Stop Bullying",
-    "en": "Ratusan Ojol di Pasuruan Gelar Doa Bersama Serukan Stop Bullying"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "kabarbaik.co",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOU1taUNycDZyNi1KNnRNd0xtZHpDNTJmX2I0Y0k1aDUwaXczcWltWmpWalhsMGZWN1hlZDBDNW9oTTJtcDJnQzRnOHM3QlN4dTBqdURNT1FyeXVXWEdjT1Q1MzBsZ1dFa3p2S1ZqNEh4bXdxYXB0aUQtY2RtUm9ial9ILUdzVUtxZkxveWh2Zw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T00:31:26Z",
-   "media": 1,
-   "judul": {
-    "id": "Malaysia Turunkan Harga BBM, Bensin RON 95 Lebih Murah dari Pertamax RON 92",
-    "en": "Malaysia Turunkan Harga BBM, Bensin RON 95 Lebih Murah dari Pertamax RON 92"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikOto",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDdFenN5eXFzWUtFNXM0TnU4SGVXLTRkVC05MzYtdktINmlqeDY3SVptV2hWSzc0YjRkWURZT21zUWhhcnBDVVA0NHJvM3RaS1ItSmU3TlBURXNkS29ST0c1b3p2RXZXQllTSmx5dWlyUnNKWWdSbWFxOFdzdXZadmtndC1nZmxoTEgtVklVOWNPMEF0bFhuaGdoZXdidXZGdWhnc2JtYWNZeHJkRjdCWWc3ONIBuAFBVV95cUxNVW1wSkFWcTVFX01PeEVUNkJzYXZkYURpdkhKcC04b0huOU5scU9qYTI4THhNQWdQNlVkNjVlUUJQZ0N5Y1ZfSnFBdG1fQm5XSVRWRmo5LS1qTlVoSGdndDA1U3lmam1OUk5sOXVFeDBrcEJuWjJoaVcxS19aLTBEYVNIWXY3Z3ROOXVuZjlGaGxaSHZZa3JYVHhBbHIxM2l6YTlFbnBWUm9WZ2c0eWpWc1VONm5MdUVr?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T00:12:02Z",
-   "media": 1,
-   "judul": {
-    "id": "Survei inDrive Ungkap Kebiasaan Warga Bandung Saat Tarif Ojol Naik Dua Kali Lipat",
-    "en": "Survei inDrive Ungkap Kebiasaan Warga Bandung Saat Tarif Ojol Naik Dua Kali Lipat"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Galamedia News",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOFYwakI1TXVjQUU0MVVLQmh0VnpwWUlqVXZjSm9TQmFVM1gtZ0djVmF6dkNTNmdWOVU5Nl9aVkJjSHIwZFhfQ2EwZTJjRVhTSkFFMVNwV3ZkaG1QWTJyQnh0TkJId1R2UWp0ZERzVmgzd3M2SUhaQXk4Nm5IbkgtNEo5aE0wUmFmQXdSdE16Qi1iU0VFOUUybW5Hc3FYeExCUTNvT2Jhb252c04zSEtCWVlEaWJrRE1PdV9vUGFiS1YtMnRyVFdEN1UxSmk3dDdubE5Z?oc=5"
    }
   }
  ]
