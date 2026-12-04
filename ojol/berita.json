@@ -1,5 +1,5 @@
 {
- "w": "2026-12-04T13:59:27Z",
+ "w": "2026-12-04T15:02:11Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -38,6 +38,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T13:53:03Z",
+   "media": 4,
+   "judul": {
+    "id": "BRI Region 16 Manado Perkuat Kesiapsiagaan Pekerja Hadapi Ancaman Gempa dan Banjir",
+    "en": "BRI Region 16 Manado Perkuat Kesiapsiagaan Pekerja Hadapi Ancaman Gempa dan Banjir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "ANTARA News Manado",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFMya0xjRDNxdFd6Rm95VFE5YldxM3EtdjdGWHl3c0FRSmFOTFdQMFJLdTRPX0F4SzNpbXlHbFZfMzJ6eVBVUEpsdXM0dWZ1N24xcjdMWE9XTmFXSmg0cnBVNjk4RlpPOTJIWFBBTVFRNW42NnZEcFZuSHdjVFF1NDhqMkZBNk1zYlFyMC1wbmdXbjcwY3luWXFWSWNwVXZvbF96UGlEejNuUQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T08:02:18Z",
    "media": 6,
    "judul": {
@@ -68,23 +85,6 @@
    "sumber": {
     "nama": "JPNN.com Jatim",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaUFZNzdIWE9Qc1JsQVlVSzZHOXMwbm9fNFBTZ0RncFpSbHp3SnE3c3Ffa19kb0Y3MlVFOWZWMFhLdlhhMnJKdjg0dlRxeWdNUkJpSVBNQU9uNDNwNXhfRXBGYzFFU2JWc3lleEVsd0JzRmZpR2otczRDd1BvU0podGJiaXlybDJnT3VIOWx2U3BvZmpPYk9kTzhjQUwydDkzUWktSGVNRXZXYmFrUXl2LVdIRi05bjVPZ2M1UWtR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T11:19:22Z",
-   "media": 3,
-   "judul": {
-    "id": "BRI Region 16 Manado Perkuat Kesiapsiagaan Pekerja Hadapi Ancaman Gempa dan Banjir",
-    "en": "BRI Region 16 Manado Perkuat Kesiapsiagaan Pekerja Hadapi Ancaman Gempa dan Banjir"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Berita Manado",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1pnYmJIcHNSOVFQT3lGNmtwbXJROHVkMjkzRzk4OEFENFFPaHotTFFfRXFVTThCMU9jZXROc2Q0bTZqdmdjNzRHLTRuNWNLdTBvOC1UemZLaWxEVXNta0luYWtSTV9pX2ZCYTVMTHdCLW03NWIyNGplS0ZadGVOOTZKWGtiTlJ1blIyVDFST3k2dkQzZFV3eXlReGFscGhRR2xrZWdveHE2aDQzRDRmLUpJZlRkRmY1MHh1VlhmWEVSMk5NR3c?oc=5"
    }
   },
   {
@@ -174,6 +174,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T11:46:14Z",
+   "media": 2,
+   "judul": {
+    "id": "Hadapi Banjir dan Longsor, Kementerian PU Siagakan Alat Berat hingga April 2027",
+    "en": "Hadapi Banjir dan Longsor, Kementerian PU Siagakan Alat Berat hingga April 2027"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "BeritaSatu.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2xVUjdVTDRtemJsd3FhZGVEZVpWVWh5YUtIenZmYkp1OXE0T0E3eGVWQnVaMmpqVG5ubVlrd0l3Smloa0V3QnhRclM1b28wSU56UGRpZl94UFBPdW1Zc3I3ZFF4MFgwTFJRME1EM2VPWk9iRXFVRUszWVh5eUxNWWJMV0R3ek8wSUVZR2JzT2NOY3pfWnhJWnhlSVgtLWh4TTAtLTdn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T03:28:33Z",
    "media": 4,
    "judul": {
@@ -208,6 +225,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T14:21:12Z",
+   "media": 1,
+   "judul": {
+    "id": "Sejarah Ojek, Berawal dari Sepeda Hingga Bertransformasi ke Ojol",
+    "en": "Sejarah Ojek, Berawal dari Sepeda Hingga Bertransformasi ke Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "IDN Times Jogja",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYlB4MndiS002UEFSU3R4NHJZa1p0ZXcweGJHTnJ6b1ZhQmRnZWhuSVdiaEJKTmdObUJ6XzhWWGdodEJJRHlEcVN4YXRFMFFSWG53a2NvcG5BaVR4dDJYWi1lbWpsblhHUlJXVHNIU0wwNlYtZU9jQkxndDh1ZHcxX1h3Z3oyWFJlZ1dWV3dtTkJMem5LSVVsT29pcFAwb0VNTVItTklSSkRfd9IBrwFBVV95cUxNVHo1NFFSZlpLNDlHUUFVYlVaYWZkUTljbWF1RXl4aUZiSmQyMkNXWmFNeXM1RmRFcjZpcXZMNHZBeVVkcE91NGRaSWNIcGFrQWRORkFyb2JFSXA2RDJVVTFzNGNLUE13Y0R6ZWxGcFE4WXF4STdpT1VHcldueXc3ZDdyWkltWFEyODEzbzdNMHFzXzJWTUxqQnR0aFNXVkxqSFJrSFZOR05hZ09zOHY0?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T08:06:17Z",
    "media": 2,
    "judul": {
@@ -221,40 +255,6 @@
    "sumber": {
     "nama": "detikcom",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGlaNnJVMW5NUU9xdnYtRS1OSThtd2tJelNIMUFCSmt3cUZzUm9nMmlGZUFrTEIxNElYeWhSX294Rk9WaF9wT1BDY3F2TEMydTA3VWZmRmpFN214dzRselk2eXNjODVQQV9HTTFJcnlTWktIUzZlOWRnQjhkaW9ScjFGdF9lWlJqZS05Z0FkbGdZbG8zWVEwTDFJOFZRdDhxdWZKRHBfV1fSAa4BQVVfeXFMUHhxcUZ2VWgwNjlSMG1hem11dTdyNXhUT2NQNU43dzlZbHhkZjJkX3lyVVdvcEs1QW55MEowMDA5MTVhTk1KLVR2LVNNY1RMdEw3SVlHSlBtWERTc1RzYXpySzEwUXkxc2lLQkZlZE5rZmRBMjF6ZlROSDVUZVJwblBROHQxdzN2QXFZN3B1SWZSU1hOUE1IRnRaVjdELThKRE1xUW1Nc1JKLWlPQm53?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T02:35:34Z",
-   "media": 3,
-   "judul": {
-    "id": "Pelajar, Mahasiswa, dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh »",
-    "en": "Pelajar, Mahasiswa, dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh »"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Atjeh Watch",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQTh3U0paZU1sbzN4dF8yN1pmajBMY2lJbzN2ZTg2TnRiRktxMm5kaHNxQlZPYzFuMDM4ck1Dem94OEYyLTEtcGRJc2Vmbml1TVRfdVRRcExkNnJIZG5JRFp0SDNOVVhDalJDV2lOU25iS1ZqQUU1cFk1UWo3bTZ1elJIME9mLTUtVUp6YndUOWJuLVhlRkNRNUtLMVk0LWFrblhYQVlLdDl1U3FXY1d3a2M4WFBfN0JNeDFkTmkyNXNybnlWdjBGSkhVUThabUdjMHRpWlUzZXhIQ0tBbEpqSA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T12:49:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Pencabutan Insentif Kendaraan Listrik Berisiko Tambah Beban Subsidi BBM Rp5,9 Triliun",
-    "en": "Pencabutan Insentif Kendaraan Listrik Berisiko Tambah Beban Subsidi BBM Rp5,9 Triliun"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Warta Ekonomi",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMXN6OTdxZS1ULVlUa3J6S0tQZG9ZTWhSS1dfcmtZUlR1bkViN1dWUWVzR2dHOVZldWFmSk1FRVdMM0Z0NEc5bE9nTURfSVVfTDhfYkloVzNlS2ZxMjkxMUxjekx6dkV1QVZUVzd2c3REMXNQOGxRTjBqWElVUHlrY3NPcEtZZXFDbndPTDMzZGd0UVNFYUNhXzVacnN2QUtaMFBXUzh0X3F5Y0dNaTB6TjV5VXpxajJlZ1lkVjdYc9IBxAFBVV95cUxQODZ4Zy1WanI1dGJhMXJ5SDBHS2hRcFhmbENIa091V20wc2lDTURsWjdJRE1tbVZySXhodVplYkwtTW1Td3BWYlF3c25Kb2cyVlpNclVUdmJPaE9xYWRlWGZFdzdfby14NnlnTjVsV21VNHF1NTRBbVgtenF0N2tDdk94a182eUp5VkNCRjVNd1RPdDQwTXNON1hrVFFmWkNqZ19iS2dfVzZRZ3dnU2g1ckd3NU1tSVVxTHA3eVpoYXFNdjZH?oc=5"
    }
   }
  ]
