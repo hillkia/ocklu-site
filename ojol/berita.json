@@ -1,11 +1,11 @@
 {
- "w": "2026-12-04T05:04:40Z",
+ "w": "2026-12-04T05:38:43Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T01:47:08Z",
-   "media": 10,
+   "waktu": "2026-12-04T01:47:26Z",
+   "media": 11,
    "judul": {
     "id": "KPK Duga PT Djarum Pecah Produksi Rokok untuk Hindari Tarif Cukai Lebih Tinggi",
     "en": "KPK Duga PT Djarum Pecah Produksi Rokok untuk Hindari Tarif Cukai Lebih Tinggi"
@@ -15,8 +15,25 @@
     "en": ""
    },
    "sumber": {
-    "nama": "infotoday.id",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfZUdGWS1BM1pXYTROcXZVdERBOFZDRWFwWmswNzk2akM1Q3Zzb2FuSTJ0dk91Y0hfamw4Z2Q0U08xaHJmMWkxUzRMOVk0UzhXNE9xM2pOVkwzTzNNa2Y3RTlXYmxfeFIwb0k4?oc=5"
+    "nama": "bsinews.id",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xb0ozT25EaHpyS3lBN3FSVGcwTnJBMjgzYlNBZ1BfdDY1cHI5ZFQwRjJQNnhwOXFRSTJrVG1nOXhCYW5Fbi1MSGZpLWR0NGNnVkFiVnVUMFZBb1ZXYml3eHMwQ1p5bFE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T04:04:09Z",
+   "media": 5,
+   "judul": {
+    "id": "Apel Siaga Bencana, Menteri PU Kerahkan Alat Berat Hadapi Banjir dan Longsor",
+    "en": "Apel Siaga Bencana, Menteri PU Kerahkan Alat Berat Hadapi Banjir dan Longsor"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Mitrapol",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaE54LWlWWnl1dXhNSGIzeGZfal84bmw4SVFoaEZxd0xEZ3MxNEJsdkhFNFBJYTRUSTJDNm1GNHRoejJnYTJMSHluS1JhUkIzeVNBRlNhV0pNTldZOXNlZjE1U1JOYnhuSVh3SHROV0FMdTFOMWxjWWJnRUxTaW9yUmk5U2NJVi1OMnU3VkFfa3pVQU1wNUNXajBUUUNXbXcwQnVzNmx3c0tzN284N0tCT2pkRVBBdE42QmRhZzM3Z3M3bjUyX3lDb3kzbWk?oc=5"
    }
   },
   {
@@ -72,6 +89,40 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T02:35:34Z",
+   "media": 3,
+   "judul": {
+    "id": "Pelajar, Mahasiswa, dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh »",
+    "en": "Pelajar, Mahasiswa, dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh »"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Atjeh Watch",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQTh3U0paZU1sbzN4dF8yN1pmajBMY2lJbzN2ZTg2TnRiRktxMm5kaHNxQlZPYzFuMDM4ck1Dem94OEYyLTEtcGRJc2Vmbml1TVRfdVRRcExkNnJIZG5JRFp0SDNOVVhDalJDV2lOU25iS1ZqQUU1cFk1UWo3bTZ1elJIME9mLTUtVUp6YndUOWJuLVhlRkNRNUtLMVk0LWFrblhYQVlLdDl1U3FXY1d3a2M4WFBfN0JNeDFkTmkyNXNybnlWdjBGSkhVUThabUdjMHRpWlUzZXhIQ0tBbEpqSA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T03:36:07Z",
+   "media": 2,
+   "judul": {
+    "id": "Bambang Haryo Gandeng Dishub Gelar Kampanye Keselamatan untuk 100 Pengemudi Ojol",
+    "en": "Bambang Haryo Gandeng Dishub Gelar Kampanye Keselamatan untuk 100 Pengemudi Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Deliknews.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlVjN20xQ0VHclRNMGFiWWJMcG54UUFYNno4Z240ZTJ1bWJrV2RyQjdMTDd6OTRMRnJkYTJXdXVORGlPOEVwcGhJNHo0QUs4enBvY1BCVzhtMlN2ZUYwLXI1YWd6bHhaek1vdF9BelgtbjR6X2lmMlZsb0lSOUE4MzZKSmhVSkxoeVJVaUZwZkpTVEpjM092Y1lLb0UxaVFKZ2RIM213ci1pQ1VNcFBaN0tWSXdyWW5UWXc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T03:27:00Z",
    "media": 2,
    "judul": {
@@ -106,23 +157,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T02:35:34Z",
-   "media": 2,
-   "judul": {
-    "id": "Pelajar, Mahasiswa dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh",
-    "en": "Pelajar, Mahasiswa dan Ojol Deklarasikan Komitmen Jaga Perdamaian Aceh"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Atjeh Watch",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQTh3U0paZU1sbzN4dF8yN1pmajBMY2lJbzN2ZTg2TnRiRktxMm5kaHNxQlZPYzFuMDM4ck1Dem94OEYyLTEtcGRJc2Vmbml1TVRfdVRRcExkNnJIZG5JRFp0SDNOVVhDalJDV2lOU25iS1ZqQUU1cFk1UWo3bTZ1elJIME9mLTUtVUp6YndUOWJuLVhlRkNRNUtLMVk0LWFrblhYQVlLdDl1U3FXY1d3a2M4WFBfN0JNeDFkTmkyNXNybnlWdjBGSkhVUThabUdjMHRpWlUzZXhIQ0tBbEpqSA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-04T02:35:19Z",
    "media": 2,
    "judul": {
@@ -140,53 +174,53 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T03:06:49Z",
-   "media": 1,
+   "waktu": "2026-12-03T22:47:50Z",
+   "media": 2,
    "judul": {
-    "id": "Kemenhub Perkuat Integritas Cegah Korupsi",
-    "en": "Kemenhub Perkuat Integritas Cegah Korupsi"
+    "id": "Cahyo Harjo Dorong Keselamatan dan Kesejahteraan Pengemudi Ojol di Surabaya",
+    "en": "Cahyo Harjo Dorong Keselamatan dan Kesejahteraan Pengemudi Ojol di Surabaya"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "TVRI News",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzIxTGZpTjA4QThSOXZOLW1lRERrN0VIZnRZcEJRa3Nlall5T3dhVGhGOUpIMndvMVZ4WXJfS29aUWR3ajExS0NFbVNGVEhoWEV3dVBtV3c5ZEN1VmVYbEFmY3JraXcwMTk4Q2g0Ykh0WXZJOUFwWVlwUE1rdDhxMzdqbDNzVU8zTXRHVURFaw?oc=5"
+    "nama": "duta.co",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM3Bnc3d1ZVlBaTIwMm0yejk3eXBVQ1pBVEVvbkczMnNPSk9oanhuNmQyR0FfcDZTWWtKY0VFOGxURUFfQVg1dnAxbXdUSlVvVllYZlB6Y1F2cU02SlJhdWRCa1ZVZ3Z5SkxUNWkzSFdXUnZxVmduNVpodHNERXpKcw?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T03:00:00Z",
+   "waktu": "2026-12-04T03:53:37Z",
    "media": 1,
    "judul": {
-    "id": "Driver NVIDIA 621.47 Justru Menambah Masalah Baru",
-    "en": "Driver NVIDIA 621.47 Justru Menambah Masalah Baru"
+    "id": "Ratusan Driver Ojol di Surabaya Dapat Helm Baru hingga Edukasi Keselamatan, Ini Tujuan Bambang Haryo dan Dishub Jatim",
+    "en": "Ratusan Driver Ojol di Surabaya Dapat Helm Baru hingga Edukasi Keselamatan, Ini Tujuan Bambang Haryo dan Dishub Jatim"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Gamebrott.com",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81MGFSNFVGVzBxZmhoS21rWlI0SkQ5RTVWZVRyMGRJZjFyVDFObFA5UVZpV05YRzhaNVRXMUtmLUdoNUhQdXpkMFlGRnlDZHAta2lZWklXSGdzOXJ0UmlQbG5wek00eS1LQmNkSldEdV9Cdk9Y?oc=5"
+    "nama": "Kempalan.com",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbzBlQ05saHRTU2JVY1UtTWhGY3lqS2haODZXNjFCanVKTU9NUDMxM2h0T01lb0JIdzQxQlg4UVR2bnJycElkX1JZNnR6Ml9Ta1hENDVLWDhOSXVkYnpUN3ZuUUpFNk1oOHN6SGd5elNQXzBEOGRDdnd4V0hjWW1jRlNSWWpSalY4UngwSzZndmtOUUY5ZzFxUFkzVi1OYmpRcnNxQ05sbjVnX2h6ZElra296enMtbFVEUWpQVHN3OXNIWEVzaHBnLWxnVnpnZUlSdW82WUN1T3oyZjFFR2F4eHM2SQ?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T02:35:12Z",
+   "waktu": "2026-12-04T03:37:00Z",
    "media": 1,
    "judul": {
-    "id": "Tarif Fleksibel Jadi Kebutuhan, Pengguna Ojol Ingin Bisa Negosiasi Harga",
-    "en": "Tarif Fleksibel Jadi Kebutuhan, Pengguna Ojol Ingin Bisa Negosiasi Harga"
+    "id": "300 Ribu Ojol di Surabaya, Bambang Haryo Turun Tangan Gelar Kampanye Keselamatan",
+    "en": "300 Ribu Ojol di Surabaya, Bambang Haryo Turun Tangan Gelar Kampanye Keselamatan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "rmoljabar.id",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3ZlQUFfYm05dTNMbzlaSmcwUXZCSTJaR3NmcWVGZUVpTkRWMC1xNDFBVWhaT2tabVZYX2R0b0Q5aXF1Q3pVTnJCNHVFSC1fbDl1MW9zdHVwc2tWRlBhRU9kMFlvUUd0LTZTbWN4TWh0MlZ0MEIzRHBCa3RPWFk3dmFiSzU1MFZoVEpwNVpwWEhUS0tLT2pkb0g4bHQ?oc=5"
+    "nama": "brilian-news.id",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVMtZ1ZNb0F5VTg0eE5waWwyTVJRc3ptdFRnY29rM1YwWVFmbm9jTnRXRGotbWE1Rmg3VERScnppODd6UzE2YnpiSlh2NEVMTFNiVkFlV0hXSXBoZE1JV2VoWDA4NnM4blNHTWN0U2hlZ1pJU183YjVhTTh0U0w4MEYwT0xlVFg4emt5NWtoVTZpQUprenhDdVVkMXVFYTFSQ0ZHQ2tJOA?oc=5"
    }
   }
  ]
