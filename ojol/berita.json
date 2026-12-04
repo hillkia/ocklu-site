@@ -1,5 +1,5 @@
 {
- "w": "2026-12-04T01:01:23Z",
+ "w": "2026-12-04T01:30:13Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -221,40 +221,6 @@
    "sumber": {
     "nama": "https://www.rakyatpos.id/",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdVpfdFI2NXNrbXE1MmhuMDhkWmpFV3lXQlFtZVB1b0VfV1BobFRDdzdrOW1ZbVQwY1VDTWEtdnRXSDFmS1B4NEJKTXFkSGNOa1RkT0hfaHdTRUo1RlQ0SkdYTW90N21RUFFmMUJIYmhQVUJtREdsaG52TllCTURDQy1kWDV3T1JfUGM2Rlg4Y292UDZGTW03S0dKaUUxR1BmZFpNZkZR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T08:43:10Z",
-   "media": 3,
-   "judul": {
-    "id": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan",
-    "en": "Kemhan Mau Ojol, Petani, Nelayan hingga Santri Jadi ‘Tentara Cadangan’ Tahun Depan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Poskota TV",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTndWRWpMRzI0R3NxQVpabDFfRjVoeGpKTm5IOGdxRlFvUDFnSEVhczZrR05IVEdFVVJCZkJGMEJoOXdIMk9FbGxxVDhtU2hfblh6QzRXOGFnMEVNMW56LVE4QWdZMUlYSm5MTlZxWV81NVZ0Tk82U215VWVZTEt0WkdvRXVCd3AwZXo4dzJZUnAzUFY1T2o4ajBQQ05QN1ZWeGQzb0xxSWFqR2Y0czVSSUNaSVFveDdDa2xmWV9wSnhWZHdfTUVIV29WN1loQkp2?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T08:09:21Z",
-   "media": 3,
-   "judul": {
-    "id": "DP3A Kaltim Bidik Widya Gama dan Unmul untuk Terminal Ojol Perempuan",
-    "en": "DP3A Kaltim Bidik Widya Gama dan Unmul untuk Terminal Ojol Perempuan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Benua Kaltim",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVlzbUNzWHdxLWNaQmdRTjk5ekRzU2d4cHZfejRkZzY1LUYzTjczeXpMNkdzc2laeklKWjcxeExINzZlMjR3QTJveXlNUE9mc1pHOFNLZ0JrV0JSUlY0Q05PWlg1QkRPNU9UQ2l1RnE5aFNjY3RHNm4yOWtyWlVOYU1fRzR1c1M5MWo3Q3NuaFVkTUU5bDI0ampTSF9HVUtTTUNobExENDk?oc=5"
    }
   }
  ]
