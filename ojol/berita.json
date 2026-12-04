@@ -1,5 +1,5 @@
 {
- "w": "2026-12-04T11:54:38Z",
+ "w": "2026-12-04T12:57:41Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -22,7 +22,7 @@
   {
    "jenis": "berita",
    "waktu": "2026-12-04T11:02:00Z",
-   "media": 5,
+   "media": 6,
    "judul": {
     "id": "Ratusan Ojek Online Pasuruan Gelar Doa Bersama untuk Siswi Korban Perundungan",
     "en": "Ratusan Ojek Online Pasuruan Gelar Doa Bersama untuk Siswi Korban Perundungan"
@@ -225,6 +225,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T12:49:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Pencabutan Insentif Kendaraan Listrik Berisiko Tambah Beban Subsidi BBM Rp5,9 Triliun",
+    "en": "Pencabutan Insentif Kendaraan Listrik Berisiko Tambah Beban Subsidi BBM Rp5,9 Triliun"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Warta Ekonomi",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMXN6OTdxZS1ULVlUa3J6S0tQZG9ZTWhSS1dfcmtZUlR1bkViN1dWUWVzR2dHOVZldWFmSk1FRVdMM0Z0NEc5bE9nTURfSVVfTDhfYkloVzNlS2ZxMjkxMUxjekx6dkV1QVZUVzd2c3REMXNQOGxRTjBqWElVUHlrY3NPcEtZZXFDbndPTDMzZGd0UVNFYUNhXzVacnN2QUtaMFBXUzh0X3F5Y0dNaTB6TjV5VXpxajJlZ1lkVjdYc9IBxAFBVV95cUxQODZ4Zy1WanI1dGJhMXJ5SDBHS2hRcFhmbENIa091V20wc2lDTURsWjdJRE1tbVZySXhodVplYkwtTW1Td3BWYlF3c25Kb2cyVlpNclVUdmJPaE9xYWRlWGZFdzdfby14NnlnTjVsV21VNHF1NTRBbVgtenF0N2tDdk94a182eUp5VkNCRjVNd1RPdDQwTXNON1hrVFFmWkNqZ19iS2dfVzZRZ3dnU2g1ckd3NU1tSVVxTHA3eVpoYXFNdjZH?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T06:40:00Z",
    "media": 2,
    "judul": {
@@ -255,6 +272,23 @@
    "sumber": {
     "nama": "Infobanknews",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaHdSa0o1S3pyeldQNjd0eE9lQjZHYldIVWVkNXF6S29uYlp3MjJfSzRwM0N5Q2MySDZ5Qm1wUUxzSXdieUU1cmhwS1NURE5ZYkhpUGpJZk9wZzBhNEt3V2IzZTBVeTQ5b0VHZnJvekxFUnFRMDg0MGhGQ0JFdnNzdktNNVFQVmdjQldabG5n?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T12:06:41Z",
+   "media": 1,
+   "judul": {
+    "id": "Pasokan Gas Pembangkit Diperkuat, Konsumsi BBM Bisa Dipangkas",
+    "en": "Pasokan Gas Pembangkit Diperkuat, Konsumsi BBM Bisa Dipangkas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Merdeka",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWM5TC1jT2Y1N2FiZXA3WnFocGVpY2RkS2JCdXQ4Y2RCaU54ak5Ed2NaRkROY0ZPS3dpUlI2MVpBeXlTLW9fV1hDTW9sdmFYWkVHcFQxX05fRFoyRGRxTW5ZQS1uY3dCY0FBTHBKNmdjX3dKdURiVlVkd21TR2JDVzk5VE51eDNkMHY1VmxPVkxVRExGVUlGTzFHNUswanhobG5zaA?oc=5"
    }
   }
  ]
