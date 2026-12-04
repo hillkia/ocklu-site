@@ -1,5 +1,5 @@
 {
- "w": "2026-12-04T07:43:57Z",
+ "w": "2026-12-04T08:47:04Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -21,6 +21,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T08:02:18Z",
+   "media": 6,
+   "judul": {
+    "id": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun",
+    "en": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Peradaban.id",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XQnY4c1ZSUi1pa3ZXblZ1M04yczZyMlBsVW1zbHFYMHZ2WFZOSnV5cWUxTHlXWVZ2N1AyTE5ZTVJFczgzN00zZml5TFZtd2hadzdCZ2hoTXVnblkw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T04:04:09Z",
    "media": 5,
    "judul": {
@@ -38,19 +55,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T06:21:12Z",
-   "media": 4,
+   "waktu": "2026-12-04T06:10:00Z",
+   "media": 1,
    "judul": {
-    "id": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun",
-    "en": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun"
+    "id": "Legislator Minta BNPB Siaga Bencana: Jangan Baru Koordinasi Saat Banjir",
+    "en": "Legislator Minta BNPB Siaga Bencana: Jangan Baru Koordinasi Saat Banjir"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "infotoday.id",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZ003UGdmTE4yQzRZc1F4R2g4ejZXMU9obEd2dDNfZzdjMWxWbHN3aFVGTFJOcDlQeEtOY2gtNGlFMW92WmRXcF9kaXRTOUdueFJsaGFLZ2hkdDZBcE1KWkNB?oc=5"
+    "nama": "detikNews",
+    "url": "https://news.detik.com/berita/d-8781378/legislator-minta-bnpb-siaga-bencana-jangan-baru-koordinasi-saat-banjir"
    }
   },
   {
@@ -85,23 +102,6 @@
    "sumber": {
     "nama": "TVRI News",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHR6aGlzZmwwSjdsR0ZrRUpZU3V1RFNoQWx6MEw5LXgxSU15d0dEUnJ6SnJtMDEwb3V5M0ZPQlIySG9Rc2otOXhibkc5dFJxMXBOenVjanFwME1QSkg5ZXI4UE9tSzU2YWx3SjQ4S1ctWHFkZnhnY051S014U3ZaRGZDeTF1d0xydUFuSkxCWjd5Mlp6Wld2ZUdFU1MyY2lpb2pLaGI0XzFxbXpCMW4wWjRJNlFLQ2h5c3ZZ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T06:10:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Legislator Minta BNPB Siaga Bencana: Jangan Baru Koordinasi Saat Banjir",
-    "en": "Legislator Minta BNPB Siaga Bencana: Jangan Baru Koordinasi Saat Banjir"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikNews",
-    "url": "https://news.detik.com/berita/d-8781378/legislator-minta-bnpb-siaga-bencana-jangan-baru-koordinasi-saat-banjir"
    }
   },
   {
@@ -259,53 +259,36 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T06:43:09Z",
+   "waktu": "2026-12-04T08:09:30Z",
    "media": 1,
    "judul": {
-    "id": "Ratusan Ojol Pasuruan Minta Kasus Bullying Diusut Tuntas, Siap Ikut Cegah Perundungan",
-    "en": "Ratusan Ojol Pasuruan Minta Kasus Bullying Diusut Tuntas, Siap Ikut Cegah Perundungan"
+    "id": "Trauma Banjir, Revitalisasi SDN 3 Percontohan Peusangan Bikin Suasana Belajar Normal Lagi",
+    "en": "Trauma Banjir, Revitalisasi SDN 3 Percontohan Peusangan Bikin Suasana Belajar Normal Lagi"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "WartaBromo",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW9YeE9hZU1yUDFTbzFlaF90OW1nVElVdUxKV3JVWjRZRlE1UXR6WmI2SjFaaUJvRlZYalU0OEZFaVJ4YXJBRHJWSWZpQWhOT282anJfTzN4N25QazQxX3lLRWhJbWJ1a25maEdwaDIwTkR2bkxDREt5Q3dlbFlKVXc5QlpvYXFINDVXVnlvMFNOQUJtcnN0UTlqQ1FTZ3hyMUZCWGdVUk9mNFUxWFB4Z1RXLWdmRmpIZmhIeGN3YXE?oc=5"
+    "nama": "KBA.ONE",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaTFmX3JjN19hRVRKTHBGaXpCNnlBUm9zMUVNdXdwMWo1aHZ5dFZONnA3OFQwcU1QWGRMenAwaWhrUVJldG9xWWdnbHYxaGZUZmx3QzlRcWVWS3ZwUnpFYWJQdThzUVFXRGZNa245RVJ0TmxhNkxwbkhmZVVXNFBHZFRmUWVpMVVZVjBrdnBKQThVWnZRLUk5V3FSZVBSa0M0NEVjZE5iTnB6Wi1OQ2NFOGJjV0RnTlp3a0ZRVnNCcTFsQQ?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T06:40:34Z",
+   "waktu": "2026-12-04T08:00:17Z",
    "media": 1,
    "judul": {
-    "id": "Cegah Kejahatan di Titik Rawan Lakbok, Patroli Polisi Sasar Bank, SPBU hingga Pusat Perbelanjaan",
-    "en": "Cegah Kejahatan di Titik Rawan Lakbok, Patroli Polisi Sasar Bank, SPBU hingga Pusat Perbelanjaan"
+    "id": "Anggota Komisi E DPRD Jatim Ingatkan Kesejahteraan Pengemudi Ojol Tak Hanya Soal Keselamatan",
+    "en": "Anggota Komisi E DPRD Jatim Ingatkan Kesejahteraan Pengemudi Ojol Tak Hanya Soal Keselamatan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "MIN.CO.ID",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU3BHNTlySFhBc2FYYm9oM1oydHhETTF1WlJtc0hncUZ1OVVYZW5fR3hydXQ3Wko1WlFvenNlQWRLenlIeHBqVk05TWpiMks4STV0X2FCcF9zZVprZFE3R1dEXzAwbUNHdm81cUJHWHB1ejNrQTVYMXNZZ1dSWUc0c1d1NVVMV1E1TXEtMkZuckdlWl9uSUViS2NUNTBCRm43eHUwT1lFakZkX2w1RnBTZlZ6LXRjQWVQX3dLODcxTElkUQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T06:08:59Z",
-   "media": 1,
-   "judul": {
-    "id": "Dekat dengan Masyarakat, Polsek Serpong Perkuat Kemitraan Bersama Pengemudi Ojol",
-    "en": "Dekat dengan Masyarakat, Polsek Serpong Perkuat Kemitraan Bersama Pengemudi Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Berita Jurnalis",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmYyWUdpT21lVkVUcktyakFzRXdHSjNPTUdrN0l5WXdwSzRQaWtER1dnQ3Vic0xVNERIdlY2My1KdDV2V1pwcU1qRTdQV0FzRjJnd3ZyN25jQlJSQnhDRkZsMGFGcTRiX1FqaEVmTlFYVUpnTU9femlMTUJ3T1BCY1dVbFZRNHhNQnZJOUgzRmdHMGJGNU5aSXc0c3JOXzhMQnlMNjZhcGlwMFBGRDFJ?oc=5"
+    "nama": "Lentera.co",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS29ma241b3RVWUFpMDVtSEExZ3p4VXdSbHJ2b1JpY1czRzkweVdTcFdHb1Rka1Z1UmZ1eC1GeU1xaGxRS0NyRklWTjRNT3hvUVgtUEJHNkpLNGJVcC0zNWdVdlZ6YVBHS3JhWFNrUzAyZUw2SktBNU5vMnB6T2cwRVg1MWtiYWdydmFsUXl5RkVuZzQzb1RQbGtGZk1pY1R4dFRGSC1uMHMtTkd0RHJOaTU1U1VKTHJ1dUxUUkpGbmpWVXVpanc0?oc=5"
    }
   }
  ]
