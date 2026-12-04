@@ -1,5 +1,5 @@
 {
- "w": "2026-12-04T00:26:47Z",
+ "w": "2026-12-04T01:01:23Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -55,6 +55,74 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T00:12:02Z",
+   "media": 1,
+   "judul": {
+    "id": "Survei inDrive Ungkap Kebiasaan Warga Bandung Saat Tarif Ojol Naik Dua Kali Lipat",
+    "en": "Survei inDrive Ungkap Kebiasaan Warga Bandung Saat Tarif Ojol Naik Dua Kali Lipat"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Galamedia News",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOFYwakI1TXVjQUU0MVVLQmh0VnpwWUlqVXZjSm9TQmFVM1gtZ0djVmF6dkNTNmdWOVU5Nl9aVkJjSHIwZFhfQ2EwZTJjRVhTSkFFMVNwV3ZkaG1QWTJyQnh0TkJId1R2UWp0ZERzVmgzd3M2SUhaQXk4Nm5IbkgtNEo5aE0wUmFmQXdSdE16Qi1iU0VFOUUybW5Hc3FYeExCUTNvT2Jhb252c04zSEtCWVlEaWJrRE1PdV9vUGFiS1YtMnRyVFdEN1UxSmk3dDdubE5Z?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T00:07:33Z",
+   "media": 1,
+   "judul": {
+    "id": "Bandung dan Surabaya Punya Kebutuhan Berbeda soal Tarif Ojol, Ini Hasil Polling inDrive",
+    "en": "Bandung dan Surabaya Punya Kebutuhan Berbeda soal Tarif Ojol, Ini Hasil Polling inDrive"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Pikiran Rakyat Jabar",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjFCd2ZxVmVrS0FrVmZvbms2UDVENnlNYVV0STAtZE5JMERMdjhBd0JvckstSHBLdVhVT3ZmQnhoeFBZOTVVaU90TGVaak1rbXFMdWxLQ0JJVWxYVFFrejRtb2dnajcwVWt0cTFZQm1pdGk0UG0tU285R1ZGTVpmZFRUYW16eEl1M1ViLVVFMkpMRVpwV0s0X0RJNGJudXlFVVhYTXN4WWYyNFBBTm05SEdaWG12TW11V2R1VkRCY3JXYzZGWDg0cGF3Y3Z4cmthMURXNzFta3FxTDdXZ1E?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T23:50:49Z",
+   "media": 1,
+   "judul": {
+    "id": "Siap 24 Jam Hadapi Banjir dan Longsor Nataru! Menteri PU Dody Turunkan Ratusan Personel dan Alat Berat",
+    "en": "Siap 24 Jam Hadapi Banjir dan Longsor Nataru! Menteri PU Dody Turunkan Ratusan Personel dan Alat Berat"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "KBEonline.id",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNak9kMURFaHppa0dtamJuMTI2MGJxdE5HM2Q1QXZSLTJOcmVrdndQdy1ULXdNWk1MQ0FsS29mREdMMWRkQ2JoY3pzZzh6b1RsU0hpenFpVEJSMU9OQTR1WGRMUXFSWWwwRUJ4SXozaWdERXNEWndHU25TbUtlQkQ5WTZqUEtudi1BZkhfVlpLaFNFQTI0Ymo2TlFVdUc2YThVeE91LUVXMHB3eG1CRlVhNDM2MkpnMmkwc211NzdLd1JOeVdsNjhuaDlpbzhyVW8?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T23:32:37Z",
+   "media": 1,
+   "judul": {
+    "id": "Polresta Banyuwangi Rangkul NU hingga Ojol, Ada Misi Besar Jaga Kamtibmas",
+    "en": "Polresta Banyuwangi Rangkul NU hingga Ojol, Ada Misi Besar Jaga Kamtibmas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Radar Banyuwangi",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaENwSnVHSnE5Z2xfOEM4VlJUUDRFZ0hwbmRDa0l0a1J0YzZIcjJtTmptVmxZeng3RnluSXVoVDFUOGZSZUFDUk5tUWtjS25aMVFESVc5N2xNUUc5THlKWUQ0Qm10a3VVVXo1aXJtbmVoWm04ZTYtaHdxdmdXMVpSWHZESTUzQzNwTUxaM0pzQkJFV1dXQTVyYktUTml6M0YzenJ1alpXd2VwOVlDVkNKaGhMWENtekc1S3B0U08wVmp3OUJ5NG1va0RCRW54d9IB0wFBVV95cUxPdzhLRFpkOS1vSGlCVWVrSGpRWlN1UXRMR05IVXpwWlpXTXJvbTNNeHdlQ2dQSTJUckNkYU1tNUVuOWtyX21LNVg5eW1PX3dMY3pNNEhkNEw5YWtWYmNPRlVfdUFmVWx2ZUd5dS1NcHBaZ280dFIxTTU4eVpCQkx0LS0zYndLRzU3LTNvVHZXdzc1UFN0ZlV2bUhLbkRSbklhWGlqazRkclF0SE5lU1RBNkxnbUswS2lYUUo1SEs0R1hoVS0zZEU4NFF4cTZ2bTNaUDlv?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-03T12:46:00Z",
    "media": 3,
    "judul": {
@@ -68,6 +136,23 @@
    "sumber": {
     "nama": "Head Topics",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU5WNXAzWnprT2tLUUVnZW12bDl2N2xWV0RiUHFYUmNPWTJHUWVCZXphVXZpWDJwU2N5LVUyMXNpRE1GZDZnTEFXUF9HUnYyM0tBNEdkcmhtRExLXzFUOVpqMklqVGRDVzd5dVZ3WGgtRmxqb1lyRXJaTEtaN0NtMEhub3FEb2lkeTZwR2gta1I2bW5NTzZPOVg0NA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-03T23:10:33Z",
+   "media": 1,
+   "judul": {
+    "id": "Tarif Ojol Dikeluhkan Mahal, 60 Persen Warga Bandung Sebut Harga Belum Adil",
+    "en": "Tarif Ojol Dikeluhkan Mahal, 60 Persen Warga Bandung Sebut Harga Belum Adil"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "jabarekspres.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2pUUmJ4cWctQUttYkc0RkNGLUVzY05kMHU5MHNMR2gxdER3blBNM2hhczZqbk1walY2OEwxdWRiTFRrTExIc1hNeGhGOWtRWl9NWjgwR2xDSDNuNTVqYUYwTUI0UWI2bUx5d1NjaUFZa01LSGZEN25HU0s5SjBzazNDcjJzRURtSEJLczlsTGxoRjE4bVBKR1hCYTROT3BwOE41TUVwWFJObmFRUWROT0pTNUE3T0h4cVE?oc=5"
    }
   },
   {
@@ -170,23 +255,6 @@
    "sumber": {
     "nama": "Benua Kaltim",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVlzbUNzWHdxLWNaQmdRTjk5ekRzU2d4cHZfejRkZzY1LUYzTjczeXpMNkdzc2laeklKWjcxeExINzZlMjR3QTJveXlNUE9mc1pHOFNLZ0JrV0JSUlY0Q05PWlg1QkRPNU9UQ2l1RnE5aFNjY3RHNm4yOWtyWlVOYU1fRzR1c1M5MWo3Q3NuaFVkTUU5bDI0ampTSF9HVUtTTUNobExENDk?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T12:15:02Z",
-   "media": 2,
-   "judul": {
-    "id": "Awal Mula Anak Ojol di Medan Ketahuan Idap Penyakit Langka, Kini Sang Ibu Mau Donorkan Hatinya",
-    "en": "Awal Mula Anak Ojol di Medan Ketahuan Idap Penyakit Langka, Kini Sang Ibu Mau Donorkan Hatinya"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tV0lOakpab3BTc0daTnNUR0h6anYzbExnbEhXOVJoYWZhQmJaM2dJclk1cFVrdTdoVXN4YkxFYjZ4WjZUWTJ4X2pwUUc5cU15V0E?oc=5"
    }
   }
  ]
