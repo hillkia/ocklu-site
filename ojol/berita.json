@@ -1,5 +1,5 @@
 {
- "w": "2026-12-04T09:04:28Z",
+ "w": "2026-12-04T09:49:59Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -34,6 +34,23 @@
    "sumber": {
     "nama": "Peradaban.id",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XQnY4c1ZSUi1pa3ZXblZ1M04yczZyMlBsVW1zbHFYMHZ2WFZOSnV5cWUxTHlXWVZ2N1AyTE5ZTVJFczgzN00zZml5TFZtd2hadzdCZ2hoTXVnblkw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T08:33:00Z",
+   "media": 4,
+   "judul": {
+    "id": "56,7 Persen Pengguna Nilai Tarif Ojol Belum Adil, Ini Temuan di Surabaya & Bandung",
+    "en": "56,7 Persen Pengguna Nilai Tarif Ojol Belum Adil, Ini Temuan di Surabaya & Bandung"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "JPNN.com Jatim",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaUFZNzdIWE9Qc1JsQVlVSzZHOXMwbm9fNFBTZ0RncFpSbHp3SnE3c3Ffa19kb0Y3MlVFOWZWMFhLdlhhMnJKdjg0dlRxeWdNUkJpSVBNQU9uNDNwNXhfRXBGYzFFU2JWc3lleEVsd0JzRmZpR2otczRDd1BvU0podGJiaXlybDJnT3VIOWx2U3BvZmpPYk9kTzhjQUwydDkzUWktSGVNRXZXYmFrUXl2LVdIRi05bjVPZ2M1UWtR?oc=5"
    }
   },
   {
@@ -106,6 +123,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T08:50:10Z",
+   "media": 3,
+   "judul": {
+    "id": "Ratusan Ojol di Pasuruan Gelar Doa Bersama untuk Silva, Dorong Polisi Usut Tuntas Kasusnya",
+    "en": "Ratusan Ojol di Pasuruan Gelar Doa Bersama untuk Silva, Dorong Polisi Usut Tuntas Kasusnya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "tribratanews.polrespasuruankota.com",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcWpVVTlNbjUwbnJjLTNNSVV2UlloNmpYbllDY1BHbi1zSmQ1OGRsbTh6R0JsWTVRcWlTQUxWb2c0RkN6VEVSbnJ5cUdROFdLV0xpNU0xTjZRZWY2VWV2eGJEcWZtOEs3M1B6YWtxcy1EWElEOS0yd1lHUUNHWFlyNjdvZFF3VG9KYmE4TXIwUGwzRzBBY1NGQ1hUR2Ixa1U3S3ptM2g5QWEtNTc0N1RyZGN1N1prMG15Nkd4czdMenNNWVppaDdheFV6T1dRblYwamJGenVTUFlhZXhNcG43dlh5T2c?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T03:28:33Z",
    "media": 4,
    "judul": {
@@ -119,6 +153,40 @@
    "sumber": {
     "nama": "BorneoFlash.com",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2JsaGt5M1kxV0Q0aW45a3JTbndvU3UtelRrcnVSeWlMbk5kMVNRdGJ0RTZTeHp1QVI5elhETFFEeHJtdXhyQXFzNzF0amF0Tjh6MGpuX0tuTGZVTk1Ddk1CYmRrQUNrLUc2ajFBUlhkUlFyNTFsLVRRbVhhcVpWNHdnRjhkTDZrNFVYclh3b2NNZVlVQ2hRMTJoaGdSRGxzSndPbFVOSGxFQQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T09:36:00Z",
+   "media": 2,
+   "judul": {
+    "id": "BRI Region 16 Manado Perkuat Kesiapsiagaan Pekerja Hadapi Ancaman Gempa dan Banjir",
+    "en": "BRI Region 16 Manado Perkuat Kesiapsiagaan Pekerja Hadapi Ancaman Gempa dan Banjir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribunmanado.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTGZFcXBzMHgySi11cE8zZFdjUzllMWs2di1sUkpQcUdySURweF80TDNrS3ZFZExnZVhaT2I5ajZGWUFmc3hDdjFIbTN6QlVKa09nNzQ2Vk1IY2dMSFFDU0NDd1RvYV9VLXJFWGtxWTNaN0lZa2NDX2ZDdFpfVTlQYU9DRFRrdGVvb1lUMGY3dnhNcU1iM0c2dTBTeXRLSTNuQzhkMkx1SmM0M3d4WmdHXzI2WEZkRnVhejJKdXJNRXA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T09:33:51Z",
+   "media": 2,
+   "judul": {
+    "id": "Dekat dengan Masyarakat, Polsek Serpong Perkuat Kemitraan Bersama Pengemudi Ojol",
+    "en": "Dekat dengan Masyarakat, Polsek Serpong Perkuat Kemitraan Bersama Pengemudi Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "86News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3p3ZzU4RXNoTjhzZDdfdklPNHNsM2Y0OTJjZ29kQ1c1MVlaZU1fWmpEMzZEd1NWaFZ3SVhLN3Z1VWVjVGdNM2ZoS1Q0Sl84Si1QQTRRSGZRWmx4TEk3T1dfMEpaSThYWXJ3T0t5XzBaclF0R1ZtcGVrZTJFYmJqYTk3WkkwRGY4MVZsZVJnUDJnUXhRSFRRbE5TMVE0eFZhemZSZ3g2cDZuc2RZUGc?oc=5"
    }
   },
   {
@@ -191,6 +259,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T09:40:32Z",
+   "media": 1,
+   "judul": {
+    "id": "TAMPANG PRIA BERJAKET Ojol yang Kepergok Ambil HP Korban Laka di Pancoran, Aksinya Viral",
+    "en": "TAMPANG PRIA BERJAKET Ojol yang Kepergok Ambil HP Korban Laka di Pancoran, Aksinya Viral"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TribunWow.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFp2NWZCNGYwaHhSSzFwOXBOMmhzSWpFZDJQOC1jOXNVN3U4ZVpOZXJJeTVycUN3TVpQck9fcXFNcWhfS1BtY2RiUU41cU1wT2NXeko3Y20tYklsRWItdUVRb0xNZUpnOWFlZEdONmh0alVBUHJoM0N1YWNDR3VhU2hIbFQtM001VTZ0WEJ3NXVsRm5oX3B2R280S3BXX25ONldWRWVjU0dVQ2RLVWtqVmRtMDRMT3RKXzNyc1JBYlQwLWtDcVE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T03:36:07Z",
    "media": 2,
    "judul": {
@@ -208,19 +293,70 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T03:27:00Z",
-   "media": 2,
+   "waktu": "2026-12-04T09:15:00Z",
+   "media": 1,
    "judul": {
-    "id": "Ratusan Ojol di Pasuruan Gelar Doa Bersama untuk Silva, Dorong Polisi Usut Tuntas Kasusnya",
-    "en": "Ratusan Ojol di Pasuruan Gelar Doa Bersama untuk Silva, Dorong Polisi Usut Tuntas Kasusnya"
+    "id": "Studi: Perubahan Iklim Perparah Banjir hingga 22 Persen",
+    "en": "Studi: Perubahan Iklim Perparah Banjir hingga 22 Persen"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd1BNV0FoMG5saVc4dmxYdzBrNkM4cFZnXzRSS3dYN2ZsYUlhaVM1aXN0Z0pPc0lkMGluOGdpdlllZ1dRV1FwRHozeXlRc25vdEdBNF9XdWhQTi1YbktqaDVXMlVRM3NyOHZBUkRnY0VvbFVjV0tkYmh4Y3hmWUdUZFJZaGMyei1heEQxOGVOQmpGTXhHX2s1QlRvZ2ZLS3NrLTNDM1VHWW05TXZSZ1AzUFRKeElwVzVHWm5TTHlFMnRyN09BdGc?oc=5"
+    "nama": "jurnas.com",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjZZVi1Qc0RaR1VJSFVLQ1pfUTFMVG5rSmE0bmM4eGo5WURuM1JXaXFZUjlwdXh6VFI5S2JqUWJxVmRodjlJTVZObmhJY2thOHRCMHNKanJIQUNrRExDY0c1Rk1rSnZJQmczZGpNQUhQQktUelhna2hWclhuX0Rqa0gwUjRyN1Ezd3pYU1NUU19SOWc5NGc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T09:13:17Z",
+   "media": 1,
+   "judul": {
+    "id": "Kisah Ai Syaripah, Teman Tuli yang Mandiri Lewat Ojek Online dan Buka TPQ untuk Anak Tuli",
+    "en": "Kisah Ai Syaripah, Teman Tuli yang Mandiri Lewat Ojek Online dan Buka TPQ untuk Anak Tuli"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Surya.co.id",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd0lianl5c3RtamhvcVU2Q2pYamFjcHlveGlFalo3eTVFM2RoM2VCbF9TUEpHeWxnbmxMN3Q4VDQ3UFlxdklQU3k0blFqUk9McDc4eVIzM3VLVGw5bmlrVEpWUjRuMEViQ1RvNVNsNFhGVC05NHUyaElicGNoUGJOUW9lczlUTldyQlV1bXhkOXV1ajg1UnJpaFRla0k4Z2FkVl9UVU04cjlzeXZ5dGVLTFY3YnBBU2REWjVoWjZMTVZRVkpHRmY4LVdWNVhnbTNzSFdLYmI5dzhEWXc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T08:56:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Polda Jatim Berbagi ‘Jumat Berkah’ Sembako Kepada Pengemudi Ojek Online",
+    "en": "Polda Jatim Berbagi ‘Jumat Berkah’ Sembako Kepada Pengemudi Ojek Online"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Polri",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmRydGtIbC1SSk54cUw1bUNMSHFOT01QamFvVTlwTnp1OXpOUzRwRDJ3b2kyZ2c0WVZFbEViM0NicTBjUFVFUE9yTlRFMVNsQmk0NllzYzlZM3E4V3h0OWNhMGFXVnoyanp2NWZzQkVVNGNuUDVUYWxxSmloVU0zVnlOMGE4QkZxNDNtcEx2dDFjR1pZQm4tUzZTWDgtak9aUW9mb0xRamVEUEFO?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T08:51:38Z",
+   "media": 1,
+   "judul": {
+    "id": "Kemenhan Siapkan Rekrutmen Komcad 2027, Ojol hingga Santri Berpeluang Jadi Tentara Cadangan!",
+    "en": "Kemenhan Siapkan Rekrutmen Komcad 2027, Ojol hingga Santri Berpeluang Jadi Tentara Cadangan!"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Haijakarta.id",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0pTRVlEZEljdnJIT2RHcDFEY0tuUVhmSm9XbUtWTHFYcnpZd3JRTGJTRHJwdWZjR2lOZU5Nang4Q3U5dlo3WFFMU0hQSVpzN0VwYkg2N0lMV0ZKWHkteEJobWtjYm5FUlYyOHpKbTlPdnZUWlhxVVhaZldHZkp1aXBaWkl0Y211WV9WaXppdUdaU2xSdzk4T0Nqa2lQZkpxYXVISzA2SmVkWFlTeW1KSXBB?oc=5"
    }
   },
   {
@@ -259,36 +395,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-04T08:09:30Z",
+   "waktu": "2026-12-04T08:30:20Z",
    "media": 1,
    "judul": {
-    "id": "Trauma Banjir, Revitalisasi SDN 3 Percontohan Peusangan Bikin Suasana Belajar Normal Lagi",
-    "en": "Trauma Banjir, Revitalisasi SDN 3 Percontohan Peusangan Bikin Suasana Belajar Normal Lagi"
+    "id": "Ratusan Driver Ojol di Pasuruan Gelar Tahlil untuk Silva",
+    "en": "Ratusan Driver Ojol di Pasuruan Gelar Tahlil untuk Silva"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "KBA.ONE",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaTFmX3JjN19hRVRKTHBGaXpCNnlBUm9zMUVNdXdwMWo1aHZ5dFZONnA3OFQwcU1QWGRMenAwaWhrUVJldG9xWWdnbHYxaGZUZmx3QzlRcWVWS3ZwUnpFYWJQdThzUVFXRGZNa245RVJ0TmxhNkxwbkhmZVVXNFBHZFRmUWVpMVVZVjBrdnBKQThVWnZRLUk5V3FSZVBSa0M0NEVjZE5iTnB6Wi1OQ2NFOGJjV0RnTlp3a0ZRVnNCcTFsQQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T08:00:17Z",
-   "media": 1,
-   "judul": {
-    "id": "Anggota Komisi E DPRD Jatim Ingatkan Kesejahteraan Pengemudi Ojol Tak Hanya Soal Keselamatan",
-    "en": "Anggota Komisi E DPRD Jatim Ingatkan Kesejahteraan Pengemudi Ojol Tak Hanya Soal Keselamatan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Lentera.co",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS29ma241b3RVWUFpMDVtSEExZ3p4VXdSbHJ2b1JpY1czRzkweVdTcFdHb1Rka1Z1UmZ1eC1GeU1xaGxRS0NyRklWTjRNT3hvUVgtUEJHNkpLNGJVcC0zNWdVdlZ6YVBHS3JhWFNrUzAyZUw2SktBNU5vMnB6T2cwRVg1MWtiYWdydmFsUXl5RkVuZzQzb1RQbGtGZk1pY1R4dFRGSC1uMHMtTkd0RHJOaTU1U1VKTHJ1dUxUUkpGbmpWVXVpanc0?oc=5"
+    "nama": "detikcom",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaVA3NDN6QWljZktDc3ZXSXg4WmxsZGxTQUhQT3B0LTZpUlczWm9VWHUyTGEzVU1OcnBtdG5lMWY2OW5pTmZpS2MwaFhnd0ViODctc0NfbGFReE50N1BERjJqX1Itc2JRLV80czNFUVhpNUFjVkp0aFpuQ2xXN1l4ZE4yMmZneFZ2RXh4UDNaVE9yZlRVVWx6aXZtNkhIVll1V2lfblZ2Z9IBrAFBVV95cUxPMzNlRE53OHkzU1FhY2dVM3FCVHhLRUMxdW5DTk1maXBMa1AzdjZBaWh5OFY1aWlmaHJxR2dvYTlFcVVFSWRGWFM1anJJbkoyT3hLR3R3eTl1RFpZYlZXbzFUTjlBNXd2M19YNVhoNGZLZENjanM3a3hWTVBtdWpkZ0p5QkNNWlVaTmtxSlc0TE1HaVRFS3pleFFmYXlJX0JkZE8yOFJHajVlUXp6?oc=5"
    }
   }
  ]
