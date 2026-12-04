@@ -1,10 +1,10 @@
 {
- "w": "2026-12-04T02:31:21Z",
+ "w": "2026-12-04T03:34:03Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T10:40:00Z",
+   "waktu": "2026-12-04T01:30:00Z",
    "media": 7,
    "judul": {
     "id": "KPK Duga PT Djarum Pecah Produksi Rokok untuk Hindari Tarif Cukai Lebih Tinggi",
@@ -15,8 +15,25 @@
     "en": ""
    },
    "sumber": {
-    "nama": "Kompas.tv",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSlpJOVcxYWRaTm9QR21tRXctWlFRT2Npa0V1bjZjZVFveXpma2dZZEc4WlM0aXExd2JKVHNneWE3QlJUaFRQOFVaVGM4ZHU4NlpNVmg0NDRJa0NkcWNKZ2ZlODZVaFR2QnI3ZndtU1VwcE1HLUw2cnd0RDFGTGptbXI1MktEQnFDdXJpTHZpOVZ6UFBUdDdDLUZjVktCeHBSOTduRGlRWjhBbUxXSnpSOEE2TEFIZEI1Z3AxWEZ1WdIBxAFBVV95cUxPRkZPV1VxTTdELWQ0RUxvNl9qMXdvTExSUi1Ua0J3SXZ6UWxZN0hfWm5RdW5QRFduTlJKaEd1UUZaQmVNTUpRclZlODhuTy0zUFl6UnRGVHhVRzg2d3BJTEZQNTYwM3VLVjczY3k0ajc5VXc1VmNSOGhnbnJMUnNTdHBvRG9DQmxnMDdaVU1kUkVHREdFUkZGZDJTTjBuWG5OamVnQXlDUmpELWo4T2VmWmY5VmpIYVJtcWQzNDFsUURyYUZT?oc=5"
+    "nama": "ANTARA News",
+    "url": "https://kupang.antaranews.com/berita/208155/kpk-menduga-pt-djarum-pecah-hasil-produksi-untuk-akali-tarif-cukai"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-04T01:30:00Z",
+   "media": 3,
+   "judul": {
+    "id": "Update Kasus Djarum: KPK Ungkap Dugaan Modus Akali Tarif Cukai Rokok",
+    "en": "Update Kasus Djarum: KPK Ungkap Dugaan Modus Akali Tarif Cukai Rokok"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "CNBC Indonesia",
+    "url": "https://www.cnbcindonesia.com/news/20261203192936-4-790996/update-kasus-djarum-kpk-ungkap-dugaan-modus-akali-tarif-cukai-rokok"
    }
   },
   {
@@ -55,23 +72,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-03T15:14:00Z",
-   "media": 3,
-   "judul": {
-    "id": "Update Kasus Djarum: KPK Ungkap Dugaan Modus Akali Tarif Cukai Rokok",
-    "en": "Update Kasus Djarum: KPK Ungkap Dugaan Modus Akali Tarif Cukai Rokok"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "RM.ID",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFAxRkxpWkhYYklTOUtBZFJUaUVYclVlck1BMDNvaHktZmlWMDNTeEpxZ0J4WWRPdGt3eEpFUE5jOE9vb3IxczU2UXVQeks1Ry04R1NvcFQwQzZoQ08tYjBoT1V6NWJqX19fOHdhOV9VOUMzdjFsQmNGR1piVEFJeC10OU5XWmF1MUIydGliYmZDRG9zSXlVWG9lRlBWUXM?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-03T05:56:26Z",
    "media": 6,
    "judul": {
@@ -106,6 +106,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-04T00:31:26Z",
+   "media": 1,
+   "judul": {
+    "id": "Malaysia Turunkan Harga BBM, Bensin RON 95 Lebih Murah dari Pertamax RON 92",
+    "en": "Malaysia Turunkan Harga BBM, Bensin RON 95 Lebih Murah dari Pertamax RON 92"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikOto",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDdFenN5eXFzWUtFNXM0TnU4SGVXLTRkVC05MzYtdktINmlqeDY3SVptV2hWSzc0YjRkWURZT21zUWhhcnBDVVA0NHJvM3RaS1ItSmU3TlBURXNkS29ST0c1b3p2RXZXQllTSmx5dWlyUnNKWWdSbWFxOFdzdXZadmtndC1nZmxoTEgtVklVOWNPMEF0bFhuaGdoZXdidXZGdWhnc2JtYWNZeHJkRjdCWWc3ONIBuAFBVV95cUxNVW1wSkFWcTVFX01PeEVUNkJzYXZkYURpdkhKcC04b0huOU5scU9qYTI4THhNQWdQNlVkNjVlUUJQZ0N5Y1ZfSnFBdG1fQm5XSVRWRmo5LS1qTlVoSGdndDA1U3lmam1OUk5sOXVFeDBrcEJuWjJoaVcxS19aLTBEYVNIWXY3Z3ROOXVuZjlGaGxaSHZZa3JYVHhBbHIxM2l6YTlFbnBWUm9WZ2c0eWpWc1VONm5MdUVr?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-04T00:12:02Z",
    "media": 1,
    "judul": {
@@ -119,108 +136,6 @@
    "sumber": {
     "nama": "Galamedia News",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOFYwakI1TXVjQUU0MVVLQmh0VnpwWUlqVXZjSm9TQmFVM1gtZ0djVmF6dkNTNmdWOVU5Nl9aVkJjSHIwZFhfQ2EwZTJjRVhTSkFFMVNwV3ZkaG1QWTJyQnh0TkJId1R2UWp0ZERzVmgzd3M2SUhaQXk4Nm5IbkgtNEo5aE0wUmFmQXdSdE16Qi1iU0VFOUUybW5Hc3FYeExCUTNvT2Jhb252c04zSEtCWVlEaWJrRE1PdV9vUGFiS1YtMnRyVFdEN1UxSmk3dDdubE5Z?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-04T00:07:33Z",
-   "media": 1,
-   "judul": {
-    "id": "Bandung dan Surabaya Punya Kebutuhan Berbeda soal Tarif Ojol, Ini Hasil Polling inDrive",
-    "en": "Bandung dan Surabaya Punya Kebutuhan Berbeda soal Tarif Ojol, Ini Hasil Polling inDrive"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Pikiran Rakyat Jabar",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjFCd2ZxVmVrS0FrVmZvbms2UDVENnlNYVV0STAtZE5JMERMdjhBd0JvckstSHBLdVhVT3ZmQnhoeFBZOTVVaU90TGVaak1rbXFMdWxLQ0JJVWxYVFFrejRtb2dnajcwVWt0cTFZQm1pdGk0UG0tU285R1ZGTVpmZFRUYW16eEl1M1ViLVVFMkpMRVpwV0s0X0RJNGJudXlFVVhYTXN4WWYyNFBBTm05SEdaWG12TW11V2R1VkRCY3JXYzZGWDg0cGF3Y3Z4cmthMURXNzFta3FxTDdXZ1E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T23:32:37Z",
-   "media": 1,
-   "judul": {
-    "id": "Polresta Banyuwangi Rangkul NU hingga Ojol, Ada Misi Besar Jaga Kamtibmas",
-    "en": "Polresta Banyuwangi Rangkul NU hingga Ojol, Ada Misi Besar Jaga Kamtibmas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Radar Banyuwangi",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaENwSnVHSnE5Z2xfOEM4VlJUUDRFZ0hwbmRDa0l0a1J0YzZIcjJtTmptVmxZeng3RnluSXVoVDFUOGZSZUFDUk5tUWtjS25aMVFESVc5N2xNUUc5THlKWUQ0Qm10a3VVVXo1aXJtbmVoWm04ZTYtaHdxdmdXMVpSWHZESTUzQzNwTUxaM0pzQkJFV1dXQTVyYktUTml6M0YzenJ1alpXd2VwOVlDVkNKaGhMWENtekc1S3B0U08wVmp3OUJ5NG1va0RCRW54d9IB0wFBVV95cUxPdzhLRFpkOS1vSGlCVWVrSGpRWlN1UXRMR05IVXpwWlpXTXJvbTNNeHdlQ2dQSTJUckNkYU1tNUVuOWtyX21LNVg5eW1PX3dMY3pNNEhkNEw5YWtWYmNPRlVfdUFmVWx2ZUd5dS1NcHBaZ280dFIxTTU4eVpCQkx0LS0zYndLRzU3LTNvVHZXdzc1UFN0ZlV2bUhLbkRSbklhWGlqazRkclF0SE5lU1RBNkxnbUswS2lYUUo1SEs0R1hoVS0zZEU4NFF4cTZ2bTNaUDlv?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T12:46:00Z",
-   "media": 3,
-   "judul": {
-    "id": "PLN IP Siapkan PLTS Jadi Pengganti Listrik Berbasis BBM - Pembangkit Listrik Diesel",
-    "en": "PLN IP Siapkan PLTS Jadi Pengganti Listrik Berbasis BBM - Pembangkit Listrik Diesel"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Head Topics",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU5WNXAzWnprT2tLUUVnZW12bDl2N2xWV0RiUHFYUmNPWTJHUWVCZXphVXZpWDJwU2N5LVUyMXNpRE1GZDZnTEFXUF9HUnYyM0tBNEdkcmhtRExLXzFUOVpqMklqVGRDVzd5dVZ3WGgtRmxqb1lyRXJaTEtaN0NtMEhub3FEb2lkeTZwR2gta1I2bW5NTzZPOVg0NA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T23:10:33Z",
-   "media": 1,
-   "judul": {
-    "id": "Tarif Ojol Dikeluhkan Mahal, 60 Persen Warga Bandung Sebut Harga Belum Adil",
-    "en": "Tarif Ojol Dikeluhkan Mahal, 60 Persen Warga Bandung Sebut Harga Belum Adil"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "jabarekspres.com",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2pUUmJ4cWctQUttYkc0RkNGLUVzY05kMHU5MHNMR2gxdER3blBNM2hhczZqbk1walY2OEwxdWRiTFRrTExIc1hNeGhGOWtRWl9NWjgwR2xDSDNuNTVqYUYwTUI0UWI2bUx5d1NjaUFZa01LSGZEN25HU0s5SjBzazNDcjJzRURtSEJLczlsTGxoRjE4bVBKR1hCYTROT3BwOE41TUVwWFJObmFRUWROT0pTNUE3T0h4cVE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T23:09:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Mayoritas Pengguna Ojol di Bandung Mengeluh Soal Tarif",
-    "en": "Mayoritas Pengguna Ojol di Bandung Mengeluh Soal Tarif"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "VIVA Bandung",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHJNN0ZxRVFQckRHRTBqTVNZRGo1T19odFhWN1hIYXdzNWFRYlU4WWk3bklvRHR6XzBXbDRCVkJ1d3p4elMwd0NDR1FRQ1lYRGNUSndQLWJsWXNTTWdhTnRFRWlOOW5ZbVpWdGE1VlhJenFBTmJ1MUx5OW5oa0NPdTNFaE9QTld1Y2M0QlUxSHp4LV9FTS1N0gGcAUFVX3lxTE5vOEE5MEFSLUhkRlEzNDJfaEZvQ1Vvd2hjRFU3Zm5FVktLSkZtMXZGb0MtSVlaLUdwN2YtcjRtbHNEdmlucWE1dkZneWRaVFBoa3ZEdFVMNmtWQ1g4cnpreVNERzZvMXltZWtmZzk5UzQ4b0ZCNmY5M3V5djY2aFFldnFhckJkMXJpbjVkS0tGb2x2aUhnb0xFazlEWQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-03T11:44:00Z",
-   "media": 3,
-   "judul": {
-    "id": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun",
-    "en": "BNPB Peringatkan Bencana Tahunan Telah Datang: Banjir dan Longsor Akhir Tahun"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "BITV Online",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVdlVE9lTXFrekUyMHIxVjJEZ253RUIwb2J2ZE1oeXhmUy1lZnVZS2x2WE5ZdU5VRnphNFc5TGZPWGRxMWZuZm93c0dVdHdsVW14Y1BNNUMxZHA4ZjRVM3F4dGR4MDFWYWF0WXQyVmJ4UkVkbFM5WFhwX0MtNHhyb2tId0U4MURZbF9RR1Z3dU5RLTdKUF9zaENKb2pDVWJKU2x5ajBPMTZ1SnowVTdUN1VCWDNIWC1BSEHSAboBQVVfeXFMUHc0QVhqNGRPNWFUanR0b0NPcXVLQ2RvT3ZMZDJmQjVFQlJwMndiYVFaYS1OU2hnVS1kRTdHTzZuaWVaUnVFUmFaQWJNanc2akhXTDdnaTd3bWI0Szlab1RaX1p2OTgzYVRsOUVzZF9fVHlZakJpaDVHaEJTSHhpZ2RzcWJNYjJsbUQ5c1NldUEyS3o2MXNsMHd1X1FRaGpuM25oQWJKS3cwZVFaYXJ6TS1zWm10SndWVEpR?oc=5"
    }
   }
  ]
