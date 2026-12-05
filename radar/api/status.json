@@ -1,13 +1,13 @@
 {
- "dibuat": "2026-12-04T18:11:57+07:00",
+ "dibuat": "2026-12-05T10:43:50+07:00",
  "peluang": {
   "total": 20634,
-  "hidup": 9448,
-  "mati": 595,
-  "duplikat": 2463,
+  "hidup": 9679,
+  "mati": 594,
+  "duplikat": 2515,
   "risiko_tinggi": 23,
-  "layak_terbit": 1524,
-  "masuk_24j": 614,
+  "layak_terbit": 1555,
+  "masuk_24j": 0,
   "per_kategori": {
    "alat": 1728,
    "beli_id": 7,
@@ -34,6 +34,10 @@
   }
  },
  "edisi": [
+  {
+   "tanggal": "2026-12-05",
+   "jumlah": 25
+  },
   {
    "tanggal": "2026-12-04",
    "jumlah": 25
@@ -84,10 +88,6 @@
   },
   {
    "tanggal": "2026-11-04",
-   "jumlah": 25
-  },
-  {
-   "tanggal": "2026-11-03",
    "jumlah": 25
   }
  ],
