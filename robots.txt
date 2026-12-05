@@ -48,3 +48,6 @@ Allow: /
 Sitemap: https://ocklu.com/sitemap.xml
 
 Sitemap: https://ocklu.com/hypermarket/kebutuhan/sitemap.xml
+
+# Papan SEO pribadi — bukan halaman jualan, jangan diindeks
+Disallow: /hp/
