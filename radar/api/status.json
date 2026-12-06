@@ -1,39 +1,43 @@
 {
- "dibuat": "2026-12-05T10:43:50+07:00",
+ "dibuat": "2026-12-06T10:24:00+07:00",
  "peluang": {
-  "total": 20634,
-  "hidup": 9679,
-  "mati": 594,
-  "duplikat": 2515,
+  "total": 21261,
+  "hidup": 9948,
+  "mati": 585,
+  "duplikat": 2587,
   "risiko_tinggi": 23,
-  "layak_terbit": 1555,
-  "masuk_24j": 0,
+  "layak_terbit": 1582,
+  "masuk_24j": 627,
   "per_kategori": {
-   "alat": 1728,
+   "alat": 1787,
    "beli_id": 7,
-   "freelance": 1022,
-   "hibah": 219,
-   "kerja": 14332,
-   "promo": 337,
-   "reseller": 337,
-   "tender": 2652
+   "freelance": 1120,
+   "hibah": 220,
+   "kerja": 14705,
+   "promo": 363,
+   "reseller": 370,
+   "tender": 2689
   },
   "per_sumber": {
-   "Arbeitnow": 12665,
-   "TED Uni Eropa": 2641,
-   "Himalayas": 1212,
-   "Product Hunt": 1178,
-   "WeWorkRemotely": 1005,
-   "GitHub": 550,
-   "RemoteOK": 416,
+   "Arbeitnow": 12965,
+   "TED Uni Eropa": 2678,
+   "Himalayas": 1232,
+   "Product Hunt": 1225,
+   "WeWorkRemotely": 1103,
+   "GitHub": 562,
+   "RemoteOK": 469,
    "Tavily": 388,
-   "Grants.gov": 219,
+   "Grants.gov": 220,
    "Remotive": 39,
-   "Shopify": 26,
+   "Shopify": 35,
    "Hacker News": 17
   }
  },
  "edisi": [
+  {
+   "tanggal": "2026-12-06",
+   "jumlah": 25
+  },
   {
    "tanggal": "2026-12-05",
    "jumlah": 25
@@ -84,10 +88,6 @@
   },
   {
    "tanggal": "2026-11-05",
-   "jumlah": 25
-  },
-  {
-   "tanggal": "2026-11-04",
    "jumlah": 25
   }
  ],
