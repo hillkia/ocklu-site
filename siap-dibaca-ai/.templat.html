@@ -31,7 +31,7 @@ h1{font-size:30px;line-height:1.2;margin:0 0 8px}h2{font-size:21px;margin:36px 0
 <button style="padding:10px 16px;border:0;border-radius:10px;background:#0b7a5e;color:#fff;font:inherit;font-weight:700;cursor:pointer">Uji sekarang</button></form>
 <small style="opacity:.7">Dengan mengisi email, kamu setuju dihubungi OCKLU soal hasil ini.</small><div class="uji-hasil" style="margin-top:10px"></div></div>
 <script>function ujiAI(f){var o=f.parentNode.querySelector(".uji-hasil");o.textContent="menguji… (±10 detik)";
-fetch("https://103-150-227-57.sslip.io/functions/v1/siapdibaca?r=uji",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({situs:f.situs.value,email:f.email.value,asal:location.pathname})})
+fetch("https://api.ocklu.com/functions/v1/siapdibaca?r=uji",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({situs:f.situs.value,email:f.email.value,asal:location.pathname})})
 .then(function(r){return r.json()}).then(function(d){o.textContent="";if(d.galat){o.textContent=d.galat;return}var h=document.createElement("b");h.textContent=d.lulus+"/4 lolos · "+d.situs;o.appendChild(h);
 d.cek.forEach(function(c){var p=document.createElement("div");p.textContent=(c.ok?"✓ ":"✗ ")+c.nama+" — "+c.rinci;p.style.color=c.ok?"":"#c0392b";o.appendChild(p)});
 var k=document.createElement("p");k.textContent=d.kesimpulan;o.appendChild(k);if(d.lulus<4){var a=document.createElement("a");a.href="/siap-dibaca-ai/";a.textContent="Perbaiki dengan paket Siap Dibaca AI (garansi uang kembali)";o.appendChild(a)}})
@@ -88,7 +88,7 @@ var k=document.createElement("p");k.textContent=d.kesimpulan;o.appendChild(k);if
 <div id="ownerPanel" hidden style="max-width:900px;margin:0 auto 32px;padding:0 16px"><div class="kartu"><b>Masuk sebagai owner</b><p class="redup">Kode sekali pakai dikirim ke Telegram owner. Perangkat yang sudah dikenali juga otomatis dikenali di TerTau.</p>
 <button class="tombol" id="ownerKode" style="border:0;cursor:pointer">Kirim kode ke Telegram</button> <input id="ownerIsi" placeholder="kode dari Telegram" autocomplete="one-time-code" style="font:inherit;padding:8px;border:1px solid var(--garis);border-radius:8px;width:170px;text-transform:uppercase"> <button class="tombol" id="ownerPasang" style="border:0;cursor:pointer">Masukkan</button> <span id="ownerPesan" class="redup"></span></div></div>
 <script>
-(function(){var API="https://103-150-227-57.sslip.io/functions/v1/siapdibaca",K="",D=null,EDIT=false;try{K=localStorage.getItem("pj_kunci")||""}catch(_){}
+(function(){var API="https://api.ocklu.com/functions/v1/siapdibaca",K="",D=null,EDIT=false;try{K=localStorage.getItem("pj_kunci")||""}catch(_){}
 function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function rp(n){return "Rp"+Number(n).toLocaleString("id-ID")}
 function kartu(p){return '<div class="kartu'+(p.utama?' utama':'')+'" data-p="'+esc(p.id)+'"><h3>'+esc(p.nama)+'</h3><div class="harga">'+rp(p.harga)+'</div><div class="redup">'+esc(p.keterangan)+'</div><ul>'+String(p.isi||"").split("\n").filter(Boolean).map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul><a class="tombol" href="mailto:octavianus@ocklu.com?subject='+encodeURIComponent("Pesan Siap Dibaca AI - "+p.nama)+'">Pesan '+esc(p.nama)+'</a></div>'}

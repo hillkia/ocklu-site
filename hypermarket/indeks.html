@@ -32,7 +32,7 @@ main{max-width:820px;margin:0 auto;padding:24px 16px 48px}h1{font-size:26px;line
 <p id="dicari" class="redup">Memuat data...</p>
 </main>
 <script>
-var API="https://103-150-227-57.sslip.io/functions/v1/hypermarket";
+var API="https://api.ocklu.com/functions/v1/hypermarket";
 function e(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function n(x){return Number(x||0).toLocaleString("id-ID")}
 function batang(o){var a=Object.entries(o||{}).sort(function(x,y){return y[1]-x[1]});if(!a.length)return'<span class="redup">belum ada data</span>';var m=Math.max.apply(null,a.map(function(x){return x[1]}));
@@ -57,7 +57,7 @@ function muat(){var url=API+"?r=indeks&bulan="+sel.value;document.getElementById
   }).catch(function(){document.getElementById("status").textContent="gagal memuat — coba lagi"})}
 </script>
 <script>
-fetch("https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=dicari").then(function(r){return r.json()}).then(function(x){
+fetch("https://api.ocklu.com/functions/v1/hypermarket?r=dicari").then(function(r){return r.json()}).then(function(x){
   var el=document.getElementById("dicari"),t=x.teratas||[];
   if(t.length<3){el.textContent="Belum cukup data. Kami baru mencatat "+(x.total||0)+" pencarian agen AI dalam 90 hari terakhir, jadi belum ada kesimpulan yang bisa ditarik.";return}
   el.textContent="Dari "+x.total+" pencarian dalam 90 hari, "+x.kosong+" tidak menemukan apa pun. Paling sering: "+t.slice(0,10).map(function(k){return k.kata+" ("+k.n+")"}).join(", ")+".";

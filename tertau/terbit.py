@@ -5,7 +5,7 @@
 # Tanpa stempel waktu di halaman, supaya commit hanya terjadi kalau produk/harga benar-benar berubah.
 import html, json, pathlib, urllib.request
 
-API = "https://103-150-227-57.sslip.io/functions/v1/tertau"
+API = "https://api.ocklu.com/functions/v1/tertau"
 req = urllib.request.Request(API + "?r=data", headers={"User-Agent": "OCKLU-terbit/1.0 (+https://ocklu.com/tertau/produk/)"})
 data = json.load(urllib.request.urlopen(req, timeout=30))
 P = [p for p in data.get("produk", []) if p.get("status") == "dijual"]

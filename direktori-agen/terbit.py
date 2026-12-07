@@ -4,7 +4,7 @@
 # Data: rute publik hypermarket ?r=cermin (cermin FILIPUS). Dijalankan GitHub Actions harian. Semua isi di-escape; link keluar nofollow.
 import html, json, pathlib, shutil, urllib.parse, urllib.request
 
-API = "https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=cermin&hal="
+API = "https://api.ocklu.com/functions/v1/hypermarket?r=cermin&hal="
 DIR = pathlib.Path(__file__).resolve().parent
 e = html.escape
 

@@ -4,7 +4,7 @@
 # Dijalankan GitHub Actions tiap 3 jam. Editor (link pribadi / perangkat owner) ada di kartu/kartu.js dan juga memuat data terbaru.
 import html, json, pathlib, shutil, urllib.parse, urllib.request
 
-API = "https://103-150-227-57.sslip.io/functions/v1/siapdibaca?r=kartu"
+API = "https://api.ocklu.com/functions/v1/siapdibaca?r=kartu"
 DIR = pathlib.Path(__file__).resolve().parent
 K = json.load(urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": "OCKLU-terbit/1.0 (+https://ocklu.com/kartu/)"}), timeout=30))
 e = html.escape

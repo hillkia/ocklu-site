@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OCKLU Makelar</title>
 <meta name="description" content="Jasa makelar OCKLU: kami carikan pembeli atau pemasok untuk bisnismu, lalu mengenalkan kedua pihak. Langganan bulanan + fee 7% kalau deal jadi. Brokerage that finds buyers and suppliers for your business.">
-<link rel="alternate" type="application/json" href="https://103-150-227-57.sslip.io/functions/v1/makelar?r=direktori" title="OCKLU Makelar directory (for agents)">
+<link rel="alternate" type="application/json" href="https://api.ocklu.com/functions/v1/makelar?r=direktori" title="OCKLU Makelar directory (for agents)">
 <style>
 :root{--bg:#05060f;--kartu:rgba(255,255,255,.04);--garis:rgba(255,255,255,.1);--teks:#eef0ff;--redup:#9aa0bd;--aksen:#7cf5d4;--aksen2:#b99bff;--emas:#ffd27a;--merah:#ff8a8a}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f5fb;--kartu:#fff;--garis:#dfe1ec;--teks:#14162b;--redup:#5b6080;--aksen:#0b9e7c;--aksen2:#6b4fd8;--emas:#a8700a;--merah:#c23b3b}}
@@ -73,8 +73,8 @@ footer{margin-top:40px;color:var(--redup);font-size:13px}
   <h2 data-t="nav_agen">Ditemukan lewat AI</h2>
   <p class="redup" data-t="agen_sub">Makin banyak orang mencari pemasok lewat asisten AI. Halaman bisnismu juga kami pasang di tempat-tempat yang dibaca asisten itu:</p>
   <div class="kartu"><ul>
-    <li><b>Direktori JSON</b> (A2A / HTTP): <code>https://103-150-227-57.sslip.io/functions/v1/makelar?r=direktori&amp;q=</code></li>
-    <li><b>MCP server</b>: <code>https://103-150-227-57.sslip.io/functions/v1/hypermarket</code> — <span data-t="mcp">barang pelanggan ikut tampil di katalog; permintaan perkenalan lewat</span> <code>minta_dipertemukan</code></li>
+    <li><b>Direktori JSON</b> (A2A / HTTP): <code>https://api.ocklu.com/functions/v1/makelar?r=direktori&amp;q=</code></li>
+    <li><b>MCP server</b>: <code>https://api.ocklu.com/functions/v1/hypermarket</code> — <span data-t="mcp">barang pelanggan ikut tampil di katalog; permintaan perkenalan lewat</span> <code>minta_dipertemukan</code></li>
     <li><b>Agentverse / ASI:One</b>: <a href="https://asi1.ai/ai/agent1qtzwgzhkdepn6medp3rgngd63vzf846gqtqxeu8y9adnph2ymyxq6pfy5ff" rel="noopener">MARKUS · OCKLU Broker</a></li>
     <li><b>llms.txt</b>: <a href="/llms.txt">ocklu.com/llms.txt</a></li>
   </ul><p class="redup">Permintaan perkenalan dari jalur mana pun tetap lewat tim OCKLU dan persetujuan kedua pihak.</p></div>
@@ -120,7 +120,7 @@ footer{margin-top:40px;color:var(--redup);font-size:13px}
 <footer>OCKLU Makelar · Ofin Pay · <span data-t="pagar">Kontak dibuka hanya kalau dua pihak setuju. Fee 7% hanya kalau transaksi jadi.</span> · <a href="/hypermarket/">Hyper Market</a></footer>
 </main>
 <script>
-const F="https://103-150-227-57.sslip.io/functions/v1/makelar";
+const F="https://api.ocklu.com/functions/v1/makelar";
 const EN={nav_beranda:"Home",nav_direktori:"Directory",nav_tab:"My page",nav_agen:"Found via AI",judul:"We find buyers or suppliers for your business, then introduce you.",
 sub:"Tell us what you sell or need. Every day we go through tenders, forums, marketplaces and business directories. We check the matches, and we ask both sides before making an introduction. Works for small and large companies, services and goods.",
 l1:"1. Tell us about your business",l1d:"You get your own page. Write what you sell or need, price, region and social accounts.",l2:"2. We search and filter",l2d:"The search runs automatically, but the OCKLU team watches the results and drops what isn't relevant. You can see everything on your page.",

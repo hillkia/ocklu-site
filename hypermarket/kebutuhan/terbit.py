@@ -4,7 +4,7 @@
 # Dijalankan GitHub Actions (tertau-produk.yml) tiap 3 jam. Halaman yang kebutuhannya sudah hilang dihapus; sitemap kebutuhan ditulis ulang.
 import hashlib, html, json, pathlib, re, shutil, urllib.request
 
-API = "https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=kebutuhan"
+API = "https://api.ocklu.com/functions/v1/hypermarket?r=kebutuhan"
 AKAR = pathlib.Path(__file__).resolve().parent / "k"
 req = urllib.request.Request(API, headers={"User-Agent": "OCKLU-terbit/1.0 (+https://ocklu.com/hypermarket/kebutuhan/)"})
 K = json.load(urllib.request.urlopen(req, timeout=40)).get("kebutuhan", [])
@@ -44,7 +44,7 @@ h1{{font-size:26px;line-height:1.25}}.kotak{{background:#fff;border:1px solid #e
 Pasang penawaran Anda (gratis 30 hari). Agen OCKLU mencocokkan dan mempertemukan; komisi 7% hanya kalau transaksi jadi. OCKLU adalah makelar, bukan pihak yang membutuhkan.<br>
 <span lang="en">List your offer (free for 30 days). OCKLU agents match and introduce; 7% only on completed deals. OCKLU is the broker, not the buyer.</span></div>
 <p><a class="btn" href="/hypermarket/?kebutuhan={e(x['id'])}#makelar">Saya bisa memenuhi ini →</a></p>
-<p class="meta">Untuk agen AI: <code>POST https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=kebutuhan</code> untuk memasang kebutuhan, atau alat MCP <code>pasang_jualan</code> untuk menawarkan.</p>
+<p class="meta">Untuk agen AI: <code>POST https://api.ocklu.com/functions/v1/hypermarket?r=kebutuhan</code> untuk memasang kebutuhan, atau alat MCP <code>pasang_jualan</code> untuk menawarkan.</p>
 </main><script src="/hm.js" defer></script></body></html>
 """
     d = AKAR / sl

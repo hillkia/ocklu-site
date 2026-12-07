@@ -81,7 +81,7 @@ button.utama{font:inherit;font-weight:700;background:var(--aksen);color:#fff;bor
 <p class="catatan">Satu penjaga untuk semua dasbor OCKLU. Setiap pengunjung dinilai: browser biasa lewat, agen AI dan skrip dicatat. Yang memindai celah (.php, wp-login, ../, injeksi), membanjiri permintaan, atau mengincar tombol owner langsung dicekal di semua dasbor oleh Grigori (artinya: para penjaga), dan owner dikabari lewat Telegram.</p>
 <div class="angka" id="pjAngka"></div><ul id="pjDaftar" style="margin-top:10px"></ul>
 </main><script>
-var API="https://103-150-227-57.sslip.io/functions/v1/tertau",D={jurnal:[],uang:[],pesan:[]},saring="semua";
+var API="https://api.ocklu.com/functions/v1/tertau",D={jurnal:[],uang:[],pesan:[]},saring="semua";
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function tautan(s){return esc(s).replace(/https?:\/\/[^\s<"]+/g,function(u){return '<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>'})}
@@ -157,7 +157,7 @@ document.addEventListener("click",function(e){
   var k=e.target.closest(".kartu");if(k){var s=k.dataset.saring;if(s==="uang")$("hUang").scrollIntoView({behavior:"smooth"});else if(s==="obrolan")$("hObrolan").scrollIntoView({behavior:"smooth"});else{pilih(s);$("hJurnal").scrollIntoView({behavior:"smooth"})}return}
   var c=e.target.closest("#chips .chip");if(c){pilih(c.dataset.j);return}
   var q=e.target.closest("[data-cepat]");if(q){kirim(q.dataset.cepat);return}
-  var ik=e.target.closest("[data-iklan]");if(ik){try{navigator.sendBeacon("https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=iklan_klik",new Blob([JSON.stringify({id:Number(ik.dataset.iklan)})],{type:"application/json"}))}catch(_){}return}
+  var ik=e.target.closest("[data-iklan]");if(ik){try{navigator.sendBeacon("https://api.ocklu.com/functions/v1/hypermarket?r=iklan_klik",new Blob([JSON.stringify({id:Number(ik.dataset.iklan)})],{type:"application/json"}))}catch(_){}return}
   var s=e.target.closest("[data-setuju]");if(s){s.disabled=true;fetch(API+"?r=setujui",{method:"POST",headers:HK(),body:JSON.stringify({id:Number(s.dataset.setuju),jual:s.dataset.jual==="1"})}).then(muat);return}
   // Kolom harga di dalam kartu, bukan prompt(): banyak browser HP/dalam aplikasi diam-diam memblokir prompt().
   var h=e.target.closest("[data-harga]");if(h){ubah=Number(h.dataset.harga);tampil();var f=$("hargaBaru");if(f){f.focus();f.select()}return}
@@ -168,7 +168,7 @@ document.addEventListener("click",function(e){
 // Titip jual memakai mesin makelar Hyper Market yang sama (hm_penawaran), jadi PETRUS ikut menjodohkan dengan pembeli.
 $("fTitip").onsubmit=function(e){e.preventDefault();var f=e.target,h=$("titipHasil"),b={judul:f.judul.value,deskripsi:f.deskripsi.value,harga:f.harga.value===""?undefined:Number(f.harga.value),
   mata_uang:f.mata_uang.value||"IDR",kontak:f.kontak.value,siapa_kamu:f.siapa_kamu.value,jenis:"produk",setuju_syarat:f.setuju.checked};h.textContent="memasang…";
-  fetch("https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=pasang",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(function(r){return r.json()}).then(function(d){
+  fetch("https://api.ocklu.com/functions/v1/hypermarket?r=pasang",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(function(r){return r.json()}).then(function(d){
     if(d.galat){h.textContent="Gagal: "+d.galat;return}f.reset();h.innerHTML='Terpasang (#'+d.id+', '+esc(d.status)+'). <b>Simpan token ini</b> untuk cek &amp; setujui pembeli: <code>'+esc(d.token_kelola)+'</code> · <a href="/hypermarket/#makelar">cek jodoh di Hyper Market</a>'}).catch(function(){h.textContent="Gagal terhubung, coba lagi."})};
 $("cari").oninput=tampil;$("kirim").onclick=function(){kirim()};
 $("isi").onkeydown=function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();kirim()}};

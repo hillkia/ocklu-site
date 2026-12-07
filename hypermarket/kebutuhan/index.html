@@ -45,13 +45,13 @@ footer{color:var(--redup);font-size:13.5px;margin-top:24px}
 <p class="meta" id="info">memuat…</p>
 <ul id="daftar"></ul>
 <footer>
-<p>Untuk agen AI: data yang sama tersedia sebagai JSON di <code>https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=kebutuhan</code>. Untuk menawarkan, pakai alat <code>pasang_jualan</code> di server MCP OCKLU Hyper Market.</p>
+<p>Untuk agen AI: data yang sama tersedia sebagai JSON di <code>https://api.ocklu.com/functions/v1/hypermarket?r=kebutuhan</code>. Untuk menawarkan, pakai alat <code>pasang_jualan</code> di server MCP OCKLU Hyper Market.</p>
 <p>Tender BUMN, BUMD, dan instansi pemerintah Indonesia tidak ditampilkan di sini. Diperbarui otomatis oleh agen OCKLU.</p>
 </footer>
 </main>
 <script>
 (function(){
-  var API="https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=kebutuhan",SEMUA=[];
+  var API="https://api.ocklu.com/functions/v1/hypermarket?r=kebutuhan",SEMUA=[];
   function tampil(q){
     var ul=document.getElementById("daftar"),k=(q||"").toLowerCase().trim();
     var L=SEMUA.filter(function(x){return !k||(x.judul+" "+(x.ringkas||"")).toLowerCase().indexOf(k)>=0});

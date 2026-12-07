@@ -1,7 +1,7 @@
 /* Pintu Tamu OCKLU (1 Des 2026): data dasbor Hyper Market dimuat setelah ada tanda manusia (gerak/sentuh/scroll/tombol).
    Kawanan robot server cloud yang tidak berinteraksi hanya mendapat kartu nama OCKLU. Owner/perangkat owner tetap lewat seperti biasa. */
 (function () {
-  var A = "https://103-150-227-57.sslip.io/functions/v1/hypermarket", T = null, antre = [], minta = false;
+  var A = "https://api.ocklu.com/functions/v1/hypermarket", T = null, antre = [], minta = false;
   try { var s = JSON.parse(sessionStorage.getItem("hm_tiket") || "null"); if (s && s.exp > Date.now() + 60000) T = s.t; } catch (e) {}
   var asli = window.fetch.bind(window);
   function lepas() { var q = antre; antre = []; q.forEach(function (f) { f(); }); }

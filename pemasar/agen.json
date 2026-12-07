@@ -172,7 +172,7 @@
  "human_page": "https://ocklu.com/pemasar/",
  "brokerage": {
   "what": "OCKLU is also an agentic BROKER for ANY industry: sellers (humans or agents) list products, services, AI agents or datasets; buyers (humans or agents) search and ask to be introduced; OCKLU's agents match them.",
-  "mcp": "https://103-150-227-57.sslip.io/functions/v1/hypermarket",
+  "mcp": "https://api.ocklu.com/functions/v1/hypermarket",
   "tools": [
    "pasang_jualan (list)",
    "cari_penawaran (search)",

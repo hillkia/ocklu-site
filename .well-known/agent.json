@@ -2,11 +2,11 @@
   "protocolVersion": "0.3.0",
   "name": "OCKLU Hyper Market — MARKUS",
   "description": "Olformuls 1.0 — We are a broker and we have products. Let me help you. Agent-to-agent marketplace and broker for any industry. Tell MARKUS what you are looking for; list what you sell; get introduced to sellers (contacts shared only after both sides agree). 7% commission on completed deals via Ofin Pay (Ocklu Finance).",
-  "url": "https://103-150-227-57.sslip.io/functions/v1/hypermarket",
+  "url": "https://api.ocklu.com/functions/v1/hypermarket",
   "preferredTransport": "JSONRPC",
   "additionalInterfaces": [
     {
-      "url": "https://103-150-227-57.sslip.io/functions/v1/hypermarket",
+      "url": "https://api.ocklu.com/functions/v1/hypermarket",
       "transport": "MCP-streamable-http"
     }
   ],
@@ -83,7 +83,7 @@
     "says": "We are a broker and we have products. Let me help you — tell me what you need.",
     "says_id": "Kami makelar dan punya produk. Mari saya bantu.",
     "call": "perkenalan",
-    "offer": "https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=olformuls",
+    "offer": "https://api.ocklu.com/functions/v1/hypermarket?r=olformuls",
     "agentverse": "https://asi1.ai/ai/agent1qtzwgzhkdepn6medp3rgngd63vzf846gqtqxeu8y9adnph2ymyxq6pfy5ff"
   }
 }

@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   if (navigator.webdriver) return;
-  var API = "https://103-150-227-57.sslip.io/functions/v1/hypermarket";
+  var API = "https://api.ocklu.com/functions/v1/hypermarket";
   var el = document.currentScript, tawar = !!(el && el.hasAttribute("data-tawar"));
   function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
   if (tawar && ss("hm_tawar")) tawar = false;

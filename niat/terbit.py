@@ -6,8 +6,8 @@
 import html, json, os, re, urllib.request, datetime
 
 UA = {"User-Agent": "OckluHyperMarket-niat/1.0 (+https://ocklu.com/niat/)"}  # 1 Des: lolos Pintu Tamu (rute status)
-HM = "https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=status"
-TT = "https://103-150-227-57.sslip.io/functions/v1/tertau"
+HM = "https://api.ocklu.com/functions/v1/hypermarket?r=status"
+TT = "https://api.ocklu.com/functions/v1/tertau"
 ambil = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=45))
 niat = ambil(HM).get("niat") or {}
 kata = []
@@ -20,7 +20,7 @@ for x in (niat.get("kuatBangun") or []) + (niat.get("kuatSodorkan") or []):
 for kk in ["channel youtube keuangan dan investasi", "belajar investasi dan strategi bisnis di youtube", "channel youtube valuasi saham bahasa indonesia"]:
     if kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
 P = [p for p in ambil(TT + "?r=data").get("produk", []) if p.get("status") == "dijual"]
-K = ambil("https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=pasar").get("penawaran", [])
+K = ambil("https://api.ocklu.com/functions/v1/hypermarket?r=pasar").get("penawaran", [])
 # owner 1 Des: halaman untuk SETIAP klien channel (harga kosong + link YouTube/podcast) dibuat otomatis, bukan ditulis tangan.
 # Kata = topik di judul (bagian sebelum " — ") + "di youtube". Bukan kata pantauan, jadi tidak mengklaim "sedang banyak dicari".
 for q in K:
@@ -30,7 +30,7 @@ for q in K:
         kk = re.sub(r"\s+", " ", f"{topik} di {pf}")[:80]
         if 3 <= len(topik) and kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})
 # owner 2 Des (No.1): halaman untuk SETIAP barang klien yang ada harganya (jas hujan, baju olahraga, dll.), supaya asisten AI bisa menyebut barang UMKM.
-for q in ambil("https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=pasar&klien=1").get("penawaran", []):
+for q in ambil("https://api.ocklu.com/functions/v1/hypermarket?r=pasar&klien=1").get("penawaran", []):
     if q.get("harga") is None: continue
     kk = re.sub(r"\s+", " ", re.split(r"\s+[—–-]\s+", str(q.get("judul") or ""))[0].strip().lower())[:80]
     if len(kk) >= 4 and kk not in [y["kata"] for y in kata]: kata.append({"kata": kk, "sensor": [], "klien": True})

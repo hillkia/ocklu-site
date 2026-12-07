@@ -413,7 +413,7 @@ h1.wm{font-weight:700}
 (function(){
   var g=document.getElementById("etlGrid");if(!g)return;
   var id=/(^|[?&])lang=id/.test(location.search)||((navigator.language||"").slice(0,2)==="id"&&!/(^|[?&])lang=en/.test(location.search));
-  fetch("https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=katalog").then(function(r){return r.json()}).then(function(d){
+  fetch("https://api.ocklu.com/functions/v1/hypermarket?r=katalog").then(function(r){return r.json()}).then(function(d){
     var P=(d.products||[]).filter(function(p){return /^tertau-/.test(p.id)&&(p.checkout||p.order)}).slice(0,6);
     if(!P.length){g.innerHTML='<p class="etlp"><a href="/hypermarket/">'+(id?"Lihat pasar OCKLU →":"See the OCKLU market →")+'</a></p>';return}
     g.textContent="";

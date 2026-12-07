@@ -51,7 +51,7 @@ function riwayatBuru(R,e){e=e||function(x){return String(x==null?"":x).replace(/
 </script>
 <script src="iklan.js"></script>
 <script>
-var API="https://103-150-227-57.sslip.io/functions/v1/hypermarket";
+var API="https://api.ocklu.com/functions/v1/hypermarket";
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function tgl(t){return t?new Date(t).toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"}):"-"}
 var t="";try{t=new URLSearchParams(location.search).get("t")||""}catch(e){}
@@ -93,7 +93,7 @@ if(k.bahasa==="en")document.documentElement.classList.add("en");inggriskan();
 muatLaporan();setInterval(function(){if(!document.hidden)muatLaporan()},15*60000);
 </script>
 <script>
-(function(){var t=new URLSearchParams(location.search).get("t"),A="https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=klien_tagih",B=document.getElementById("bayar"),en=false,cek=null;if(!t)return;
+(function(){var t=new URLSearchParams(location.search).get("t"),A="https://api.ocklu.com/functions/v1/hypermarket?r=klien_tagih",B=document.getElementById("bayar"),en=false,cek=null;if(!t)return;
 function el(n,x){var e=document.createElement(n);if(x)e.textContent=x;return e}
 function post(d){return fetch(A,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(d)}).then(function(r){return r.json()})}
 function judul(k){var hari=new Date().toISOString().slice(0,10),aktif=k.lunas_sampai&&k.lunas_sampai>=hari;
@@ -112,7 +112,7 @@ function tagih(p,k){var o=el("p",en?"Preparing…":"Menyiapkan…");B.append(o);
   var s=el("p",en?"Waiting for payment…":"Menunggu pembayaran…");u.append(s);o.append(u);clearInterval(cek);var lama=k.lunas_sampai;cek=setInterval(function(){post({t:t,cek:1}).then(function(n){if(n.lunas_sampai&&n.lunas_sampai!==lama){clearInterval(cek);gambar(n)}}).catch(function(){})},15000)}).catch(function(){o.textContent=en?"Failed. Please retry.":"Gagal. Coba lagi."})}
 function laku(){var L=document.createElement("div");L.className=B.className;L.style.marginTop="16px";L.innerHTML='<h2>Ada yang beli lewat OCKLU?</h2><p>Ceritakan ke kami. Laporan Anda membantu kami tahu agen mana yang berhasil.</p><form id="lk"><label>Berapa barang terjual</label><input name="jumlah_terjual" type="number" min="0" inputmode="numeric"><label>Total uang (Rp, kira-kira)</label><input name="nilai_rp" type="number" min="0" inputmode="numeric"><label>Pembelinya tahu dari mana?</label><select name="dari"><option value="tidak_tahu">Tidak tahu</option><option value="agen_ai">Agen AI / ChatGPT / Claude</option><option value="halaman_ocklu">Halaman ocklu.com</option><option value="ojol">Kawan Ojol</option><option value="lain">Lainnya</option></select><label>Cerita singkat</label><textarea name="cerita" rows="2" maxlength="600"></textarea><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="boleh_testimoni" style="width:auto"> Boleh dijadikan testimoni (nama usaha ditampilkan)</label><button>Kirim laporan</button></form><p id="lkh"></p>';
  B.parentNode.insertBefore(L,B.nextSibling);L.querySelector("form").onsubmit=function(e){e.preventDefault();var f=new FormData(this),d=Object.fromEntries(f);d.boleh_testimoni=f.get("boleh_testimoni")==="on";d.t=t;var h=document.getElementById("lkh");
- fetch("https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=lapor_laku",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(x){h.textContent=x.galat||"Terima kasih! Laporan terkirim.";if(!x.galat)e.target.reset()}).catch(function(){h.textContent="Gagal mengirim. Coba lagi."})}}
+ fetch("https://api.ocklu.com/functions/v1/hypermarket?r=lapor_laku",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(x){h.textContent=x.galat||"Terima kasih! Laporan terkirim.";if(!x.galat)e.target.reset()}).catch(function(){h.textContent="Gagal mengirim. Coba lagi."})}}
 fetch(A+"&t="+encodeURIComponent(t),{cache:"no-store"}).then(function(r){return r.json()}).then(function(k){if(k.bahasa!=="en")laku();if(!k.mandiri)return;en=k.bahasa==="en";gambar(k);if(location.hash==="#bayar")B.scrollIntoView()}).catch(function(){})})();
 </script>
 <script src="/hm.js" defer></script></body>
