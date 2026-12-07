@@ -1892,7 +1892,7 @@ async function cekRapat() {
     if (!r.ok || !r.aktif) { for (const k of ['hq-rapat-aktif', 'rapat-aktif']) try { localStorage.removeItem(k); } catch {} gambarLayarRP(); return; }
     const h = await fetch(RAPAT_API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ aksi: 'riwayat', kode: a.kode }) }).then((x) => x.json());
     RP.pesan = (h.pesan || []).slice(-12);
-    if (!sbRP) { const { createClient } = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/+esm'); sbRP = createClient('https://njghzieuuopukuagrswu.supabase.co', 'sb_publishable_Flgot78lOen26q5dQDV8JA_4MV_0FSn'); }
+    if (!sbRP) { if (!window.RelayOCKLU) await new Promise((ok, gagal) => { const sc = document.createElement('script'); sc.src = 'https://ocklu.com/rapat/relay.js'; sc.onload = ok; sc.onerror = gagal; document.head.appendChild(sc); }); sbRP = window.RelayOCKLU; }
     if (chanRP) lepasRapat();
     const ch = sbRP.channel('rapat:' + a.kode); ch.kode = a.kode; chanRP = ch;      // cuma nonton: gak di-track, jadi HQ gak kehitung peserta
     ch.on('presence', { event: 'sync' }, () => { RP.hadir = Object.values(ch.presenceState()).map((l) => l[0]).filter(Boolean); aturTamu(); gambarLayarRP(); });
