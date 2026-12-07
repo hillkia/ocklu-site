@@ -2,7 +2,7 @@
    - ganti bahasa id <-> lainnya = muat ulang, karena isi data ditukar di pra.js sebelum app jalan
    - tombol ⭐: early access gratis, nanti $5/bulan + daftar email (Supabase herbal_antre, insert-only) */
 (function(){
-  var SB='https://njghzieuuopukuagrswu.supabase.co/rest/v1/herbal_antre';
+  var SB='https://api.ocklu.com/rest/v1/herbal_antre';
   var KUNCI='sb_publishable_Flgot78lOen26q5dQDV8JA_4MV_0FSn';
   var TX={
     id:{judul:'Early access',gratis:'Gratis sekarang',nanti:'Nanti $5 / bulan',isi:'Semua fitur terbuka selama masa early access. Saat berbayar dimulai, fitur keselamatan (cek campuran berbahaya, pantangan hamil/anak, tabrakan obat) tetap gratis selamanya.',
