@@ -246,7 +246,7 @@ const fD=document.getElementById("fDaftar");
 fD.addEventListener("submit",async e=>{e.preventDefault();const h=document.getElementById("dHasil"),k=document.getElementById("dKirim"),v=id=>document.getElementById(id).value.trim();
   const isi={nama_warung:v("dNama"),pemilik:v("dPemilik"),wa:v("dWa"),area:v("dArea"),patokan:v("dPatokan"),jenis:v("dJenis"),menu:v("dMenu"),kode_ojol:v("dKode"),situs:v("dSitus"),setuju:document.getElementById("dSetuju").checked};
   k.disabled=true;h.hidden=false;h.className="lebar hasil-daftar";h.textContent="Mengirim…";
-  try{const r=await fetch("https://njghzieuuopukuagrswu.supabase.co/functions/v1/warung-daftar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(isi)});const d=await r.json().catch(()=>({}));
+  try{const r=await fetch("https://api.ocklu.com/functions/v1/warung-daftar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(isi)});const d=await r.json().catch(()=>({}));
     if(d.ok){h.className="lebar hasil-daftar ok";h.textContent=d.diperbarui?"Data warung Anda sudah diperbarui. Kami kabari lewat WhatsApp.":d.sudah?"Warung Anda sudah diproses koordinator. Kalau ada yang perlu diubah, kabari ojol pembina atau koordinator.":"Terima kasih, usaha Anda masuk daftar tunggu. Koordinator akan mencarikan ojol pembina di pangkalan terdekat, lalu kami kabari lewat WhatsApp. Selama uji coba tempat terbatas, mohon sabar ya.";fD.reset()}
     else{h.className="lebar hasil-daftar salah";h.textContent=d.galat||"Gagal mengirim. Coba lagi sebentar."}}
   catch{h.className="lebar hasil-daftar salah";h.textContent="Sinyal putus. Coba lagi sebentar."}finally{k.disabled=false}});

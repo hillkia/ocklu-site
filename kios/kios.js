@@ -3,7 +3,7 @@
 (function(){
   'use strict';
 
-  var PINTU = 'https://njghzieuuopukuagrswu.supabase.co/functions/v1/kios-api';
+  var PINTU = 'https://api.ocklu.com/functions/v1/kios-api';
   var JEDA = 5000;
 
   // NAMA kios, bukan kata sandi. Halaman ini terbit di repo publik, jadi apa pun yang ditulis di sini

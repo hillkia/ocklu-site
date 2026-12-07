@@ -105,7 +105,7 @@
   // ===== Kerumunan futures (funding rate + open interest) =====
   // Data dari server awan (fapi/bybit diblokir ISP di Indonesia). Diuji 54 cara sejak 2021:
   // TIDAK ada yang meramal arah. Jadi ini KONTEKS, bukan sinyal.
-  var FUT = "https://njghzieuuopukuagrswu.supabase.co/functions/v1/ramal-fut?simbol=";
+  var FUT = "https://api.ocklu.com/functions/v1/ramal-fut?simbol=";
   var FUT_ADA = ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT", "DOGEUSDT"];
   function zskor(v, h) { var m = 0, i, s = 0; for (i = 0; i < h.length; i++) m += h[i]; m /= h.length;
     for (i = 0; i < h.length; i++) s += (h[i] - m) * (h[i] - m); s = Math.sqrt(s / h.length) || 1e-12; return (v - m) / s; }
@@ -167,7 +167,7 @@
   g.OcRamal.onchain = onchain;
 
   // ===== Polymarket & berita Kroog (lewat awan: polymarket diblokir ISP) =====
-  var SUMBER = "https://njghzieuuopukuagrswu.supabase.co/functions/v1/ramal-sumber";
+  var SUMBER = "https://api.ocklu.com/functions/v1/ramal-sumber";
   g.OcRamal.polymarket = async function (simbol) { return (await fetch(SUMBER + "?jenis=polymarket&simbol=" + simbol)).json(); };
   g.OcRamal.berita = async function (simbol) { return (await fetch(SUMBER + "?jenis=berita&simbol=" + simbol)).json(); };
   g.OcRamal.skor = async function () { return (await fetch(SUMBER + "?jenis=skor")).json(); };

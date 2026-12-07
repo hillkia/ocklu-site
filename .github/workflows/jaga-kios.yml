@@ -15,7 +15,7 @@ jobs:
       - name: Ketuk kios-api
         run: |
           jawab=$(curl -sS -X POST \
-            "https://njghzieuuopukuagrswu.supabase.co/functions/v1/kios-api" \
+            "https://api.ocklu.com/functions/v1/kios-api" \
             -H "Content-Type: application/json" \
             -d '{"aksi":"ping"}')
           echo "$jawab"

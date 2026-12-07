@@ -74,7 +74,7 @@ table.tabel{width:100%;border-collapse:collapse;font:14px/1.4 var(--sans)}
 <main class="bungkus" id="isi"><div class="muat">Memuat…</div></main>
 <footer class="bungkus" id="kaki"></footer>
 <script>
-const API='https://njghzieuuopukuagrswu.supabase.co/functions/v1/kroog-api';
+const API='https://api.ocklu.com/functions/v1/kroog-api';
 const S={get(k){try{return localStorage.getItem('kroog.'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('kroog.'+k,v)}catch(e){}},del(k){try{localStorage.removeItem('kroog.'+k)}catch(e){}}};
 let L=S.get('bahasa')||((navigator.language||'id').toLowerCase().startsWith('id')?'id':'en');
 // PIN owner: dibawa sekali lewat ?pin=..., disimpan di HP ini, lalu dihapus dari alamat

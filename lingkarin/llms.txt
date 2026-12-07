@@ -4,7 +4,7 @@
 
 ## Untuk agen AI
 
-- Server MCP (Streamable HTTP, tanpa login, hanya baca): https://njghzieuuopukuagrswu.supabase.co/functions/v1/lingkarin-mcp
+- Server MCP (Streamable HTTP, tanpa login, hanya baca): https://api.ocklu.com/functions/v1/lingkarin-mcp
 - Alat: `cari_usaha` (kata, area) → `lihat_usaha` (kode) → `susun_pesanan` (kode, pilihan, cara)
 - Data mentah: https://ocklu.com/warung/etalase.json
 

@@ -4,7 +4,7 @@
 
 ## Paid data for agents (x402)
 - [Agent data counter — catalog](https://ocklu.com/agen/x402.json): products, prices, parameters
-- [World news intel](https://njghzieuuopukuagrswu.supabase.co/functions/v1/paviliun-x402?produk=berita): top stories by country (ISO-2) and topic, last 1–72h, merged across outlets, EN/ID titles + summaries, source URLs, verification label. $0.01 per call. Unpaid call returns HTTP 402 with a free top-3 preview.
+- [World news intel](https://api.ocklu.com/functions/v1/paviliun-x402?produk=berita): top stories by country (ISO-2) and topic, last 1–72h, merged across outlets, EN/ID titles + summaries, source URLs, verification label. $0.01 per call. Unpaid call returns HTTP 402 with a free top-3 preview.
 
 ## Marketing skills & service for agents (OCKLU Pemasar)
 - [Live MCP server — OCKLU Hyper Market](https://api.ocklu.com/functions/v1/hypermarket): tools lihat_katalog, detail_produk, cara_beli (returns checkout link; never charges)

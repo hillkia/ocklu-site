@@ -92,7 +92,7 @@ footer button{min-width:52px}#tahan{background:#3b0764;border-color:#a855f7;user
 // Ruang Rapat OCKLU — manusia + pekerja AI. Suara manusia: WebRTC langsung antar peserta.
 // Suara AI: dibacain di tiap HP pakai suara bawaan perangkat. Otak + catatan: Edge Function rapat-api.
 // JUJUR: pekerja AI cuma ngomong dari potret HQ waktu rapat dibikin; otak mati = bilang mati.
-const API = 'https://njghzieuuopukuagrswu.supabase.co/functions/v1/rapat-api';
+const API = 'https://api.ocklu.com/functions/v1/rapat-api';
 const SB = supabase.createClient('https://njghzieuuopukuagrswu.supabase.co', 'sb_publishable_Flgot78lOen26q5dQDV8JA_4MV_0FSn');
 const ICE = [{ urls: ['stun:stun.l.google.com:19302', 'stun:stun1.l.google.com:19302'] }, { urls: 'stun:stun.cloudflare.com:3478' }];
 const $ = (id) => document.getElementById(id);

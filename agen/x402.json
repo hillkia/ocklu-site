@@ -9,7 +9,7 @@
  "products": [
   {
    "id": "berita",
-   "url": "https://njghzieuuopukuagrswu.supabase.co/functions/v1/paviliun-x402?produk=berita",
+   "url": "https://api.ocklu.com/functions/v1/paviliun-x402?produk=berita",
    "method": "GET",
    "params": {
     "negara": "ISO-3166 alpha-2 country, optional (40 countries tracked)",

@@ -188,7 +188,7 @@ function aturWaktu() { W.aturWaktu(malam); document.documentElement.dataset.tema
 
 // ================================================================== DATA
 const AWAN = !["localhost", "127.0.0.1"].includes(location.hostname);
-const URL_FN = "https://njghzieuuopukuagrswu.supabase.co/functions/v1";
+const URL_FN = "https://api.ocklu.com/functions/v1";
 let KUNCI = "";
 try { const m = location.hash.match(/kunci=([0-9a-f]{20,})/); if (m) { localStorage.setItem("pav_kunci", m[1]); history.replaceState(null, "", location.pathname); } KUNCI = localStorage.getItem("pav_kunci") || ""; } catch {}
 async function ambilData() {
@@ -262,7 +262,7 @@ function tampil(id, gulirAtas) {
   if (gulirAtas) isi.scrollTop = 0;
 }
 
-const URL_KASIR = "https://njghzieuuopukuagrswu.supabase.co/functions/v1/paviliun-x402";
+const URL_KASIR = "https://api.ocklu.com/functions/v1/paviliun-x402";
 function kasir() {
   const k = D.kasir || {}; const ada = /^0x[0-9a-fA-F]{40}$/.test(k.payto || "");
   const baris = (k.terakhir || []).map((b) => `<tr><td>${esc((b.dibuat || "").slice(5, 16).replace("T", " "))}</td><td><span class="chip ${b.status === "lunas" ? "giok" : b.status === "tunda-cek" ? "emas" : "merah"}">${esc(b.status)}</span></td>

@@ -224,7 +224,7 @@ import * as THREE from 'three';
 /* ============ PENYIMPANAN (sama persis dengan AntiokhiaKids) ============ */
 // Mode publik (link HP di ocklu.com): tidak ada server → isi aman dari snapshot.json, sisanya tersimpan di HP sendiri
 // Server: (1) server laptop/WiFi (/api) kalau ada, (2) server awan Supabase untuk link HP, (3) snapshot kalau dua-duanya mati
-const AWAN = 'https://njghzieuuopukuagrswu.supabase.co/functions/v1/anakgusti-api';
+const AWAN = 'https://api.ocklu.com/functions/v1/anakgusti-api';
 let ADA_SERVER = null, MODE = 'snapshot', SNAP = null;
 async function cekServer() {
   if (ADA_SERVER !== null) return ADA_SERVER;

@@ -147,7 +147,7 @@ const ob=$("obrolan");
 function tulis(kelas,teks,siapa){const d=document.createElement("div");d.className="msg "+kelas;if(siapa){const s=document.createElement("span");s.className="siapa";s.textContent=siapa;d.appendChild(s)}const t=document.createElement("span");t.textContent=teks;d.appendChild(t);ob.appendChild(d);d.scrollIntoView({block:"nearest",behavior:"smooth"});return t}
 function ucap(teks){if(!$("suara").checked||!("speechSynthesis" in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(teks);const v=suaraID();if(v)u.voice=v;u.lang="id-ID";speechSynthesis.speak(u)}catch{}}
 Object.keys(SIAP).forEach(q=>{const b=document.createElement("button");b.textContent=q;b.onclick=()=>{main=false;clearTimeout(tm);tulis("tanya",q);tulis("jawab",SIAP[q],"Bang Jibi · dari aturan program");ucap(SIAP[q])};$("chips").appendChild(b)});
-let riwayat=[];const API="https://njghzieuuopukuagrswu.supabase.co/functions/v1/warung-tanya";
+let riwayat=[];const API="https://api.ocklu.com/functions/v1/warung-tanya";
 $("fKirim").addEventListener("submit",async e=>{e.preventDefault();const q=$("tanya").value.trim();if(!q)return;$("tanya").value="";main=false;clearTimeout(tm);
   tulis("tanya",q);const el=tulis("jawab","Mikir sebentar…","Bang Jibi · jawaban AI dari aturan program");const tombol=e.submitter;if(tombol)tombol.disabled=true;
   try{const r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({tanya:q,riwayat:riwayat.slice(-4)})});const d=await r.json().catch(()=>({}));

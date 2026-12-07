@@ -504,7 +504,7 @@ async function ambilBerita(){
   try{
     // utama: langsung dari Kroog di awan (jalan walau laptop owner mati); cadangan: berita.json di situs
     let d=null;
-    for(const u of ['https://njghzieuuopukuagrswu.supabase.co/functions/v1/kroog-api?v=ojol','berita.json']){
+    for(const u of ['https://api.ocklu.com/functions/v1/kroog-api?v=ojol','berita.json']){
       try{const r=await fetch(u,{cache:'no-store'});if(r.ok){d=await r.json();if(d&&Array.isArray(d.berita)&&d.berita.length)break}}catch(e){}
     }
     if(!d||!Array.isArray(d.berita))return;

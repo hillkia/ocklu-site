@@ -1804,7 +1804,7 @@ cv.addEventListener('pointerup', lepasJari); cv.addEventListener('pointercancel'
 // Gedung ini = meja rapatnya di HQ: pekerja AI duduk, tamu yang lagi gabung ikut muncul di kursi,
 // omongan mereka keluar jadi balon, dan layar nampilin rapat yang LAGI jalan (dibaca langsung, gak dikarang).
 const RAPAT_WEB = AWAN ? '/rapat/' : 'https://ocklu.com/rapat/';
-const RAPAT_API = 'https://njghzieuuopukuagrswu.supabase.co/functions/v1/rapat-api';
+const RAPAT_API = 'https://api.ocklu.com/functions/v1/rapat-api';
 let RPT = null, layarRP = null, kursiRP = [], pekerjaRP = new Map(), tamuRP = new Map(), chanRP = null, sbRP = null;
 const RP = { hadir: [], pesan: [], mikir: [] };
 const rpPilih = () => { try { return JSON.parse(localStorage.getItem('hq-rapat-pilih') || 'null'); } catch { return null; } };
