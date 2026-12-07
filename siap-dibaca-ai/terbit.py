@@ -4,7 +4,7 @@
 import html, json, pathlib, re, urllib.parse, urllib.request
 
 DIR = pathlib.Path(__file__).resolve().parent
-req = urllib.request.Request("https://njghzieuuopukuagrswu.supabase.co/functions/v1/siapdibaca?r=data", headers={"User-Agent": "OCKLU-terbit/1.0 (+https://ocklu.com/siap-dibaca-ai/)"})
+req = urllib.request.Request("https://103-150-227-57.sslip.io/functions/v1/siapdibaca?r=data", headers={"User-Agent": "OCKLU-terbit/1.0 (+https://ocklu.com/siap-dibaca-ai/)"})
 D = json.load(urllib.request.urlopen(req, timeout=30))
 P = {p["id"]: p for p in D["paket"]}
 e = html.escape

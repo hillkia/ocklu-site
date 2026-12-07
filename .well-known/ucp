@@ -8,7 +8,7 @@
           "spec": "https://ucp.dev/2026-08-25/specification/overview",
           "transport": "rest",
           "schema": "https://ucp.dev/2026-08-25/services/shopping/rest.openapi.json",
-          "endpoint": "https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket/ucp"
+          "endpoint": "https://103-150-227-57.sslip.io/functions/v1/hypermarket/ucp"
         }
       ]
     },
@@ -33,7 +33,7 @@
           "spec": "https://ucp.dev/2026-08-25/specification/permalink",
           "schema": "https://ucp.dev/2026-08-25/schemas/shopping/permalink.json",
           "config": {
-            "endpoint": "https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket/ucp/buy"
+            "endpoint": "https://103-150-227-57.sslip.io/functions/v1/hypermarket/ucp/buy"
           }
         }
       ]

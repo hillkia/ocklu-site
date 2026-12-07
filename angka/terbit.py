@@ -4,7 +4,7 @@
 # supaya terbaca asisten AI. Dijalankan workflow tertau-produk tiap 3 jam; bulan ini + bulan lalu.
 import datetime, html, json, urllib.request
 
-API = "https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket?r=indeks"
+API = "https://103-150-227-57.sslip.io/functions/v1/hypermarket?r=indeks"
 UA = {"User-Agent": "OCKLU-angka/1.0 (+https://ocklu.com/angka/)"}
 ambil = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=45))
 now = ambil(API)
@@ -55,7 +55,7 @@ out = f"""<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name=
 <h2>Alat yang paling sering dipakai agen</h2><ul>{alat_h}</ul>
 <h2>Asal kunjungan (8 terbesar)</h2><ul>{plat_h}</ul><p class=k>"Agen tak dikenal" = agen yang tidak menyebut nama. "Claude (pengguna)" = asisten Claude yang dipakai orang.</p>
 <h2>Yang sedang naik dicari</h2><ul>{kata_h}</ul>
-<p class=k>Cara hitung: agregat dari catatan server, tanpa data pribadi. Data mentah (JSON): <a href="{API}">indeks</a>. Agen AI bisa memakai server MCP kami: <code>https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket</code>.</p>
+<p class=k>Cara hitung: agregat dari catatan server, tanpa data pribadi. Data mentah (JSON): <a href="{API}">indeks</a>. Agen AI bisa memakai server MCP kami: <code>https://103-150-227-57.sslip.io/functions/v1/hypermarket</code>.</p>
 </main></body></html>"""
 open("angka/index.html", "w").write(out)
 print("angka:", now["bulan"], f(now.get("kunjungan")), "kunjungan,", lunas, "lunas")

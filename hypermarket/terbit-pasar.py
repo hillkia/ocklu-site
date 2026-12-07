@@ -5,7 +5,7 @@
 # Kontak penjual tidak pernah ada di sini (rute ?r=pasar hanya memberi kolom publik). Tanpa stempel waktu: commit hanya kalau ada perubahan.
 import html, json, pathlib, urllib.request
 
-API = "https://njghzieuuopukuagrswu.supabase.co/functions/v1/hypermarket"
+API = "https://103-150-227-57.sslip.io/functions/v1/hypermarket"
 req = urllib.request.Request(API + "?r=pasar", headers={"User-Agent": "OCKLU-terbit/1.0 (+https://ocklu.com/hypermarket/pasar/)"})
 P = json.load(urllib.request.urlopen(req, timeout=30)).get("penawaran", [])
 e = html.escape

@@ -1,7 +1,7 @@
 // Kartu Siap Dibaca AI: tampilkan data terbaru + editor dari HP (link edit pribadi ?edit=… atau perangkat owner OCKLU).
 (function () {
   var main = document.querySelector("[data-kartu]"); if (!main) return;
-  var API = "https://njghzieuuopukuagrswu.supabase.co/functions/v1/siapdibaca", slug = main.getAttribute("data-kartu");
+  var API = "https://103-150-227-57.sslip.io/functions/v1/siapdibaca", slug = main.getAttribute("data-kartu");
   var kunci = new URLSearchParams(location.search).get("edit") || "", owner = "";
   try { owner = localStorage.getItem("pj_kunci") || ""; if (kunci) sessionStorage.setItem("kartu_edit_" + slug, kunci); else kunci = sessionStorage.getItem("kartu_edit_" + slug) || ""; } catch (_) {}
   if (kunci) try { history.replaceState(null, "", location.pathname); } catch (_) {}
