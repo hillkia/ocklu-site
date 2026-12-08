@@ -70,7 +70,7 @@ for k in kata:
         {"@type": "WebPage", "name": k["kata"], "url": f"https://ocklu.com/niat/{s}/", "inLanguage": "id", "dateModified": hari,
          "publisher": {"@type": "Organization", "name": "OCKLU", "url": "https://ocklu.com/"}}] + [
         {"@type": "Product", "name": p["nama"], "description": (p.get("deskripsi") or "")[:500], "brand": {"@type": "Brand", "name": "OCKLU TerTau"},
-         "url": f"https://ocklu.com/tertau/produk/#produk-{p['id']}",
+         "url": f"https://tertau.ocklu.com/produk/#produk-{p['id']}",
          "offers": {"@type": "Offer", "price": f"{float(p['harga']):.2f}", "priceCurrency": p["mata_uang"], "availability": "https://schema.org/InStock",
                     "url": f"{TT}?r=beli&id={p['id']}", "seller": {"@type": "Organization", "name": "OCKLU"}}} for p in cocok]}
     gm = sorted([(skor(k["kata"], {"nama": g[0]}), g) for g in G], key=lambda x: -x[0])

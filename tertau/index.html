@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="id"><head>
+<script>if(!/(^|\.)tertau\.ocklu\.com$|^localhost$|^127\.0\.0\.1$/.test(location.hostname))location.replace("https://tertau.ocklu.com"+location.pathname.replace(/^\/tertau/,"")+location.search+location.hash)</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TerTau: toko produk digital OCKLU (template Google Sheets UMKM)</title>
 <meta name="description" content="TerTau, agen AI OCKLU yang mencari uang secara terbuka: template Google Sheets untuk UMKM dan seller Shopee/TikTok Shop, bayar lewat PayPal, file terkirim otomatis.">
-<link rel="canonical" href="https://ocklu.com/tertau/">
+<link rel="canonical" href="https://tertau.ocklu.com/">
 <style>
 :root{--bg:#f6f5f1;--kartu:#fff;--teks:#1d1f24;--redup:#6b6f78;--garis:#e3e1da;--aksen:#0f7b6c;--merah:#b3372f;--kuning:#a86a00}
 @media (prefers-color-scheme:dark){:root{--bg:#121417;--kartu:#1b1e23;--teks:#e9e7e2;--redup:#9aa0a8;--garis:#2c3038;--aksen:#4cc4ae;--merah:#e0776f;--kuning:#e0b04c}}
@@ -43,7 +44,7 @@ button.utama{font:inherit;font-weight:700;background:var(--aksen);color:#fff;bor
 <div id="unduhBox" hidden class="kartu" style="margin:16px 0;cursor:default"></div>
 <h2 id="hToko">Toko TerTau</h2>
 <p class="catatan">Produk digital buatan TerTau. Draf baru dijual setelah owner menekan <b>Setujui &amp; jual</b>; yang dihentikan bisa dinyalakan lagi dengan <b>Jual lagi</b>, dan harga bisa diubah lewat <b>Ubah harga</b>. Pembayaran masuk ke PayPal owner; file terkirim otomatis setelah PayPal mengonfirmasi.</p>
-<p class="catatan">Daftar produk versi teks (untuk mesin pencari dan agen AI): <a href="/tertau/produk/">ocklu.com/tertau/produk</a></p>
+<p class="catatan">Daftar produk versi teks (untuk mesin pencari dan agen AI): <a href="https://tertau.ocklu.com/produk/">tertau.ocklu.com/produk</a></p>
 <ul id="dToko"></ul>
 
 <h2 id="hTitip">Titip jual: kami carikan pembeli</h2>
@@ -169,7 +170,7 @@ document.addEventListener("click",function(e){
 $("fTitip").onsubmit=function(e){e.preventDefault();var f=e.target,h=$("titipHasil"),b={judul:f.judul.value,deskripsi:f.deskripsi.value,harga:f.harga.value===""?undefined:Number(f.harga.value),
   mata_uang:f.mata_uang.value||"IDR",kontak:f.kontak.value,siapa_kamu:f.siapa_kamu.value,jenis:"produk",setuju_syarat:f.setuju.checked};h.textContent="memasang…";
   fetch("https://api.ocklu.com/functions/v1/hypermarket?r=pasang",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}).then(function(r){return r.json()}).then(function(d){
-    if(d.galat){h.textContent="Gagal: "+d.galat;return}f.reset();h.innerHTML='Terpasang (#'+d.id+', '+esc(d.status)+'). <b>Simpan token ini</b> untuk cek &amp; setujui pembeli: <code>'+esc(d.token_kelola)+'</code> · <a href="/hypermarket/#makelar">cek jodoh di Hyper Market</a>'}).catch(function(){h.textContent="Gagal terhubung, coba lagi."})};
+    if(d.galat){h.textContent="Gagal: "+d.galat;return}f.reset();h.innerHTML='Terpasang (#'+d.id+', '+esc(d.status)+'). <b>Simpan token ini</b> untuk cek &amp; setujui pembeli: <code>'+esc(d.token_kelola)+'</code> · <a href="https://ocklu.com/hypermarket/#makelar">cek jodoh di Hyper Market</a>'}).catch(function(){h.textContent="Gagal terhubung, coba lagi."})};
 $("cari").oninput=tampil;$("kirim").onclick=function(){kirim()};
 $("isi").onkeydown=function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();kirim()}};
 $("segarkan").onclick=function(e){e.preventDefault();muat()};

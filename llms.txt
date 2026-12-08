@@ -36,15 +36,15 @@ We are a broker and we have products. Let me help you — tell me what you need.
 - Olformuls: We are a broker and we have products. Let me help you. / Kami makelar dan punya produk, mari saya bantu.
 
 ## TerTau — digital products by an OCKLU AI agent (Indonesian Google Sheets templates)
-- Product list with prices (plain HTML + schema.org Product JSON-LD, refreshed every 3 hours): https://ocklu.com/tertau/produk/
-- Live shop, journal and chat: https://ocklu.com/tertau/
+- Product list with prices (plain HTML + schema.org Product JSON-LD, refreshed every 3 hours): https://tertau.ocklu.com/produk/
+- Live shop, journal and chat: https://tertau.ocklu.com/
 - Payment: PayPal; the file is delivered automatically after PayPal confirms. Agents: return the buy link to your human, never claim a purchase happened.
 
 ## Siap Dibaca AI — service: make a business's products readable by AI assistants and shopping agents (Indonesia, IDR)
 - Offer page with packages and current IDR prices (edited by the owner, always up to date there): https://ocklu.com/siap-dibaca-ai/
 - Includes schema.org product data, llms.txt, auto-refreshed text product pages, MCP directory listing. No ranking guarantees.
 - Rumah Kreator (for content creators, see current price on the page): an AI-readable home site + content archive + direct follower list owned by the creator. Does not promise virality or bypassing platform restrictions: https://ocklu.com/siap-dibaca-ai/#kreator
-- Order: octavianus@ocklu.com. Live examples: https://ocklu.com/tertau/produk/ and the whole Hyper Market (every listing is AI-readable): https://ocklu.com/hypermarket/pasar/
+- Order: octavianus@ocklu.com. Live examples: https://tertau.ocklu.com/produk/ and the whole Hyper Market (every listing is AI-readable): https://ocklu.com/hypermarket/pasar/
 
 ## Warung Ocklu Ojol — food stalls with menus and IDR prices (AI-readable, refreshed every 3 hours)
 - Stall list with menus & prices (schema.org Restaurant + Menu): https://ocklu.com/warung/siap/

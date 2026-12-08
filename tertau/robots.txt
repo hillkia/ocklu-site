@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tertau.ocklu.com/sitemap.xml

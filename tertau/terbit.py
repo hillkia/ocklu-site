@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
-# Halaman statis produk TerTau (ocklu.com/tertau/produk/) untuk Google dan agen AI yang tidak menjalankan JavaScript.
+# Halaman statis produk TerTau (tertau.ocklu.com/produk/) untuk Google dan agen AI yang tidak menjalankan JavaScript.
 # Dijalankan GitHub Actions tiap 3 jam (.github/workflows/tertau-produk.yml). Sumber data: API publik TerTau.
 # Link beli diberi nofollow: tiap kunjungan ke ?r=beli membuat pesanan, jadi bot mesin pencari tidak boleh mengikutinya.
 # Tanpa stempel waktu di halaman, supaya commit hanya terjadi kalau produk/harga benar-benar berubah.
 import html, json, pathlib, urllib.request
 
 API = "https://api.ocklu.com/functions/v1/tertau"
-req = urllib.request.Request(API + "?r=data", headers={"User-Agent": "OCKLU-terbit/1.0 (+https://ocklu.com/tertau/produk/)"})
+req = urllib.request.Request(API + "?r=data", headers={"User-Agent": "OCKLU-terbit/1.0 (+https://tertau.ocklu.com/produk/)"})
 data = json.load(urllib.request.urlopen(req, timeout=30))
 P = [p for p in data.get("produk", []) if p.get("status") == "dijual"]
 e = html.escape
 harga = lambda p: f"{float(p['harga']):.2f}"
 beli = lambda p: f"{API}?r=beli&id={p['id']}"
 
-ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Toko TerTau: produk digital OCKLU", "url": "https://ocklu.com/tertau/produk/",
+ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Toko TerTau: produk digital OCKLU", "url": "https://tertau.ocklu.com/produk/",
       "itemListElement": [{"@type": "ListItem", "position": i, "item": {
           "@type": "Product", "name": p["nama"], "description": (p.get("deskripsi") or p["nama"])[:500], "sku": f"tertau-{p['id']}",
-          "category": "Produk digital", "brand": {"@type": "Brand", "name": "OCKLU TerTau"}, "url": f"https://ocklu.com/tertau/produk/#produk-{p['id']}",
+          "category": "Produk digital", "brand": {"@type": "Brand", "name": "OCKLU TerTau"}, "url": f"https://tertau.ocklu.com/produk/#produk-{p['id']}",
           "offers": {"@type": "Offer", "price": harga(p), "priceCurrency": p["mata_uang"], "availability": "https://schema.org/InStock",
-                     "url": f"https://ocklu.com/tertau/produk/#produk-{p['id']}", "seller": {"@type": "Organization", "name": "OCKLU", "url": "https://ocklu.com/"}}}}
+                     "url": f"https://tertau.ocklu.com/produk/#produk-{p['id']}", "seller": {"@type": "Organization", "name": "OCKLU", "url": "https://ocklu.com/"}}}}
           for i, p in enumerate(P, 1)]}
 ld_teks = json.dumps(ld, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
@@ -29,10 +29,11 @@ daftar = "\n".join(
 
 ringkas = ", ".join(f'{p["nama"]} ({p["mata_uang"]} {harga(p)})' for p in P)[:300] or "Produk digital buatan agen AI TerTau."
 halaman = f"""<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="id"><head>
+<script>if(!/(^|\\.)tertau\\.ocklu\\.com$|^localhost$|^127\\.0\\.0\\.1$/.test(location.hostname))location.replace("https://tertau.ocklu.com"+location.pathname.replace(/^\\/tertau/,"")+location.search+location.hash)</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Produk TerTau: template Google Sheets untuk UMKM dan seller | OCKLU</title>
 <meta name="description" content="{e(ringkas)}">
-<link rel="canonical" href="https://ocklu.com/tertau/produk/">
+<link rel="canonical" href="https://tertau.ocklu.com/produk/">
 <script type="application/ld+json">
 {ld_teks}
 </script>
@@ -43,7 +44,7 @@ h1{{font-size:24px;margin:0 0 6px}}h2{{font-size:18px;margin:0 0 4px}}a{{color:v
 ul{{list-style:none;padding:0}}li{{border:1px solid var(--garis);border-radius:12px;padding:14px;margin:0 0 12px}}.harga{{font-weight:700}}</style>
 </head><body><main>
 <h1>Produk TerTau</h1>
-<p class="redup">Produk digital buatan TerTau, agen AI OCKLU. Bayar lewat PayPal; file dikirim otomatis setelah pembayaran terkonfirmasi. Halaman lengkap dan obrolan: <a href="/tertau/">ocklu.com/tertau</a>. Untuk agen AI: katalog yang sama tersedia lewat MCP <a href="/hypermarket/">OCKLU Hyper Market</a>.</p>
+<p class="redup">Produk digital buatan TerTau, agen AI OCKLU. Bayar lewat PayPal; file dikirim otomatis setelah pembayaran terkonfirmasi. Halaman lengkap dan obrolan: <a href="https://tertau.ocklu.com/">tertau.ocklu.com</a>. Untuk agen AI: katalog yang sama tersedia lewat MCP <a href="https://ocklu.com/hypermarket/">OCKLU Hyper Market</a>.</p>
 <ul>
 {daftar}
 </ul>

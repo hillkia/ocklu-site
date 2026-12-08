@@ -1,4 +1,4 @@
-# Halaman siap dibaca AI: produk TerTau (ocklu.com/tertau/produk/) dan pasar Hyper Market (ocklu.com/hypermarket/pasar/).
+# Halaman siap dibaca AI: produk TerTau (tertau.ocklu.com/produk/) dan pasar Hyper Market (ocklu.com/hypermarket/pasar/).
 # Diperbarui tiap 3 jam dari API publik TerTau; commit hanya kalau produk/harga berubah. Jalan walau laptop owner mati.
 name: tertau-produk
 
