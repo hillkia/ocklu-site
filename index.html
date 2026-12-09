@@ -40,6 +40,9 @@ body:after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:50;o
 .lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
 .lang button{background:none;border:0;color:var(--muted);font:600 12px Inter;padding:7px 12px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--cream);color:var(--ink)}
+.ke-semraya{margin-left:auto;margin-right:10px;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 13px;border:1px solid var(--line);border-radius:99px;color:var(--cream);font:600 12px Inter;text-decoration:none}
+.ke-semraya svg{width:14px;height:14px;fill:currentColor}
+.ke-semraya:hover{border-color:var(--cream)}
 .prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--teal),var(--orange),var(--mustard));z-index:45;width:0}
 
 /* intro */
@@ -153,6 +156,7 @@ h1.wm{font-weight:700}
 <div class="prog" id="prog"></div>
 <header class="bar">
   <a class="brand disp" href="/"><img src="/sinema/img/logo.jpg" alt=""><span><b>O</b><b>C</b><b>K</b><b>L</b><b>U</b></span></a>
+  <a class="ke-semraya" href="https://semraya.ocklu.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>Semraya</a>
   <div class="lang" role="group" aria-label="Language / Bahasa">
     <button data-l="en" aria-pressed="true">EN</button><button data-l="id" aria-pressed="false">ID</button>
   </div>

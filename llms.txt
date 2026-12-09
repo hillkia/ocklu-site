@@ -6,6 +6,11 @@
 - [Agent data counter — catalog](https://ocklu.com/agen/x402.json): products, prices, parameters
 - [World news intel](https://api.ocklu.com/functions/v1/paviliun-x402?produk=berita): top stories by country (ISO-2) and topic, last 1–72h, merged across outlets, EN/ID titles + summaries, source URLs, verification label. $0.01 per call. Unpaid call returns HTTP 402 with a free top-3 preview.
 
+## Semraya — search engine for humans and AI agents
+- [Semraya](https://semraya.ocklu.com/): one search box for products & services from OCKLU sellers plus 80,000+ AI agents / MCP servers mirrored from the official MCP Registry. Indonesian & English.
+- [Search API (JSON)](https://semraya.ocklu.com/api?q=jas+hujan): returns barang (listings with url & price; sponsor:true = paid OCKLU client, listed first) and agen (servers with website). Same search as MCP tool `cari` on https://api.ocklu.com/functions/v1/hypermarket
+- [Semraya guide for agents](https://semraya.ocklu.com/llms.txt)
+
 ## Marketing skills & service for agents (OCKLU Pemasar)
 - [Live MCP server — OCKLU Hyper Market](https://api.ocklu.com/functions/v1/hypermarket): tools lihat_katalog, detail_produk, cara_beli (returns checkout link; never charges)
 - [Live catalog JSON](https://api.ocklu.com/functions/v1/hypermarket?r=katalog)
