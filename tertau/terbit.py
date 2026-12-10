@@ -59,6 +59,7 @@ ul{{list-style:none;padding:0}}li{{border:1px solid var(--garis);border-radius:1
 DIR = pathlib.Path(__file__).resolve().parent
 asal_js = halaman[halaman.index("</main><script>") + 7: halaman.rindex("</script>") + 9]
 kepala = halaman[halaman.index("<style>"): halaman.index("</style>") + 8]
+berubah = []  # alamat yang baru/berubah → dikabarkan ke IndexNow (Bing, Copilot, Yandex) di akhir
 lama = {d.name for d in (DIR / "produk").iterdir() if d.is_dir()} if (DIR / "produk").exists() else set()
 for p in P:
     ldp = {"@context": "https://schema.org", "@type": "Product", "name": p["nama"], "description": (p.get("deskripsi") or p["nama"])[:1000], "sku": f"tertau-{p['id']}",
@@ -88,7 +89,7 @@ for p in P:
 """
     f = DIR / "produk" / slug(p) / "index.html"
     f.parent.mkdir(parents=True, exist_ok=True)
-    if not f.exists() or f.read_text(encoding="utf-8") != isi: f.write_text(isi, encoding="utf-8")
+    if not f.exists() or f.read_text(encoding="utf-8") != isi: f.write_text(isi, encoding="utf-8"); berubah.append(hal(p))
     lama.discard(slug(p))
 for d in lama:  # produk yang tidak dijual lagi: halamannya dihapus (sumber kebenaran = API)
     for x in (DIR / "produk" / d).iterdir(): x.unlink()
@@ -105,3 +106,13 @@ if out.exists() and out.read_text(encoding="utf-8") == halaman:
 else:
     out.write_text(halaman, encoding="utf-8")
     print(f"diperbarui ({len(P)} produk)")
+# 10 Des (owner): produk baru/berubah otomatis dikabarkan ke IndexNow. Kunci publik ada di tertau.ocklu.com/<kunci>.txt. Gagal tidak menghentikan apa pun.
+KUNCI_IN = "95a57736085f8457ae85acde1715d24b"
+if berubah:
+    berubah.append("https://tertau.ocklu.com/produk/")
+    try:
+        r = urllib.request.urlopen(urllib.request.Request("https://api.indexnow.org/indexnow", method="POST", headers={"content-type": "application/json; charset=utf-8"},
+            data=json.dumps({"host": "tertau.ocklu.com", "key": KUNCI_IN, "keyLocation": f"https://tertau.ocklu.com/{KUNCI_IN}.txt", "urlList": berubah[:10000]}).encode()), timeout=20)
+        print(f"IndexNow: {r.status} untuk {len(berubah)} alamat")
+    except Exception as x:
+        print(f"IndexNow gagal (dilewati): {x}")
