@@ -48,7 +48,7 @@ ul{{list-style:none;padding:0}}li{{border:1px solid var(--garis);border-radius:1
 <ul>
 {daftar}
 </ul>
-</main></body></html>
+</main><script>/* 10 Des: pencatat asal pembeli (src/utm_source, domain perujuk, halaman masuk) ditempel ke link beli TerTau. Tanpa cookie, hanya sessionStorage. */(function(){{try{{var k="ocklu_asal",a=null;try{{a=sessionStorage.getItem(k)}}catch(e){{}}if(!a){{var s=new URLSearchParams(location.search),src=(s.get("src")||s.get("utm_source")||"").replace(/[^\\w.-]/g,"").slice(0,30),r="";try{{r=document.referrer?new URL(document.referrer).hostname:""}}catch(e){{}}if(r===location.hostname)r="";a="src="+(src||"-")+";dari="+(r.replace(/[^\\w.-]/g,"").slice(0,60)||"-")+";masuk="+(location.pathname.replace(/[^\\w\\/.-]/g,"").slice(0,40)||"/");try{{sessionStorage.setItem(k,a)}}catch(e){{}}}}var tempel=function(e){{var t=e.target&&e.target.closest&&e.target.closest("a[href*='/functions/v1/tertau?r=beli']");if(t&&t.href.indexOf("asal=")<0)t.href+="&asal="+encodeURIComponent(a)}};["click","auxclick","contextmenu"].forEach(function(n){{document.addEventListener(n,tempel,true)}})}}catch(e){{}}}})();</script></body></html>
 """
 out = pathlib.Path(__file__).resolve().parent / "produk" / "index.html"
 out.parent.mkdir(exist_ok=True)
