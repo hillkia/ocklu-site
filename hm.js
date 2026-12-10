@@ -63,6 +63,29 @@
     });
     isi.scrollTop = isi.scrollHeight;
   }
+  // 10 Des (owner): kolom kontak opsional di bawah jawaban MARKUS (tanya harga/mau jual/tidak ketemu). Langsung ke tim OCKLU, tanpa AI.
+  var formBalas = null;
+  function mintaBalas(pesan) {
+    if (ss("hm_kontak_ok")) return; // kontak sudah dikirim di sesi tab ini
+    if (formBalas && formBalas.parentNode) formBalas.parentNode.removeChild(formBalas); // satu form saja, di bawah jawaban terakhir
+    var en = /^en/i.test(document.documentElement.lang || navigator.language || "");
+    var f = document.createElement("form"); f.style.cssText = "display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px;max-width:88%";
+    var k = document.createElement("input"); k.type = "text"; k.maxLength = 120; k.autocomplete = "email";
+    k.placeholder = en ? "WhatsApp or email (optional)" : "WhatsApp atau email (opsional)"; k.setAttribute("aria-label", k.placeholder);
+    k.style.cssText = "flex:1 1 160px;min-width:0;padding:8px 10px;border-radius:10px;font:inherit;color:inherit;border:1px solid " + (gelapO ? "#3a3f48" : "#cfccc3") + ";background:" + (gelapO ? "#14171b" : "#fff");
+    var j = document.createElement("input"); j.name = "situs_web"; j.tabIndex = -1; j.autocomplete = "off"; j.setAttribute("aria-hidden", "true"); j.style.cssText = "position:absolute;left:-9999px;width:1px;height:1px";
+    var b = document.createElement("button"); b.type = "submit"; b.textContent = en ? "Ask for a reply" : "Minta dibalas";
+    b.style.cssText = "padding:8px 12px;border:0;border-radius:10px;font:600 13px " + F + ";color:#fff;cursor:pointer;background:" + aksenO;
+    var s = document.createElement("div"); s.style.cssText = "flex-basis:100%;font-size:11.5px;opacity:.7"; s.setAttribute("aria-live", "polite");
+    s.textContent = en ? "Only used to reply to you, never shown publicly." : "Hanya untuk membalas Anda, tidak ditampilkan ke publik.";
+    f.appendChild(k); f.appendChild(j); f.appendChild(b); f.appendChild(s); isi.appendChild(f); formBalas = f; isi.scrollTop = isi.scrollHeight;
+    f.onsubmit = function (e) {
+      e.preventDefault(); var v = k.value.trim(); if (!v || b.disabled) return; b.disabled = true;
+      fetch(API + "?r=tanya", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ pesan: pesan, kontak_saja: v, situs_web: j.value, riwayat: riw.slice(-6), halaman: location.pathname.slice(0, 120), hl: en ? "en" : "id" }) })
+        .then(function (r) { return r.json(); }).then(function (x) { s.textContent = x.pesan || x.galat || "?"; if (x.ok) { k.disabled = true; ss("hm_kontak_ok", "1"); } else b.disabled = false; })
+        .catch(function () { s.textContent = en ? "Connection failed. Try again." : "Sambungan gagal. Coba lagi."; b.disabled = false; });
+    };
+  }
   function buka() {
     if (pn) { pn.style.display = pn.style.display === "none" ? "flex" : "none"; if (pn.style.display !== "none") inp.focus(); return; }
     pn = document.createElement("section"); pn.setAttribute("aria-label", "Obrolan dengan MARKUS, penjual OCKLU");
@@ -90,7 +113,7 @@
       fetch(API + "?r=tanya", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ pesan: t, riwayat: riw.slice(-6), halaman: location.pathname.slice(0, 120) }) })
         .then(function (r) { return r.json(); }).then(function (d) {
           var j = d.jawab || d.galat || "Maaf, saya belum bisa menjawab. Coba lagi sebentar.";
-          baris("markus", j, d.tawaran); riw.push({ dari: "saya", isi: t }); riw.push({ dari: "markus", isi: j }); riw = riw.slice(-12); ss("hm_obrol", JSON.stringify(riw));
+          baris("markus", j, d.tawaran); if (d.minta_kontak) mintaBalas(t); riw.push({ dari: "saya", isi: t }); riw.push({ dari: "markus", isi: j }); riw = riw.slice(-12); ss("hm_obrol", JSON.stringify(riw));
         }).catch(function () { baris("markus", "Maaf, sambungan terputus. Coba lagi sebentar."); })
         .then(function () { kr.disabled = false; kr.textContent = "Kirim"; inp.focus(); });
     };
