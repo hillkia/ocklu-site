@@ -24,12 +24,14 @@
       document.body.insertBefore(box, document.body.firstChild);
     }).catch(function () {});
   }
-  var selesai = false;
-  // Banner cuma kalau API beneran mati: galat jaringan, status 5xx, atau tidak menjawab 30 detik
-  // (halaman HM sibuk banyak permintaan, jadi batas pendek bikin alarm palsu).
-  var t = setTimeout(function () { if (!selesai) { selesai = true; tampil(); } }, 30000);
-  fetch(API, { cache: "no-store" }).then(function (r) {
-    if (selesai) return; selesai = true; clearTimeout(t);
-    if (r.status >= 500) tampil();
-  }).catch(function () { if (!selesai) { selesai = true; clearTimeout(t); tampil(); } });
+  // Banner cuma kalau API beneran mati: galat jaringan, status 5xx, atau tidak menjawab 30 detik.
+  // Pakai XMLHttpRequest, bukan fetch: fetch di halaman ini dibungkus pintu-tamu.js (GET ditahan sampai ada gerakan manusia),
+  // jadi fetch bisa "diam" padahal API hidup.
+  var x = new XMLHttpRequest();
+  x.open("GET", API + "&cek=perawatan");
+  x.timeout = 30000;
+  x.onload = function () { if (x.status >= 500) tampil(); };
+  x.onerror = tampil;
+  x.ontimeout = tampil;
+  x.send();
 })();
