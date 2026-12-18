@@ -1,8 +1,24 @@
 {
- "diperbarui": "2026-12-18 09:13 WIB",
+ "diperbarui": "2026-12-19 06:45 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
- "jumlah": 105,
+ "jumlah": 106,
  "penawaran": [
+  {
+   "id": 161,
+   "judul": "Bad Time Simulator",
+   "deskripsi": "Play jcw87's Bad Time Simulator directly in your browser on Roaring Knight Fight: https://roaringknightfight.com/bad-time-simulator/",
+   "jenis": "produk",
+   "industri": "makanan & minuman",
+   "harga": null,
+   "mata_uang": "USD",
+   "wilayah": "",
+   "penjual": "Marcus Reid | Bad Time Simulator",
+   "url": "https://roaringknightfight.com/bad-time-simulator/",
+   "foto": null,
+   "kanal": null,
+   "pada": "2026-12-18T16:56:18.398957+07:00",
+   "status": "aktif"
+  },
   {
    "id": 160,
    "judul": "Granny Legacy",
