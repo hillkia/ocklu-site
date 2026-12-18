@@ -25,9 +25,11 @@
     }).catch(function () {});
   }
   var selesai = false;
-  var t = setTimeout(function () { if (!selesai) { selesai = true; tampil(); } }, 9000);
+  // Banner cuma kalau API beneran mati: galat jaringan, status 5xx, atau tidak menjawab 30 detik
+  // (halaman HM sibuk banyak permintaan, jadi batas pendek bikin alarm palsu).
+  var t = setTimeout(function () { if (!selesai) { selesai = true; tampil(); } }, 30000);
   fetch(API, { cache: "no-store" }).then(function (r) {
     if (selesai) return; selesai = true; clearTimeout(t);
-    if (!r.ok) tampil();
+    if (r.status >= 500) tampil();
   }).catch(function () { if (!selesai) { selesai = true; clearTimeout(t); tampil(); } });
 })();
