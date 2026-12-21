@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.ocklu.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Pantau Tamu · OCKLU Hyper Market</title>
+<style>
+:root{--bg:#14110f;--kartu:#1e1a17;--garis:#3a332d;--teks:#f3ece2;--redup:#b5a998;--oren:#ff7a1a;--hijau:#5fcf8a;--merah:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--teks);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:16px;border-bottom:1px solid var(--garis);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+h1{font-size:18px;margin:0;flex:1}h2{font-size:16px;margin:0 0 8px}main{padding:12px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.k{background:var(--kartu);border:1px solid var(--garis);border-radius:12px;padding:14px}.lebar{grid-column:1/-1}
+.angka{display:flex;gap:10px;flex-wrap:wrap}.angka div{flex:1;min-width:120px;background:#0003;border-radius:10px;padding:10px}.angka b{display:block;font-size:26px}
+.redup{color:var(--redup);font-size:13px}.bar{height:8px;background:var(--oren);border-radius:4px;margin-top:3px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:5px 4px;border-bottom:1px solid var(--garis);text-align:left;vertical-align:top}
+button,input,select{font:inherit;border-radius:8px;border:1px solid var(--garis);background:#0004;color:var(--teks);padding:7px 10px}button{background:var(--oren);color:#1a0f05;border:0;font-weight:600;cursor:pointer}
+button.halus{background:#0004;color:var(--teks);border:1px solid var(--garis)}.panas{color:var(--oren)}.hangat{color:#ffc46b}.dingin{color:var(--redup)}
+.aksi{border-left:3px solid var(--oren);padding:6px 10px;margin:8px 0;background:#0002}.ok{color:var(--hijau)}.bahaya{color:var(--merah)}
+#masuk{max-width:360px;margin:60px auto;text-align:center}
+</style>
+</head>
+<body>
+<div id="masuk" class="k">
+  <h2>Pantau Tamu HM</h2>
+  <p class="redup">Masukin PIN owner Hyper Market (yang sama kayak dasbor pusat). PIN cuma disimpen di tab ini.</p>
+  <input id="pin" type="password" autocomplete="current-password" placeholder="PIN owner">
+  <button id="tombolMasuk">Buka</button>
+  <p id="galat" class="bahaya"></p>
+</div>
+<div id="isi" hidden>
+<header>
+  <h1>👀 Pantau Tamu · Hyper Market</h1>
+  <select id="hari"><option value="1">24 jam</option><option value="7" selected>7 hari</option><option value="30">30 hari</option></select>
+  <button class="halus" id="segar">Segarkan</button>
+</header>
+<main id="main"></main>
+</div>
+<script src="pantau.js"></script>
+</body>
+</html>
