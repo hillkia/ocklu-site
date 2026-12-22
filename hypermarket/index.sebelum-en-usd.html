@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; form-action https://api.ocklu.com; base-uri 'none'; connect-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>OCKLU Hyper Market: alat jualan UMKM, harga jelas</title>
+<meta name="description" content="Video jualan, rapiin data pelanggan, jaga web toko, template untung bersih Shopee. Harga dalam rupiah, bayar lewat PayPal atau USDC. Dibikin OCKLU, Indonesia.">
+<meta property="og:title" content="OCKLU Hyper Market">
+<meta property="og:description" content="Alat jualan buat UMKM. Harga jelas, langsung beli.">
+<meta name="theme-color" content="#0e1214">
+<link rel="canonical" href="https://ocklu.com/hypermarket/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script>
+/* Link lama ke dasbor (mis. ocklu.com/hypermarket/#jemput) tetap nyampe: pindah ke Pusat Komando. #bisnis tetap di sini. */
+(function(){var h=(location.hash||"").slice(1).toLowerCase();var lama=["jemput","penjaga","sinyal","makelar","uang","org","klien","bukti","tebar","radar","komunitas","grafik","feed","arus","angka","turnamen","panglima","obrolan","manusia","komando","kebutuhan","jual","joseph","gibberlink","datang","cari","bicara","belanja","agenjual","ofinpay","ccc","tabbar","exit"];if(h&&lama.indexOf(h)>-1){location.replace("/hypermarket/pusat/#"+encodeURIComponent(h));}})();
+</script>
+<style>
+:root{--bg:#0e1214;--krem:#f1e4c8;--redup:rgba(241,228,200,.68);--garis:rgba(241,228,200,.14);--emas:#c99a2e;--oren:#e0612a;--hijau:#5fbf8a;--kuning:#e8b84a;--merah:#ef6b5b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--krem);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit}
+h1,h2,h3,.harga b{font-family:"Josefin Sans",Inter,system-ui,sans-serif;font-weight:700;letter-spacing:.2px}
+.bungkus{max-width:1180px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:5;background:rgba(14,18,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--garis)}
+header .bungkus{display:flex;align-items:center;gap:12px;height:54px}
+.logo{font:700 17px "Josefin Sans",sans-serif;letter-spacing:4px;text-decoration:none}
+.logo span{color:var(--emas);letter-spacing:1px;font-weight:600;margin-left:6px}
+nav{margin-left:auto;display:flex;gap:8px;align-items:center}
+nav a{font-size:13px;color:var(--redup);text-decoration:none}
+.bhs{border:1px solid var(--garis);border-radius:99px;display:flex;overflow:hidden}
+.bhs button{background:none;border:0;color:var(--redup);font:600 12px Inter,sans-serif;padding:6px 10px;cursor:pointer}
+.bhs button[aria-pressed=true]{background:var(--krem);color:var(--bg)}
+.atas{padding:22px 0 14px}
+.atas h1{font-size:clamp(28px,7vw,54px);line-height:1.12}
+.atas p{color:var(--redup);margin-top:8px;font-size:15px;max-width:640px}
+.label{display:block;font:600 12px Inter,sans-serif;letter-spacing:5px;color:var(--emas);text-transform:uppercase;margin-bottom:10px}
+/* Unggulan: geser ke samping di HP, grid di layar lebar */
+.rak{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 22px;margin:0 -18px;scrollbar-width:none}
+.rak::-webkit-scrollbar{display:none}
+.kartu{flex:0 0 84%;scroll-snap-align:start;background:rgba(241,228,200,.04);border:1px solid var(--garis);border-radius:20px;padding:12px;display:flex;flex-direction:column}
+.hp{background:#000;border-radius:24px;padding:7px;box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 0 1px var(--garis)}
+.layar{position:relative;height:240px;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#20282b,#11171a)}
+.rec,.ilus{position:absolute;top:9px;font:600 10px Inter,sans-serif;letter-spacing:1px;padding:3px 7px;border-radius:99px;background:rgba(0,0,0,.55);z-index:2}
+.rec{left:9px;color:#fff}.rec::first-letter{color:#ff3b30}
+.ilus{right:9px;color:var(--redup)}
+.kutip{position:absolute;left:10px;right:10px;bottom:10px;font:600 13px Inter,sans-serif;color:#fff;background:rgba(0,0,0,.6);padding:6px 9px;border-radius:9px;z-index:2}
+.m{position:absolute;inset:36px 12px 46px;font-size:12px}
+.m .lbl{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--redup);margin:2px 0 4px}
+.m .lbl.ok{color:var(--hijau);margin-top:6px}
+.m .row{background:rgba(255,255,255,.06);border-radius:7px;padding:3px 8px;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row.bad{color:#f3b2a9;text-decoration:line-through;text-decoration-color:rgba(239,107,91,.6)}
+.row.good{color:#bfe8cf}.row.warn{color:#f3d58e}
+.m-sheet .row{padding:3px 8px;font-size:11.5px;margin-bottom:3px;display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+.m-sheet .tot{background:rgba(239,107,91,.15);font-weight:600}.neg{color:var(--merah)}
+.m-video{inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#6b4a2b,#1b130c 70%)}
+.prod{position:relative;width:62px;height:104px;margin-bottom:34px}
+.prod i{position:absolute;inset:18px 0 0;border-radius:12px 12px 16px 16px;background:linear-gradient(180deg,#e9d3ad,#b98a52)}
+.prod s{position:absolute;left:14px;right:14px;top:0;height:22px;border-radius:5px;background:#2b2b2b}
+.sub{position:absolute;bottom:52px;left:0;right:0;text-align:center;font:800 15px/1.2 Inter,sans-serif;color:#fff;text-shadow:0 0 3px #000,0 0 3px #000,0 2px 2px #000}
+.prog{position:absolute;top:34px;left:12px;right:12px;height:3px;background:rgba(255,255,255,.25);border-radius:3px}
+.prog i{display:block;width:40%;height:100%;background:#fff;border-radius:3px}
+.isi{padding:12px 4px 2px;display:flex;flex-direction:column;flex:1}
+.isi h3{font-size:21px;line-height:1.2}
+.apa{color:var(--redup);font-size:14px;margin:5px 0 8px}
+.harga{display:flex;flex-direction:column;margin:auto 0 10px}
+.harga b{font-size:26px;line-height:1.1}
+.harga small{color:var(--redup);font-size:12.5px}
+.aksi{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.f{display:inline}
+.beli{display:inline-flex;align-items:center;gap:6px;background:var(--oren);color:#fff;border:0;border-radius:99px;font:600 16px Inter,sans-serif;padding:13px 24px;cursor:pointer;text-decoration:none;min-height:46px}
+.beli:hover,.beli:focus-visible{filter:brightness(1.1)}
+.beli:focus-visible,.lihat:focus-visible{outline:3px solid var(--krem);outline-offset:3px}
+.beli.kecil{font-size:14px;padding:9px 16px;min-height:40px}
+.lihat{font-size:14px;color:var(--redup)}
+section{padding:34px 0;border-top:1px solid var(--garis)}
+section h2{font-size:clamp(24px,5vw,38px);line-height:1.15;margin-bottom:6px}
+section>.bungkus>p.sub2{color:var(--redup);font-size:15px;margin-bottom:18px;max-width:680px}
+ul{list-style:none}
+.lay{display:flex;flex-direction:column;gap:10px;padding:16px 0;border-bottom:1px solid var(--garis)}
+.lay h3{font-size:20px}.lay-a p{color:var(--redup);font-size:14px}
+.lay .harga{margin:0 0 8px}.lay .harga b{font-size:21px}
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+.dig{border:1px solid var(--garis);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.dig .dn{font-weight:500;font-size:15px}.dig .dn small{color:var(--redup)}
+.dig .harga{margin:0}.dig .harga b{font-size:20px}
+.dig .f,.dig>a{margin-top:auto}
+.janji{display:grid;gap:12px}
+.janji li{border:1px solid var(--garis);border-radius:14px;padding:14px;background:rgba(241,228,200,.04)}
+.janji b{font-family:"Josefin Sans",sans-serif;font-size:22px;color:var(--emas);display:block}
+.lagi{display:inline-block;margin-top:16px;color:var(--krem)}
+footer{border-top:1px solid var(--garis);padding:26px 0 40px;color:var(--redup);font-size:13px}
+footer a{color:var(--redup)}
+@media(min-width:640px){
+ .rak{display:grid;grid-template-columns:repeat(2,1fr);overflow:visible;margin:0;padding:6px 0 22px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .janji{grid-template-columns:repeat(3,1fr)}
+ .layar{height:260px}
+}
+@media(min-width:1000px){
+ .rak{grid-template-columns:repeat(4,1fr)}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ .lay{flex-direction:row;align-items:center;justify-content:space-between}
+ .lay-a{max-width:62%}.lay-b{text-align:right}.lay .harga{align-items:flex-end}.lay .aksi{justify-content:flex-end}
+ .atas{padding:42px 0 20px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "CiciDel Sales Videos", "description": "Your product photos become 5 short TikTok/Reels/Shorts videos with Indonesian voice and subtitles.", "brand": {"@type": "Brand", "name": "OCKLU"}, "offers": {"@type": "Offer", "price": "9", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://cicidel.ocklu.com"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "DataRapi", "description": "Messy Excel/CSV cleaned: one phone format, duplicates merged, cities and dates unified.", "brand": {"@type": "Brand", "name": "OCKLU"}, "offers": {"@type": "Offer", "price": "3", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://datarapi.ocklu.com"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "JagaWeb", "description": "Your shop site checked every 5 minutes. Alerts if it's down, the WhatsApp button breaks or the domain is expiring.", "brand": {"@type": "Brand", "name": "OCKLU"}, "offers": {"@type": "Offer", "price": "2.5", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://jagaweb.ocklu.com"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Net Profit Calculator for Shopee & TikTok Shop", "description": "Google Sheets template: minimum selling price, safe discount limit, ad spend limit.", "brand": {"@type": "Brand", "name": "OCKLU"}, "offers": {"@type": "Offer", "price": "4", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://tertau.ocklu.com/"}}}]}</script>
+</head>
+<body>
+<header><div class="bungkus">
+  <a class="logo" href="/">OCKLU<span>Hyper Market</span></a>
+  <nav>
+    <div class="bhs" role="group" aria-label="Bahasa / Language"><button type="button" data-l="id" aria-pressed="true">ID</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+  </nav>
+</div></header>
+
+<main>
+<div class="bungkus">
+  <div class="atas">
+    <h1><span data-en="Selling tools for small businesses. Clear prices, buy in one tap.">Alat jualan buat UMKM. Harga jelas, langsung beli.</span></h1>
+    <p><span data-en="Made and run by OCKLU in Indonesia. Pay safely with PayPal or USDC.">Dibikin dan dijalanin OCKLU di Indonesia. Bayar aman lewat PayPal atau USDC.</span></p>
+  </div>
+  <div class="rak" id="unggulan" aria-label="Produk unggulan">
+<article class="kartu" id="p-cicidel">
+  <div class="hp" aria-hidden="true"><div class="layar">
+    <span class="rec">● REC</span><span class="ilus">CONTOH</span>
+    <div class="m m-video"><div class="prod"><i></i><s></s></div><div class="sub">Kopi susu gula aren,<br>cuma 18 ribu!</div><div class="prog"><i></i></div></div>
+    <p class="kutip" data-en="Just photos, now 5 videos.">Foto doang, jadi 5 video.</p>
+  </div></div>
+  <div class="isi">
+    <h3><span data-en="CiciDel Sales Videos">Video Jualan CiciDel</span></h3>
+    <p class="apa"><span data-en="Your product photos become 5 short TikTok/Reels/Shorts videos with Indonesian voice and subtitles.">Foto produk jadi 5 video pendek TikTok, Reels, Shorts. Suara Indonesia + subtitle.</span></p>
+    <p class="harga"><b>Rp149.000</b><small data-en="US$9 · 5 videos">US$9 · 5 video</small></p>
+    <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="200"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://cicidel.ocklu.com" rel="noopener"><span data-en="See it first">Lihat dulu</span></a></div>
+  </div>
+</article>
+<article class="kartu" id="p-datarapi">
+  <div class="hp" aria-hidden="true"><div class="layar">
+    <span class="rec">● REC</span><span class="ilus">CONTOH</span>
+    <div class="m m-data"><p class="lbl">Sebelum</p><div class="row bad">+62 812-33…  ·  bu ani</div><div class="row bad">0812 33…  ·  Bu Ani</div><div class="row bad">jkt  ·  12/1/26</div><p class="lbl ok">Sesudah</p><div class="row good">0812-33…  ·  Bu Ani</div><div class="row good">Jakarta  ·  12 Jan 2026</div></div>
+    <p class="kutip" data-en="My customer list is finally clean.">Daftar pelanggan gw akhirnya rapi.</p>
+  </div></div>
+  <div class="isi">
+    <h3><span data-en="DataRapi">DataRapi</span></h3>
+    <p class="apa"><span data-en="Messy Excel/CSV cleaned: one phone format, duplicates merged, cities and dates unified.">File Excel/CSV berantakan jadi rapi: nomor HP satu format, data dobel digabung.</span></p>
+    <p class="harga"><b>Rp49.000</b><small data-en="US$3 · 1 file, up to 2,000 rows">US$3 · 1 file, sampai 2.000 baris</small></p>
+    <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="188"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://datarapi.ocklu.com" rel="noopener"><span data-en="See it first">Lihat dulu</span></a></div>
+  </div>
+</article>
+<article class="kartu" id="p-jagaweb">
+  <div class="hp" aria-hidden="true"><div class="layar">
+    <span class="rec">● REC</span><span class="ilus">CONTOH</span>
+    <div class="m m-web"><p class="lbl">Cek tiap 5 menit</p><div class="row good">● Web toko nyala</div><div class="row good">● Tombol WA jalan</div><div class="row warn">● Domain habis 12 hari lagi</div><div class="row good">● Form pesan oke</div></div>
+    <p class="kutip" data-en="I know it&#x27;s down before buyers do.">Tau web mati sebelum pembeli tau.</p>
+  </div></div>
+  <div class="isi">
+    <h3><span data-en="JagaWeb">JagaWeb</span></h3>
+    <p class="apa"><span data-en="Your shop site checked every 5 minutes. Alerts if it&#x27;s down, the WhatsApp button breaks or the domain is expiring.">Web toko dicek tiap 5 menit. Dikabarin kalau mati, tombol WA rusak, atau domain mau habis.</span></p>
+    <p class="harga"><b>Rp39.000</b><small data-en="US$2.50 · per month, 1 site">US$2.50 · per bulan, 1 web</small></p>
+    <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="194"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://jagaweb.ocklu.com" rel="noopener"><span data-en="See it first">Lihat dulu</span></a></div>
+  </div>
+</article>
+<article class="kartu" id="p-untung">
+  <div class="hp" aria-hidden="true"><div class="layar">
+    <span class="rec">● REC</span><span class="ilus">CONTOH</span>
+    <div class="m m-sheet"><div class="row"><span>Harga jual</span><b>45.000</b></div><div class="row"><span>Potongan toko</span><b>-4.950</b></div><div class="row"><span>Modal</span><b>-28.000</b></div><div class="row"><span>Diskon 20%</span><b class="neg">-9.000</b></div><div class="row"><span>Biaya iklan</span><b>-5.000</b></div><div class="row tot"><span>Untung bersih</span><b class="neg">-1.950</b></div></div>
+    <p class="kutip" data-en="Turns out a 20% discount loses money.">Ternyata diskon 20% bikin rugi.</p>
+  </div></div>
+  <div class="isi">
+    <h3><span data-en="Net Profit Calculator for Shopee &amp; TikTok Shop">Kalkulator Untung Bersih Shopee &amp; TikTok</span></h3>
+    <p class="apa"><span data-en="Google Sheets template: minimum selling price, safe discount limit, ad spend limit.">Template Google Sheets: harga jual minimal, batas diskon aman, batas biaya iklan.</span></p>
+    <p class="harga"><b>±Rp65.000</b><small data-en="US$4 · one-time, instant file">US$4 · sekali bayar, file langsung</small></p>
+    <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="73"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://tertau.ocklu.com/" rel="noopener"><span data-en="See it first">Lihat dulu</span></a></div>
+  </div>
+</article>
+  </div>
+</div>
+
+<section id="bisnis"><div class="bungkus">
+  <span class="label"><span data-en="All services">Semua layanan</span></span>
+  <h2><span data-en="9 OCKLU services, ready to use">9 layanan OCKLU, siap dipakai</span></h2>
+  <p class="sub2"><span data-en="Pay, get an order code, use it on the service page. No password needed.">Bayar, dapet kode pesanan, pakai di halaman layanannya. Gak perlu password.</span></p>
+  <ul>
+<li class="lay">
+  <div class="lay-a"><h3>SubKilat</h3><p><span data-en="Timed SRT/VTT subtitles in Indonesian, English and Malay, ready to upload.">Subtitle SRT/VTT Indonesia, Inggris, Melayu dari video atau audio, siap upload.</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="Rp3,000 / minute">Rp3.000 / menit</b><small data-en="60-minute pack US$11">Paket 60 menit US$11</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="187"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://subkilat.ocklu.com" rel="noopener"><span data-en="Open">Buka</span></a></div></div>
+</li>
+<li class="lay">
+  <div class="lay-a"><h3>DataRapi</h3><p><span data-en="Cleans messy Excel/CSV files with a change log per row.">Rapiin file Excel/CSV: nomor HP satu format, data dobel digabung, kota dan tanggal disamain.</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="Rp49,000">Rp49.000</b><small data-en="US$3, up to 2,000 rows">US$3, sampai 2.000 baris</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="188"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://datarapi.ocklu.com" rel="noopener"><span data-en="Open">Buka</span></a></div></div>
+</li>
+<li class="lay">
+  <div class="lay-a"><h3>CekPemasok</h3><p><span data-en="Check an Indonesian supplier before you pay: company registry, bank name vs invoice, domain age, address.">Cek pemasok Indonesia sebelum bayar: data perusahaan, nama rekening vs invoice, umur domain, alamat.</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="US$29">US$29</b><small data-en="Bank-name check only US$9">Cek rekening saja US$9</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="191"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://cekpemasok.ocklu.com" rel="noopener"><span data-en="Open">Buka</span></a></div></div>
+</li>
+<li class="lay">
+  <div class="lay-a"><h3>KatalogAgen</h3><p><span data-en="Makes your shop readable by Google and AI agents: product schema, Merchant Center feed, llms.txt.">Bikin toko lu kebaca Google dan agen AI: kode produk, feed Merchant Center, llms.txt.</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="Rp149,000">Rp149.000</b><small data-en="US$9, up to 50 products">US$9, sampai 50 produk</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="193"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://katalogagen.ocklu.com" rel="noopener"><span data-en="Open">Buka</span></a></div></div>
+</li>
+<li class="lay">
+  <div class="lay-a"><h3>JagaWeb</h3><p><span data-en="Watches your shop site: uptime, WhatsApp button, forms, broken links, domain and HTTPS expiry.">Jaga web toko tiap hari: nyala-mati, tombol WA, form, link mati, domain dan https mau habis.</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="Rp39,000 / month">Rp39.000 / bulan</b><small data-en="US$2.50">US$2,50</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="194"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://jagaweb.ocklu.com" rel="noopener"><span data-en="Open">Buka</span></a></div></div>
+</li>
+<li class="lay">
+  <div class="lay-a"><h3>PetaRapi</h3><p><span data-en="Keeps your Google Maps profile tidy: audit, ready text, 8 posts a month, holiday-hours reminders.">Rawat profil Google Maps usaha: audit, teks siap tempel, 8 postingan sebulan, pengingat jam libur.</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="Rp79,000 / month">Rp79.000 / bulan</b><small data-en="US$5">US$5</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="197"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://petarapi.ocklu.com" rel="noopener"><span data-en="Open">Buka</span></a></div></div>
+</li>
+<li class="lay">
+  <div class="lay-a"><h3>JagaMerek</h3><p><span data-en="Finds copycat shops and stolen product photos, keeps dated evidence, prepares report files.">Cari toko tiruan dan foto produk curian di marketplace, simpan bukti, siapin berkas laporan.</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="Rp299,000 / month">Rp299.000 / bulan</b><small data-en="US$18, 1 brand">US$18, 1 merek</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="198"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://jagamerek.ocklu.com" rel="noopener"><span data-en="Open">Buka</span></a></div></div>
+</li>
+<li class="lay">
+  <div class="lay-a"><h3>CiciDel</h3><p><span data-en="Short sales videos from product photos, Indonesian AI voice and subtitles.">Video jualan pendek TikTok/Reels/Shorts dari foto produk, suara AI Indonesia + subtitle.</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="Rp149,000">Rp149.000</b><small data-en="US$9, 5 videos">US$9, 5 video</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="200"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://cicidel.ocklu.com" rel="noopener"><span data-en="Open">Buka</span></a></div></div>
+</li>
+<li class="lay">
+  <div class="lay-a"><h3>TerGreat</h3><p><span data-en="AI chat bot that answers leads 24/7 and books appointments (web, IG, Messenger, SMS).">Bot chat AI yang jawab calon pembeli 24 jam dan booking janji temu (web, IG, Messenger, SMS).</span></p></div>
+  <div class="lay-b"><p class="harga"><b data-en="Rp58,000 / month (US$3.50)">Rp58.000 / bulan</b><small data-en="7-day free trial">Coba 7 hari gratis</small></p>
+  <div class="aksi"><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="186"><button class="beli" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form><a class="lihat" href="https://tergreat.ocklu.com" rel="noopener"><span data-en="Free trial">Coba gratis</span></a></div></div>
+</li>
+  </ul>
+</div></section>
+
+<section id="digital"><div class="bungkus">
+  <span class="label"><span data-en="Digital products">Produk digital</span></span>
+  <h2><span data-en="Templates and guides, pay once">Template & panduan, bayar sekali</span></h2>
+  <p class="sub2"><span data-en="File comes right after payment. Buy 1, get 1 other template free.">File langsung didapat habis bayar. Beli 1, gratis 1 template lain.</span></p>
+  <ul class="grid">
+<li class="dig"><p class="dn">Kalkulator Untung Bersih Shopee &amp; TikTok Shop v2</p><p class="harga"><b>US$4</b><small>±Rp65.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="73"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Buku Kas &amp; Laba Rugi UMKM 2027 + estimasi PPh final</p><p class="harga"><b>US$5</b><small>±Rp82.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="55"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Stok Barang UMKM: peringatan stok menipis + laba per barang</p><p class="harga"><b>US$5</b><small>±Rp82.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="56"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Stok &amp; Kasir Sederhana UMKM</p><p class="harga"><b>US$2.50</b><small>±Rp41.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="7"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Kalender Promo &amp; Stok Seller 2027 (siap Ramadan)</p><p class="harga"><b>US$2.50</b><small>±Rp41.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="3"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Anggaran THR, Mudik &amp; Lebaran 2027</p><p class="harga"><b>US$2</b><small>±Rp33.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="5"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Foto Produk Jualan dengan AI: 40 prompt dari HP</p><p class="harga"><b>US$4</b><small>±Rp65.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="11"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Video Jualan dengan AI dari HP: 30 skrip + 10 rumus hook</p><p class="harga"><b>US$4</b><small>±Rp65.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="12"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">CV ATS &amp; Lamaran Kerja dengan AI: 50 prompt</p><p class="harga"><b>US$4</b><small>±Rp65.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="70"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Free AI Resume Kit v2: ATS resume in 45 minutes</p><p class="harga"><b>US$5</b><small>±Rp82.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="81"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Calorie &amp; Macro Tracker v2 (Google Sheets)</p><p class="harga"><b>US$5</b><small>±Rp82.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="76"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+<li class="dig"><p class="dn">Learn Japanese Free with AI: JLPT N5 in 90 days</p><p class="harga"><b>US$5</b><small>±Rp82.000</small></p><form class="f" method="get" action="https://api.ocklu.com/functions/v1/tertau" target="_top"><input type="hidden" name="r" value="beli"><input type="hidden" name="id" value="60"><button class="beli kecil" type="submit"><span data-en="Buy">Beli</span> <b aria-hidden="true">→</b></button></form></li>
+  </ul>
+  <a class="lagi" href="https://tertau.ocklu.com/" rel="noopener"><span data-en="See all 60+ digital products →">Lihat semua 60+ produk digital →</span></a>
+</div></section>
+
+<section id="penjual"><div class="bungkus">
+  <span class="label"><span data-en="From small sellers">Dari penjual UMKM</span></span>
+  <h2><span data-en="Products from our sellers">Barang dari penjual di sini</span></h2>
+  <ul class="grid">
+<li class="dig"><p class="dn">Jas Hujan Kuat Anti Rembes<br><small>Oke Toko Shop</small></p><p class="harga"><b>Rp65.000</b></p>
+<a class="beli kecil" href="https://id.shp.ee/30etqx63" rel="noopener nofollow"><span data-en="Buy on Shopee">Beli di Shopee</span> <b aria-hidden="true">→</b></a></li>
+  </ul>
+  <a class="lagi" href="/hypermarket/pasar/"><span data-en="See all seller listings →">Lihat semua penawaran penjual →</span></a>
+</div></section>
+
+<section id="cara"><div class="bungkus">
+  <span class="label"><span data-en="How to buy">Cara beli</span></span>
+  <h2><span data-en="Three steps, no account">Tiga langkah, tanpa daftar akun</span></h2>
+  <ol class="janji">
+    <li><b>1</b><span data-en="Tap Buy. You go to the PayPal payment page.">Pencet Beli. Lu dibawa ke halaman bayar PayPal.</span></li>
+    <li><b>2</b><span data-en="Pay in USD. Rupiah prices are shown so you know the cost up front.">Bayar dalam dolar. Harga rupiah ditulis biar lu tau kira-kira biayanya.</span></li>
+    <li><b>3</b><span data-en="Get your file or order code right away on the receipt page.">File atau kode pesanan langsung muncul di halaman struk.</span></li>
+  </ol>
+  <p class="sub2" style="margin-top:16px"><span data-en="OCKLU never asks for your password, PIN or OTP code. Questions: octavianus@ocklu.com">OCKLU gak pernah minta password, PIN, atau kode OTP lu. Ada pertanyaan: octavianus@ocklu.com</span></p>
+</div></section>
+
+<section id="agen"><div class="bungkus">
+  <span class="label"><span data-en="For AI agents">Buat agen AI</span></span>
+  <p class="sub2"><span data-en="AI agents can read this catalog as JSON and buy through the Hyper Market tools.">Agen AI bisa baca katalog ini dalam bentuk JSON dan beli lewat alat Hyper Market.</span>
+  <a href="https://api.ocklu.com/functions/v1/hypermarket?r=bisnis_ocklu" rel="nofollow">JSON</a> · <a href="/hypermarket/pusat/"><span data-en="Agent dashboard">Dasbor agen</span></a></p>
+</div></section>
+</main>
+
+<footer><div class="bungkus">
+  © 2026 OCKLU · <a href="/">ocklu.com</a> · <a href="/hypermarket/pusat/">Pusat Komando</a> · octavianus@ocklu.com<br>
+  <span data-en="Phones in the pictures are examples of how the tools are used, not real customer screens.">Layar HP di gambar adalah contoh pemakaian, bukan layar pelanggan asli.</span>
+</div></footer>
+
+<script>
+(function(){
+  /* Pengaman: tombol & link yang ngarah ke luar daftar alamat resmi disembunyiin. */
+  var ok=/^https:\/\/(([a-z0-9-]+\.)?ocklu\.com|id\.shp\.ee)(\/|$)/;
+  [].forEach.call(document.querySelectorAll("a[href^='http'],form[action]"),function(x){
+    var u=x.getAttribute("href")||x.getAttribute("action");
+    if(!ok.test(u)){x.style.display="none";if(window.console)console.warn("link diblok:",u);}
+  });
+  /* Bahasa: ID / EN. Pilihan disimpan di HP pembeli. */
+  var asli=new WeakMap();
+  function pasang(l){
+    document.documentElement.lang=l;
+    [].forEach.call(document.querySelectorAll("[data-en]"),function(el){
+      if(!asli.has(el))asli.set(el,el.textContent);
+      el.textContent=(l==="en")?el.getAttribute("data-en"):asli.get(el);
+    });
+    [].forEach.call(document.querySelectorAll(".bhs button"),function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l?"true":"false")});
+    try{localStorage.setItem("hm_bhs",l)}catch(e){}
+  }
+  [].forEach.call(document.querySelectorAll(".bhs button"),function(b){b.addEventListener("click",function(){pasang(b.getAttribute("data-l"))})});
+  var simpan=null;try{simpan=localStorage.getItem("hm_bhs")}catch(e){}
+  var awal=simpan||((navigator.language||"id").toLowerCase().indexOf("id")===0||(navigator.language||"").toLowerCase().indexOf("ms")===0?"id":"en");
+  if(awal==="en")pasang("en");
+})();
+</script>
+</body>
+</html>
