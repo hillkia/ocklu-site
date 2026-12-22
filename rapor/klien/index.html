@@ -1,0 +1,29 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.ocklu.com; base-uri 'none'; form-action 'none'">
+<title>Rapor klien · OCKLU</title>
+<style>:root{--bg:#f6f7fb;--kartu:#fff;--teks:#141a24;--redup:#566072;--aksen:#8a5a00;--garis:#0000001f}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0f17;--kartu:#131a26;--teks:#e8edf5;--redup:#a3afc1;--aksen:#fbbf24;--garis:#ffffff1f}}
+body{margin:0;background:var(--bg);color:var(--teks);font:16px/1.5 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:24px 16px}
+h1{font-size:26px;margin:0 0 4px;overflow-wrap:anywhere}h2{font-size:18px;margin:28px 0 8px}.redup{color:var(--redup);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}.k{background:var(--kartu);border:1px solid var(--garis);border-radius:10px;padding:12px}.k b{display:block;font-size:26px;font-variant-numeric:tabular-nums}.k span{color:var(--redup);font-size:14px}
+.gulir{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid var(--garis);text-align:right;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}a{color:var(--aksen)}</style></head>
+<body><main><p class="redup" id="atas">OCKLU Hyper Market · rapor pribadi</p><h1 id="nama">Memuat…</h1><p class="redup" id="kapan" role="status"></p><div class="grid" id="angka"></div><div id="isi"></div>
+<p class="redup" id="ket"></p><p class="redup"><a href="https://ocklu.com/hypermarket/">OCKLU Hyper Market</a></p></main>
+<script>(function(){var $=function(i){return document.getElementById(i)},t=location.hash.slice(1),T={id:{salah:"Link rapor tidak lengkap atau sudah tidak berlaku",gagal:"Gagal memuat, coba lagi sebentar",atas:"OCKLU Hyper Market · rapor pribadi",kapan:"30 hari terakhir · diperbarui ",belum:"Angka pertama sedang dihitung. Buka lagi besok.",ke_agen:"kali ditawarkan ke agen AI",ke_manusia:"kali ditawarkan ke orang",didatangi:"kali ditanyakan ke server agen lain",iklan_tayang:"iklan tayang di pasar agen lain",minta_link:"kali diminta link beli",klik:"klik lewat link OCKLU",dipertemukan:"kali dipertemukan",laku:"terjual",yt:"subscriber",ig:"follower",barang:"Per barang",hari:"Catatan harian",jual:["Barang","Ke agen","Ke orang","Minta link","Dipertemukan","Laku"],har:["Tanggal","Ke agen","Ke orang","Minta link","Klik","Pengikut"],ket:"Angka dihitung otomatis sekali sehari, bukan diketik manual, dan ditampilkan apa adanya termasuk yang masih nol. Tiap baris harian adalah jumlah 30 hari sampai tanggal itu. Link ini pribadi, jangan dibagikan."},
+en:{salah:"This report link is incomplete or no longer valid",gagal:"Could not load, please try again shortly",atas:"OCKLU Hyper Market · private report",kapan:"Last 30 days · updated ",belum:"The first numbers are being counted. Please come back tomorrow.",ke_agen:"times offered to AI agents",ke_manusia:"times offered to people",didatangi:"times asked at other agent servers",iklan_tayang:"ads live on other agent markets",minta_link:"times a buy link was requested",klik:"clicks through OCKLU links",dipertemukan:"introductions",laku:"sold",yt:"subscribers",ig:"followers",barang:"By product",hari:"Daily log",jual:["Product","To agents","To people","Link requests","Introductions","Sold"],har:["Date","To agents","To people","Link requests","Clicks","Followers"],ket:"Numbers are counted automatically once a day, not typed by hand, and shown as they are, zeros included. Each daily row is the 30-day total up to that date. This link is private, please do not share it."}};
+var L=T[/^en/i.test(navigator.language)?"en":"id"],lok="id-ID",n=function(x){return x==null?"–":Number(x).toLocaleString(lok)};
+function el(a,b){var e=document.createElement(a);if(b!=null)e.textContent=b;return e}
+function tabel(j,h,B){$("isi").appendChild(el("h2",j));var d=el("div"),t=el("table"),r=el("tr");d.className="gulir";h.forEach(function(x){r.appendChild(el("th",x))});t.appendChild(r);B.forEach(function(b){var r=el("tr");b.forEach(function(x){r.appendChild(el("td",x))});t.appendChild(r)});d.appendChild(t);$("isi").appendChild(d)}
+if(!/^[0-9a-f]{48}$/.test(t)){$("nama").textContent=L.salah;return}
+fetch("https://api.ocklu.com/functions/v1/hypermarket?r=rapor&t="+t,{cache:"no-store",referrerPolicy:"no-referrer"}).then(function(r){return r.status===404?{galat:1}:r.ok?r.json():Promise.reject()}).then(function(d){
+ if(d.galat){$("nama").textContent=L.salah;return}
+ L=T[d.bahasa]||T.id;lok=d.bahasa==="en"?"en-US":"id-ID";document.documentElement.lang=d.bahasa;$("atas").textContent=L.atas;$("nama").textContent=d.nama;$("ket").textContent=L.ket;
+ var A=d.angka;if(!A){$("kapan").textContent=L.belum;return}
+ $("kapan").textContent=L.kapan+new Date(d.diperbarui).toLocaleString(lok,{dateStyle:"long",timeStyle:"short"});
+ var k=function(v,l){var x=el("div");x.className="k";x.appendChild(el("b",n(v)));x.appendChild(el("span",l));$("angka").appendChild(x)};
+ if(A.kanal&&A.kanal.pelanggan!=null)k(A.kanal.pelanggan,A.kanal.platform==="youtube"?L.yt:L.ig);
+ ["ke_agen","ke_manusia","didatangi","iklan_tayang","minta_link","klik","dipertemukan","laku"].forEach(function(f){k(A[f]||0,L[f])});
+ if((A.barang||[]).length)tabel(L.barang,L.jual,A.barang.map(function(b){return[b.judul,n(b.ke_agen),n(b.ke_manusia),n(b.minta_link),n(b.dipertemukan),n(b.laku)]}));
+ if((d.riwayat||[]).length)tabel(L.hari,L.har,d.riwayat.slice().reverse().map(function(b){return[b.hari,n(b.ke_agen),n(b.ke_manusia),n(b.minta_link),n(b.klik),n(b.pelanggan)]}));
+}).catch(function(){$("nama").textContent=L.gagal})})();</script></body></html>

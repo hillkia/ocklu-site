@@ -212,10 +212,28 @@ document.addEventListener("click",function(e){if(e.target&&e.target.id==="masukO
 
 <h2 id="agenKita">Agen ber-DNA yang bekerja</h2>
 <div class="neuron" id="neuron"></div>
-<div class="panel" id="iklanRev" style="margin-top:12px"><h3 style="margin:0 0 6px">📣 Iklan Revolusioner <span class="kosong">· barang ditawarkan agen ke agen, server, dan manusia (berpihak ke pengiklan)</span></h3>
+<div class="panel" id="iklanRev" style="margin-top:12px"><h3 style="margin:0 0 6px">📣 Iklan OCKLU <span class="kosong">· barang ditawarkan agen ke agen, server, dan manusia (berpihak ke pengiklan)</span></h3>
 <p id="ikRingkas" class="kosong" style="margin:0 0 8px">memuat…</p>
 <div style="overflow-x:auto"><table><thead><tr><th>Barang</th><th>Ditawarkan ke agen</th><th>Ditawarkan ke manusia</th><th>Minta link / klik beli</th><th>Dipertemukan</th><th>Laku</th></tr></thead><tbody id="ikDaftar"></tbody></table></div>
 <p class="kaki">Angka mulai dihitung sejak 14 Nov 2026. "Ditawarkan ke agen" = barang muncul di katalog, hasil cari, atau UCP untuk agen. "Ke manusia" = muncul di kotak obrolan Tanya OCKLU. Pengiklan melihat angka barangnya sendiri di halaman laporan kliennya.</p></div>
+<div class="panel" id="raporKhusus" style="margin-top:12px"><h3 style="margin:0 0 6px">📄 Rapor klien khusus <span class="kosong">· satu halaman + satu link pribadi per klien · khusus perangkat owner</span></h3>
+<p class="kaki" style="margin:0 0 8px">Pilih klien yang sudah ada, atau ketik nama klien baru. Link baru jadi setelah tombol ditekan, dan tidak dikirim ke siapa pun. Angka diperbarui sendiri tiap hari.</p>
+<form id="rkForm" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><select name="k" aria-label="Klien" style="min-height:40px"><option value="">Klien baru (ketik nama)</option></select><input name="nama" maxlength="80" placeholder="Nama klien" aria-label="Nama klien" style="min-height:40px"><input name="url" maxlength="300" placeholder="Link channel/toko (opsional)" aria-label="Link channel atau toko" style="min-height:40px"><button style="min-height:40px">Buat rapor</button></form>
+<p id="rkKet" class="kosong" role="status" style="margin:8px 0"></p><div id="rkDaftar"></div></div>
+<script>/* 22 Des 2026: rapor klien khusus */
+(function(){var A="https://api.ocklu.com/functions/v1/hypermarket?r=rapor_owner",f=document.getElementById("rkForm"),K=document.getElementById("rkKet"),D=document.getElementById("rkDaftar");
+function h(){var o={"content-type":"application/json"};try{var k=localStorage.getItem("pj_kunci");if(k)o["x-perangkat"]=k;if(window.HM&&HM.owner&&HM.owner())o["x-owner"]=HM.pin()}catch(e){}return o}
+function kirim(b){return fetch(A,{method:"POST",headers:h(),body:JSON.stringify(b)}).then(function(r){return r.json()})}
+function muat(){var o=h();if(!o["x-perangkat"]&&!o["x-owner"]){K.textContent="Buka dari perangkat owner.";f.hidden=true;return}f.hidden=false;
+ fetch(A,{headers:o,cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(d.galat){K.textContent=d.galat;return}
+  while(f.k.options.length>1)f.k.remove(1);(d.klien||[]).forEach(function(x){f.k.add(new Option(x.nama,x.id))});D.textContent="";
+  (d.rapor||[]).forEach(function(x){var p=document.createElement("p"),b=document.createElement("b"),a=document.createElement("a"),s=document.createElement("button"),m=document.createElement("button");p.style.margin="6px 0";b.textContent=x.nama+(x.aktif?" ":" (dimatikan) ");a.href=x.link;a.target="_blank";a.rel="noopener noreferrer";a.textContent="buka";
+   s.type=m.type="button";s.textContent="Salin link";m.textContent=x.aktif?"Matikan link":"Nyalakan lagi";s.style.margin=m.style.margin="0 0 0 8px";
+   s.onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(x.link):Promise.reject()).then(function(){s.textContent="Tersalin"},function(){prompt("Salin link:",x.link)})};
+   m.onclick=function(){m.disabled=true;kirim({aksi:x.aktif?"matikan":"nyalakan",id:x.id}).then(muat)};p.append(b,a,s,m);D.appendChild(p)})}).catch(function(){K.textContent="Gagal memuat, coba lagi."})}
+f.k.onchange=function(){f.nama.hidden=f.url.hidden=!!f.k.value};
+f.onsubmit=function(e){e.preventDefault();var b=f.querySelector("button");b.disabled=true;K.textContent="Membuat…";kirim(f.k.value?{aksi:"buat",klien_id:+f.k.value}:{aksi:"buat",nama:f.nama.value,url:f.url.value}).then(function(d){b.disabled=false;K.textContent=d.galat||(d.sudah_ada?"Klien ini sudah punya rapor, lihat di bawah.":"Rapor jadi. Link ada di bawah.");if(!d.galat){f.reset();f.nama.hidden=f.url.hidden=false;muat()}}).catch(function(){b.disabled=false;K.textContent="Gagal, coba lagi."})};
+var sudah=0;new IntersectionObserver(function(e){if(e[0].isIntersecting&&!sudah){sudah=1;muat()}}).observe(document.getElementById("raporKhusus"))})();</script>
 <div class="panel" id="iklanKlien" style="margin-top:12px"><h3 style="margin:0 0 6px">⏯️ Iklan klien · sebar terus sampai owner STOP <span class="kosong">· khusus perangkat owner</span></h3>
 <p id="ikkKet" class="kosong" style="margin:0 0 8px">memuat…</p><div id="ikkDaftar"></div></div>
 <script>/* 1 Des 2026: tombol STOP/JALAN iklan per klien (MARKUS sebar + PETRUS pasang iklan) — sama dengan panel di Teraya */
@@ -754,10 +772,11 @@ function render(){
   ].map(function(a){return'<div class="a"><b>'+a[0]+'</b><span>'+a[1]+'</span></div>'}).join("");
   var SB=S.sinyal_beli,mg=(SB&&SB.minggu)||[],ini=mg[0]||{};
   document.getElementById("sinyalAngka").innerHTML=SB?[
-    [ini.minta_link,"agen minta link beli (cara_beli)"],[ini.kasir_tertau,"kasir PayPal TerTau dibuka (bisa crawler/uji)"],[ini.tagih_x402,"agen minta tagihan x402"],
+    [ini.minta_link,"agen minta link beli (cara_beli)"],['<span data-ks="'+esc(ini.mulai||"")+'">'+(ini.kasir_tertau||0)+"</span>","kasir PayPal TerTau dibuka (bisa crawler/uji)"],[ini.tagih_x402,"agen minta tagihan x402"],
     [ini.dipertemukan,"agen minta dipertemukan penjual"],[ini.lunas_n,"LUNAS · uang benar-benar masuk"],["$"+(ini.lunas_usd||0),"uang masuk minggu ini (USD/USDC)"]
   ].map(function(a){return'<div class="a"><b>'+(a[0]||0)+'</b><span>'+a[1]+'</span></div>'}).join(""):'<div class="a"><b>—</b><span>sinyal beli belum terbaca</span></div>';
-  document.getElementById("sinyalTabel").innerHTML=mg.map(function(m){return"<tr><td>"+esc(m.mulai)+"</td><td>"+m.minta_link+(m.agen_minta_link?" ("+m.agen_minta_link+" agen)":"")+"</td><td>"+m.kasir_tertau+"</td><td>"+m.tagih_x402+(m.x402_dompet_kosong?" · ditolak dompet kosong "+m.x402_dompet_kosong:"")+"</td><td>"+m.dipertemukan+"</td><td><b>"+m.lunas_n+"</b> ($"+m.lunas_usd+")</td></tr>"}).join("");
+  document.getElementById("sinyalTabel").innerHTML=mg.map(function(m){return"<tr><td>"+esc(m.mulai)+"</td><td>"+m.minta_link+(m.agen_minta_link?" ("+m.agen_minta_link+" agen)":"")+"</td><td><span data-ks='"+esc(m.mulai)+"'>"+m.kasir_tertau+"</span></td><td>"+m.tagih_x402+(m.x402_dompet_kosong?" · ditolak dompet kosong "+m.x402_dompet_kosong:"")+"</td><td>"+m.dipertemukan+"</td><td><b>"+m.lunas_n+"</b> ($"+m.lunas_usd+")</td></tr>"}).join("");
+  kasirDua();
   var dkos=mg.reduce(function(n,m){return n+(m.x402_dompet_kosong||0)},0);
   document.getElementById("sinyalKet").innerHTML=(dkos?'⚠️ '+dkos+' agen mau bayar x402 tapi ditolak karena dompet penerima belum dipasang. '+((function(){try{return (window.HM&&HM.owner&&HM.owner())||!!localStorage.getItem("pj_kunci")}catch(e){return false}})()?'<a href="#" id="x402Lihat">lihat tanggal &amp; jam, tandai beres, atau hapus</a> · ':''):"")+"Gampangnya: kalau angka LUNAS masih 0, belum ada agen yang benar-benar membayar — seberapa ramai pun kunjungannya.";
   var dk=S.detak||[],slot=[],kini=Date.now();for(var i=47;i>=0;i--){var a=kini-(i+1)*1800e3,b=kini-i*1800e3;slot.push(dk.filter(function(d){var t=new Date(d.pada).getTime();return t>a&&t<=b}))}
@@ -1046,6 +1065,11 @@ document.getElementById("bkKata").addEventListener("keydown",function(e){if(e.ke
 document.getElementById("bkHari").addEventListener("change",muatBukti);
 muatBukti();
 // ---- No. 19 Tebar Jala · No. 23 Komunitas · No. 20 Neuron owner
+/* 22 Des (owner: "tampilin dua angka"): angka kedua = total semua pesanan, diambil dari rute khusus owner. Tamu tidak pernah meminta/menerima angka ini. */
+var KS=null,KSm=0;function kasirPasang(){if(!KS)return;var f=function(e,n){if(n==null||e.dataset.dua)return;e.dataset.dua=1;e.textContent=e.textContent+" (total "+n+" dengan robot)";if(e.parentNode.tagName==="B")e.style.fontSize="17px"};
+  document.querySelectorAll("[data-ks]").forEach(function(e){f(e,(KS.minggu||{})[e.getAttribute("data-ks")])});document.querySelectorAll("[data-ks7]").forEach(function(e){f(e,KS.kasir_7h)})}
+function kasirDua(){var h=hOw();if(!h["x-perangkat"]&&!h["x-owner"])return;if(KS&&Date.now()-KSm<60000)return kasirPasang();
+  fetch(API+"?r=kasir_semua",{headers:h,cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.minggu){KS=d;KSm=Date.now();kasirPasang()}}).catch(function(){})}
 function hOw(){var h={"content-type":"application/json"};try{var k=localStorage.getItem("pj_kunci");if(k)h["x-perangkat"]=k;if(window.HM&&window.HM.owner&&window.HM.owner())h["x-owner"]=window.HM.pin()}catch(e){}return h}
 function muatTebar(){fetch(API+"?r=tebar",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
   document.getElementById("tjKanal").innerHTML=(d.kanal||[]).map(function(k){var ok=k.status==="hidup"||k.status==="siap"||k.status==="tercantum";
@@ -1146,9 +1170,10 @@ function muatPanglima(){var I=document.getElementById("plIsi");if(!I)return;
         :'<br><small style="opacity:.75">'+esc(z.status)+(z.diputus?' · '+new Date(z.diputus).toLocaleDateString("id-ID",{day:"numeric",month:"short"}):'')+(z.hasil?' · '+esc(String(z.hasil).slice(0,160)):'')+'</small>')+'</div>'}).join(""):'<small class="kosong">Tidak ada yang menunggu izin.</small>';
     var T=d.terakhir;if(!T){I.textContent="Belum ada laporan. Tekan Jalankan sekarang.";return}
     var A=T.angka||{},c=function(n,l){return'<span class="chip" style="margin:2px">'+l+' <b>'+(n==null?0:n)+'</b></span>'};
-    I.className="";I.innerHTML='<small class="kosong">Laporan '+new Date(T.pada).toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+'</small><div style="margin:6px 0">'+c(A.tamu_24j,"tamu 24 jam")+c(A.tamu_rata_7h,"rata-rata/hari")+c(A.cari_7h,"pencarian 7h")+c(A.lihat_barang_7h,"lihat barang")+c(A.minta_link_7h,"minta link")+c(A.kasir_7h,"kasir dibuka")+c(A.lunas_7h,"LUNAS")+'</div>'+
+    I.className="";I.innerHTML='<small class="kosong">Laporan '+new Date(T.pada).toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+'</small><div style="margin:6px 0">'+c(A.tamu_24j,"tamu 24 jam")+c(A.tamu_rata_7h,"rata-rata/hari")+c(A.cari_7h,"pencarian 7h")+c(A.lihat_barang_7h,"lihat barang")+c(A.minta_link_7h,"minta link")+c('<span data-ks7>'+(A.kasir_7h||0)+"</span>","kasir dibuka")+c(A.lunas_7h,"LUNAS")+'</div>'+
       '<b>Masalah</b><ol style="margin:4px 0 8px;padding-left:20px">'+((T.masalah||[]).map(function(m){return'<li style="margin:0 0 6px"><b>'+esc(m.judul)+'</b><br><small>Sebab: '+esc(m.sebab)+'<br>Solusi: '+esc(m.solusi)+'</small></li>'}).join("")||"<li>tidak ada yang menonjol</li>")+'</ol>'+
       '<b>Sudah dikerjakan YOSUA</b><ul style="margin:4px 0 8px;padding-left:20px">'+((T.dikerjakan||[]).map(function(k){return'<li>'+(k.ok?"✅ ":"⚠️ ")+esc(k.apa)+'<br><small>'+esc(k.hasil)+'</small></li>'}).join("")||"<li>tidak ada yang perlu</li>")+'</ul>'+(T.saran?'<b>Saran</b><p style="margin:4px 0">'+esc(T.saran)+'</p>':'');
+    kasirDua();
     document.getElementById("plRiwayat").innerHTML=(d.riwayat||[]).map(function(x){return'<p style="margin:4px 0"><small>'+new Date(x.pada).toLocaleDateString("id-ID",{day:"numeric",month:"short"})+' · '+(x.masalah||[]).length+' masalah · '+(x.dikerjakan||[]).filter(function(k){return k.ok}).length+' tindakan berhasil · lunas '+((x.angka||{}).lunas_7h||0)+'</small></p>'}).join("");
   }).catch(function(){I.textContent="gagal memuat, coba muat ulang"})}
 document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-pliz]");if(!b)return;var ya=b.dataset.setuju==="1";if(ya&&!confirm("Yakin? "+b.textContent))return;b.disabled=true;
