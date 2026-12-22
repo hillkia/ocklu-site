@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-21 06:40 WIB",
+ "diperbarui": "2026-12-22 09:13 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
  "jumlah": 122,
  "penawaran": [
@@ -182,11 +182,11 @@
   {
    "id": 169,
    "judul": "TerGreat — AI chat bot that answers leads and books appointments 24/7",
-   "deskripsi": "TerGreat reads your business website and FAQs, then answers every chat on your website (Instagram, Messenger and SMS ready to connect) and books appointments onto your calendar automatically. English + Indonesian. 7-day free trial: no booked appointments, you pay nothing. Then US$497/month + $0.04 per AI reply (Indonesia: Rp1.490.000/bulan + Rp500 per balasan). Built for small businesses: plumbers, clinics, salons, contractors, real estate.",
+   "deskripsi": "TerGreat reads your business website and FAQs, then answers every chat on your website (Instagram, Messenger and SMS ready to connect) and books appointments onto your calendar automatically. English + Indonesian. 7-day free trial: no booked appointments, you pay nothing. Then Rp58.000/bulan (US$3,50) + $0.04 per AI reply (Indonesia: Rp58.000/bulan + Rp500 per balasan). Built for small businesses: plumbers, clinics, salons, contractors, real estate.",
    "jenis": "agen",
    "industri": "agen ai & otomasi",
-   "harga": 497,
-   "mata_uang": "USD",
+   "harga": 58000,
+   "mata_uang": "IDR",
    "wilayah": "Global + Indonesia",
    "penjual": "OCKLU",
    "url": "https://tergreat.ocklu.com",
