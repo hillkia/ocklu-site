@@ -76,7 +76,7 @@ We are a broker and we have products. Let me help you — tell me what you need.
 - Offer page with packages and current IDR prices (edited by the owner, always up to date there): https://ocklu.com/siap-dibaca-ai/
 - Includes schema.org product data, llms.txt, auto-refreshed text product pages, MCP directory listing. No ranking guarantees.
 - Rumah Kreator (for content creators, see current price on the page): an AI-readable home site + content archive + direct follower list owned by the creator. Does not promise virality or bypassing platform restrictions: https://ocklu.com/siap-dibaca-ai/#kreator
-- Order: octavianus@ocklu.com. Live examples: https://tertau.ocklu.com/produk/ and the whole Hyper Market (every listing is AI-readable): https://ocklu.com/hypermarket/pasar/
+- Order: hillkiacakep@gmail.com. Live examples: https://tertau.ocklu.com/produk/ and the whole Hyper Market (every listing is AI-readable): https://ocklu.com/hypermarket/pasar/
 
 ## Warung Ocklu Ojol — food stalls with menus and IDR prices (AI-readable, refreshed every 3 hours)
 - Stall list with menus & prices (schema.org Restaurant + Menu): https://ocklu.com/warung/siap/
@@ -260,7 +260,7 @@ OCKLU — Business Automation in Five Acts
  Free Buku Kios (shop ledger) Record small-shop sales by chat, photo or Excel. No login. 
  Rp15,000 / month Ojol Untung Profit-or-loss calculator for every ride order, plus local info for drivers. 
 
- © 2026 OCKLU · Business Automation · octavianus@ocklu.com
+ © 2026 OCKLU · Business Automation · hillkiacakep@gmail.com
 
 ---
 
@@ -302,11 +302,11 @@ Kebijakan Privasi · OCKLU
  Data penjual: nama usaha, barang, harga, wilayah, dan kontak. Kontak penjual tidak pernah ditampilkan ke pembeli sebelum kedua pihak setuju. 
  Pembayaran diproses oleh PayPal, Gumroad, atau jaringan x402 (USDC). OCKLU tidak menyimpan nomor kartu atau data rekening. 
  Kami tidak menjual data pribadi. Data agregat tanpa identitas bisa dipakai untuk laporan. 
- Hapus atau ubah data: email octavianus@ocklu.com . 
+ Hapus atau ubah data: email hillkiacakep@gmail.com . 
  Tunduk pada UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi. 
 
  Privacy Policy (English) 
- We log visit time, tool used and User-Agent. IP addresses are kept by our security layer for abuse prevention and deleted after 30 days. Seller contacts are never shown before both sides agree. Payments are processed by PayPal, Gumroad or x402 (USDC); we do not store card or bank data. We do not sell personal data. Requests: octavianus@ocklu.com. 
+ We log visit time, tool used and User-Agent. IP addresses are kept by our security layer for abuse prevention and deleted after 30 days. Seller contacts are never shown before both sides agree. Payments are processed by PayPal, Gumroad or x402 (USDC); we do not store card or bank data. We do not sell personal data. Requests: hillkiacakep@gmail.com. 
  ocklu.com · Hyper Market
 
 ---

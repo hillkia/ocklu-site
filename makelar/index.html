@@ -59,7 +59,7 @@ footer{margin-top:40px;color:var(--redup);font-size:13px}
     <div class="kartu"><b>Tumbuh · Growth</b><div class="harga">$29<small class="redup">/30 hari</small></div><p class="redup" data-t="pk2">15 barang/kebutuhan aktif, pencarian lebih sering, laporan temuan berkala. Ditambah fee 7% kalau deal jadi.</p></div>
   </div>
   <p class="redup" data-t="bayar_info">Pembayaran lewat Ofin Pay (PayPal). Mau coba? Kirim email, nanti kami balas dan bantu isi halamannya:</p>
-  <a class="btn utama" href="mailto:octavianus@ocklu.com?subject=Daftar%20OCKLU%20Makelar" data-t="daftar">Daftar sekarang</a>
+  <a class="btn utama" href="mailto:hillkiacakep@gmail.com?subject=Daftar%20OCKLU%20Makelar" data-t="daftar">Daftar sekarang</a>
 </section>
 
 <section id="s-direktori">
@@ -152,7 +152,7 @@ async function cari(){const q=document.getElementById("q").value,ind=document.ge
   h.innerHTML=d.bisnis.length?d.bisnis.map(b=>`<div class="kartu"><b>${esc(b.bisnis||b.nama)}</b><div><span class="tag">${esc(b.industri)}</span><span class="tag">${esc(b.jenis)}</span><span class="tag">${esc(b.skala)}</span>${b.kota?`<span class="tag">${esc(b.kota)}</span>`:""}</div>
    <p class="redup">${esc(b.tentang)}</p>${b.jual.length?`<div><b>${bhs==="en"?"Sells":"Jual"}:</b> ${b.jual.map(j=>esc(j.apa)+(j.harga?` (${esc(j.harga)} ${esc(j.mata_uang)})`:"")).join("; ")}</div>`:""}
    ${b.cari.length?`<div><b>${bhs==="en"?"Needs":"Cari"}:</b> ${b.cari.map(j=>esc(j.apa)).join("; ")}</div>`:""}<div style="margin-top:6px">${medsos(b)}</div>
-   <a class="btn" style="display:inline-block;margin-top:8px" href="mailto:octavianus@ocklu.com?subject=${encodeURIComponent("Minta dikenalkan: "+(b.bisnis||b.nama))}">${bhs==="en"?"Ask for introduction":"Minta dikenalkan"}</a></div>`).join(""):`<p class="redup">${bhs==="en"?"No business found yet.":"Belum ada bisnis yang cocok."}</p>`}
+   <a class="btn" style="display:inline-block;margin-top:8px" href="mailto:hillkiacakep@gmail.com?subject=${encodeURIComponent("Minta dikenalkan: "+(b.bisnis||b.nama))}">${bhs==="en"?"Ask for introduction":"Minta dikenalkan"}</a></div>`).join(""):`<p class="redup">${bhs==="en"?"No business found yet.":"Belum ada bisnis yang cocok."}</p>`}
  catch(e){h.innerHTML=`<p class="gagal">${bhs==="en"?"Network error, try again.":"Gagal memuat, coba lagi."}</p>`}}
 document.getElementById("cariBtn").onclick=cari;document.getElementById("q").onkeydown=e=>{if(e.key==="Enter")cari()};
 // ---- tab pelanggan: #slug.kunci
