@@ -1,5 +1,5 @@
 {
- "w": "2026-12-23T13:01:21Z",
+ "w": "2026-12-23T13:53:20Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -55,6 +55,40 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-23T11:11:55Z",
+   "media": 2,
+   "judul": {
+    "id": "Kapolres Sukabumi Rangkul Komunitas Ojol, Tampung Aspirasi hingga Perkuat Sinergi Kamtibmas",
+    "en": "Kapolres Sukabumi Rangkul Komunitas Ojol, Tampung Aspirasi hingga Perkuat Sinergi Kamtibmas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "lingkar pena",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWFJNXV0YkpxamQ3UDRuTU5LNGNYb2lDTzZaOEFTb2kzV1dRN3NHLVdnMHFoa0ZzVjY3NjB6TmxDdW1BVUtNUmJ4ZlYyekJ5R2FTemRDRDlJcUFCQVpEdnVZcUhTVWhwNEpfTlZHUEF3N2d0YXdVVElHQnhLUzFmT1RCT3dkTm03U1NFRFpWb2dlbkQ0MFRrYS0yOC1IOWV3QXlkdHUweXBhaloxZzRSZ003c0o?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T08:29:35Z",
+   "media": 2,
+   "judul": {
+    "id": "Semeru Masih Level Siaga, BNPB Ingatkan Ancaman Erupsi dan Banjir Lahar saat Nataru",
+    "en": "Semeru Masih Level Siaga, BNPB Ingatkan Ancaman Erupsi dan Banjir Lahar saat Nataru"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "news.okezone.com",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMUxhQ3JEWEtfNXdvOVctNmVNVHF6NWtWUkh0OHdvUWVwT2hjcVUyMk5kaUxNbUFuTlUwc2MzSkhFZ29uYzM0bkRGbVQxOEEtMW4tWGF5X1RsMDM3ZUZsUEluZ3NISlp1N0ZwQkMyTE55N0JqVk9HWlNNQlhVWDVWcFd3RFlOTTZ3aVRGMWlYMDF6aXRWX3VYOUVabzRXcjlGbDlxVkVYanhTNkN1U3lyV0RXa1ZxTWkteXRzLTdnOGVWNHZVd2FPNFpDV2luZkXSAc8BQVVfeXFMUDFMYUNyRFhLXzV3bzlXLTZlTVRxejVrVlJIdDh3b1FlcE9oY3FVMjJOZGlMTW1Bbk5VMHNjM0pIRWdvbmMzNG5ERm1UMThBLTFuLVhheV9UbDAzN2VGbFBJbmdzSEpadTdGcEJDMkxOeTdCalZPR1pTTUJYVVg1VnBXd0RZTk02d2lURjFpWDAxeml0Vl91WDlFWm80V3I5Rmw5cVZFWGp4UzZDdVN5cldEV2tWcU1pLXl0cy03ZzhlVjR2VXdhTzRaQ1dpbmZF?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-22T20:23:00Z",
    "media": 5,
    "judul": {
@@ -68,6 +102,40 @@
    "sumber": {
     "nama": "JPNN.com",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUQtYlM1bHZEYXptTGhSM2R3OHRsMFhyTWQ3QTE5YWRBQllDMl9iclJQanA5anBBZzlhcVRKbGRlWF9GVEJUdzBCb053OGJ1YzkzYXU5cHJEUE1nRllGcEZ5Z1lQOFBXNnRqQUlRUXMxa0NCT0VKa202Z1k3Tl9nMTVVSVg5YVREemxGbzdFNV9RNXNDNDY40gGaAUFVX3lxTE1SUmhnN2pQaTlhaXZZN2RqV3RQd3NMUkEyX0RqQlZBYnNkTDdPTnJhR0pWTlpwQzB2QTN4Q1kyZ1JEaFR2akFiVGxHU05UUnlNU2VBZEZ1eWM4VFFIZk5JMnk0UmtBTk9tZVJSRWdTdVJOWnZMZEROMk43X2pIRDMxZzdhUWdnU3o4NEZjR0FDdl9veU9Kelc2SEE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T13:22:27Z",
+   "media": 1,
+   "judul": {
+    "id": "Kapolres Sukabumi Temui Ojol, Bahas Kamtibmas dan Begal",
+    "en": "Kapolres Sukabumi Temui Ojol, Bahas Kamtibmas dan Begal"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Mitrapol",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSmEwYVJjcXQ2OE5qUUNIbVhBTjJ3ZkZMUTl3SHdJeFhCSEw3cWpmZldHYVF6UVdpa0hlNHA0cERMZ0N2cnM5ZlVqMXZOZU1NRlRvNWRCellBaVVfTlVaSUhsT2x2RXkySU9fY1JuZS1tQ0RYeC1xVWxjY2JoTVQwMm01aUtvUWRvaEhyVk1zUHU?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T12:47:18Z",
+   "media": 1,
+   "judul": {
+    "id": "Musim Hujan, Dini Rahmania: Alih Fungsi Lahan Jadi Ancaman Nyata Penyebab Banjir",
+    "en": "Musim Hujan, Dini Rahmania: Alih Fungsi Lahan Jadi Ancaman Nyata Penyebab Banjir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "PANTURA7.com",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0F1ZEdmUXZIaTZ5dHI3aEFsLVA5QWVOSnY3Sjk4c3FsWTdYZXR0aWxtMU55emxrdnRsN096a2ZZclhSNUxoMjNFbTYxVEhsbWZyMEwwSGJhRVVXa0FKM254NlRpMzV1MEhBTXFObFZ2ODlfZXpYMkhvWmlZX29WNlI2YTFZbmdKb2hHdlNhaDZyQUVSdTBCSGdseUtaSF9SSG8yY2ktdjF6V0NwR09EMFNHZHVPUQ?oc=5"
    }
   },
   {
@@ -89,19 +157,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-23T00:23:14Z",
-   "media": 3,
+   "waktu": "2026-12-23T11:59:30Z",
+   "media": 1,
    "judul": {
-    "id": "Satpas Colombo Gelar Kebersamaan dengan 230 Srikandi Ojol Surabaya di Hari Ibu 2026",
-    "en": "Satpas Colombo Gelar Kebersamaan dengan 230 Srikandi Ojol Surabaya di Hari Ibu 2026"
+    "id": "Pemkab Tanah Bumbu Serahkan Santunan BPJS Ketenagakerjaan Rp236,5 Juta kepada Ahli Waris Driver Ojol",
+    "en": "Pemkab Tanah Bumbu Serahkan Santunan BPJS Ketenagakerjaan Rp236,5 Juta kepada Ahli Waris Driver Ojol"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "BeritaTKP.Com",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW1zdWhGcUt3eEpGdWNRNVdOcHFKV0NDY3h2SkFaVGlDdVdtZVhOX1ZFVU5DeHNNMzliUndqa1RUcUpXa1Z3c2hGalRQdi1oZllTUUdqQWU1R3NpT0VJSTBUakc3czNxUWNzbWpnaEZDbjkzNVRBbFFlNWRlTm9BcmdvT3VpdFRrTFQtbHZ4QWJ4cXVOb1B4TWp5OFJIdHFlMTR1MQ?oc=5"
+    "nama": "Redaksi 8",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZjY5Zk94MmFfWGhvUEs4bDlnakU1bnRyQVB5WnF5dkxQSHY3TWZ1TXVwMnItbXNkM1pRLXBuenpZaTZLY21YU3dJQjNTRlRYYlR4MFNDbGUzRDlWcm5DNG5ZS212VWUtdDBpOTdYYUE0RG1IejNDdkx4ZHNwSjR3dUFmeUltZ1FxTmdobER2cEFTQTZPUlBqRzVBOG1VblZieHpfeWFxWUdYamJ4aFJobGt1OGRiU0Zab1AtRkV3?oc=5"
    }
   }
  ]
