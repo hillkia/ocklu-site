@@ -1,7 +1,41 @@
 {
- "w": "2026-12-23T14:58:12Z",
+ "w": "2026-12-23T16:03:10Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T14:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Wakil Ketua MPR Ungkap Data DEN soal Pertalite, Muncul Angka Rp 14.000",
+    "en": "Wakil Ketua MPR Ungkap Data DEN soal Pertalite, Muncul Angka Rp 14.000"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikFinance",
+    "url": "https://finance.detik.com/energi/d-8809690/wakil-ketua-mpr-ungkap-data-den-soal-pertalite-muncul-angka-rp-14-000"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T14:25:52Z",
+   "media": 3,
+   "judul": {
+    "id": "Kapolres Sukabumi Rangkul Komunitas Ojol, Tampung Aspirasi hingga Perkuat Sinergi Kamtibmas",
+    "en": "Kapolres Sukabumi Rangkul Komunitas Ojol, Tampung Aspirasi hingga Perkuat Sinergi Kamtibmas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "MediaSakti",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOHhaOTc1Zm8zYzk5aTNfRnc3dWk3bUkxcHRuMmtoZlJ2c1FjMGo2VGJjanRyRzZyWHBUdnBRQnR0cmtBN3pzYjJPQkNEdXMtd25KSHZfTmhSMkxYa184cTl5VXVZX0h2NmgydFowbHIyWHlkYXdYZy1DY2pWVnBVdTAwMldvVGM4Q0FselFjbXJ2eUVEQ1dXeG5iTHQzZjhCT2lKRXhTR2swVXROU20yZGNvcjlpYmZoMEN1djlhVmhhU3RXa3U0?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-23T09:45:03Z",
@@ -55,19 +89,36 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-23T11:11:55Z",
+   "waktu": "2026-12-23T14:35:42Z",
    "media": 2,
    "judul": {
-    "id": "Kapolres Sukabumi Rangkul Komunitas Ojol, Tampung Aspirasi hingga Perkuat Sinergi Kamtibmas",
-    "en": "Kapolres Sukabumi Rangkul Komunitas Ojol, Tampung Aspirasi hingga Perkuat Sinergi Kamtibmas"
+    "id": "Bahlil Pastikan Pasokan Energi Aman dan Harga BBM Stabil",
+    "en": "Bahlil Pastikan Pasokan Energi Aman dan Harga BBM Stabil"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "lingkar pena",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWFJNXV0YkpxamQ3UDRuTU5LNGNYb2lDTzZaOEFTb2kzV1dRN3NHLVdnMHFoa0ZzVjY3NjB6TmxDdW1BVUtNUmJ4ZlYyekJ5R2FTemRDRDlJcUFCQVpEdnVZcUhTVWhwNEpfTlZHUEF3N2d0YXdVVElHQnhLUzFmT1RCT3dkTm03U1NFRFpWb2dlbkQ0MFRrYS0yOC1IOWV3QXlkdHUweXBhaloxZzRSZ003c0o?oc=5"
+    "nama": "Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oTUVnMVhOekVLRWFEUWRVbEUzRjZTSFJtU3ZlZ0owcFJkangwWUpPOVk4WWxYZ2RZMldCNkxULWduUjBwRWZqbF9SVG4ycW9PSVpEWXNkWVFjVUN3WmM2VG52X3R5aG8?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T13:05:11Z",
+   "media": 2,
+   "judul": {
+    "id": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026",
+    "en": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Sakato.co.id",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVh3blFndjVvV2ttaTBNMnpmYkNGMFFGVjd5OURadC1hajVmb0pIejg4RXdSVzRLSFdybldGYUFkZjJjcng2bFZPLUJoTVd5Z1I1bzA4WlA3c0s3SlVQam96dTFNRTkzZnNKb21xLWhsTnJhVDdfTEhRSFRJU1J1VU5QdmVGSm5wZ0Y4SmZxcUpfQTVlTHNqYW1xWVk?oc=5"
    }
   },
   {
@@ -85,74 +136,6 @@
    "sumber": {
     "nama": "news.okezone.com",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMUxhQ3JEWEtfNXdvOVctNmVNVHF6NWtWUkh0OHdvUWVwT2hjcVUyMk5kaUxNbUFuTlUwc2MzSkhFZ29uYzM0bkRGbVQxOEEtMW4tWGF5X1RsMDM3ZUZsUEluZ3NISlp1N0ZwQkMyTE55N0JqVk9HWlNNQlhVWDVWcFd3RFlOTTZ3aVRGMWlYMDF6aXRWX3VYOUVabzRXcjlGbDlxVkVYanhTNkN1U3lyV0RXa1ZxTWkteXRzLTdnOGVWNHZVd2FPNFpDV2luZkXSAc8BQVVfeXFMUDFMYUNyRFhLXzV3bzlXLTZlTVRxejVrVlJIdDh3b1FlcE9oY3FVMjJOZGlMTW1Bbk5VMHNjM0pIRWdvbmMzNG5ERm1UMThBLTFuLVhheV9UbDAzN2VGbFBJbmdzSEpadTdGcEJDMkxOeTdCalZPR1pTTUJYVVg1VnBXd0RZTk02d2lURjFpWDAxeml0Vl91WDlFWm80V3I5Rmw5cVZFWGp4UzZDdVN5cldEV2tWcU1pLXl0cy03ZzhlVjR2VXdhTzRaQ1dpbmZF?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-22T20:23:00Z",
-   "media": 5,
-   "judul": {
-    "id": "Pertamina Patra Niaga Beri Beasiswa untuk Anak Mitra Pengemudi Ojol",
-    "en": "Pertamina Patra Niaga Beri Beasiswa untuk Anak Mitra Pengemudi Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "JPNN.com",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUQtYlM1bHZEYXptTGhSM2R3OHRsMFhyTWQ3QTE5YWRBQllDMl9iclJQanA5anBBZzlhcVRKbGRlWF9GVEJUdzBCb053OGJ1YzkzYXU5cHJEUE1nRllGcEZ5Z1lQOFBXNnRqQUlRUXMxa0NCT0VKa202Z1k3Tl9nMTVVSVg5YVREemxGbzdFNV9RNXNDNDY40gGaAUFVX3lxTE1SUmhnN2pQaTlhaXZZN2RqV3RQd3NMUkEyX0RqQlZBYnNkTDdPTnJhR0pWTlpwQzB2QTN4Q1kyZ1JEaFR2akFiVGxHU05UUnlNU2VBZEZ1eWM4VFFIZk5JMnk0UmtBTk9tZVJSRWdTdVJOWnZMZEROMk43X2pIRDMxZzdhUWdnU3o4NEZjR0FDdl9veU9Kelc2SEE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T13:22:27Z",
-   "media": 1,
-   "judul": {
-    "id": "Kapolres Sukabumi Temui Ojol, Bahas Kamtibmas dan Begal",
-    "en": "Kapolres Sukabumi Temui Ojol, Bahas Kamtibmas dan Begal"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Mitrapol",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSmEwYVJjcXQ2OE5qUUNIbVhBTjJ3ZkZMUTl3SHdJeFhCSEw3cWpmZldHYVF6UVdpa0hlNHA0cERMZ0N2cnM5ZlVqMXZOZU1NRlRvNWRCellBaVVfTlVaSUhsT2x2RXkySU9fY1JuZS1tQ0RYeC1xVWxjY2JoTVQwMm01aUtvUWRvaEhyVk1zUHU?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T13:10:08Z",
-   "media": 1,
-   "judul": {
-    "id": "Diduga Langsir BBM Subsidi Lintas Tiga SPBU, Pria Paruh Baya di Nagan Raya Aceh Berurusan dengan Polisi",
-    "en": "Diduga Langsir BBM Subsidi Lintas Tiga SPBU, Pria Paruh Baya di Nagan Raya Aceh Berurusan dengan Polisi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "KBA.ONE",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYVJLd3R1XzlxeVRBZFN6VjU0clMtQWFycG52OVVoZ0dLZjlBd3RwMlN3T2wzejd1Vm1xZ3ZTX05Na21iZEZYNmFCWm1WU1FPWE0wUjF2MFV1cV9MNkNYS1l4WU9WN2U2aEJVQVlPelFtc0VFTFNPU0NjOHI4MmxJRk1EWElYX0xFaHlOTFdHV0pkZG5vQVRtYWt3ckQ0a1Q1eVV5NHFxM3pKVVcyT1Y4ZnVJcldOSTZMRy0tdk5USVBrMGpKaFllcTUySFNOV0lQek1QSQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T12:47:18Z",
-   "media": 1,
-   "judul": {
-    "id": "Musim Hujan, Dini Rahmania: Alih Fungsi Lahan Jadi Ancaman Nyata Penyebab Banjir",
-    "en": "Musim Hujan, Dini Rahmania: Alih Fungsi Lahan Jadi Ancaman Nyata Penyebab Banjir"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "PANTURA7.com",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0F1ZEdmUXZIaTZ5dHI3aEFsLVA5QWVOSnY3Sjk4c3FsWTdYZXR0aWxtMU55emxrdnRsN096a2ZZclhSNUxoMjNFbTYxVEhsbWZyMEwwSGJhRVVXa0FKM254NlRpMzV1MEhBTXFObFZ2ODlfZXpYMkhvWmlZX29WNlI2YTFZbmdKb2hHdlNhaDZyQUVSdTBCSGdseUtaSF9SSG8yY2ktdjF6V0NwR09EMFNHZHVPUQ?oc=5"
    }
   }
  ]
