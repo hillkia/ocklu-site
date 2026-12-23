@@ -1,5 +1,5 @@
 {
- "w": "2026-12-23T13:53:20Z",
+ "w": "2026-12-23T14:58:12Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -123,6 +123,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-23T13:10:08Z",
+   "media": 1,
+   "judul": {
+    "id": "Diduga Langsir BBM Subsidi Lintas Tiga SPBU, Pria Paruh Baya di Nagan Raya Aceh Berurusan dengan Polisi",
+    "en": "Diduga Langsir BBM Subsidi Lintas Tiga SPBU, Pria Paruh Baya di Nagan Raya Aceh Berurusan dengan Polisi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "KBA.ONE",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYVJLd3R1XzlxeVRBZFN6VjU0clMtQWFycG52OVVoZ0dLZjlBd3RwMlN3T2wzejd1Vm1xZ3ZTX05Na21iZEZYNmFCWm1WU1FPWE0wUjF2MFV1cV9MNkNYS1l4WU9WN2U2aEJVQVlPelFtc0VFTFNPU0NjOHI4MmxJRk1EWElYX0xFaHlOTFdHV0pkZG5vQVRtYWt3ckQ0a1Q1eVV5NHFxM3pKVVcyT1Y4ZnVJcldOSTZMRy0tdk5USVBrMGpKaFllcTUySFNOV0lQek1QSQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-23T12:47:18Z",
    "media": 1,
    "judul": {
@@ -136,40 +153,6 @@
    "sumber": {
     "nama": "PANTURA7.com",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0F1ZEdmUXZIaTZ5dHI3aEFsLVA5QWVOSnY3Sjk4c3FsWTdYZXR0aWxtMU55emxrdnRsN096a2ZZclhSNUxoMjNFbTYxVEhsbWZyMEwwSGJhRVVXa0FKM254NlRpMzV1MEhBTXFObFZ2ODlfZXpYMkhvWmlZX29WNlI2YTFZbmdKb2hHdlNhaDZyQUVSdTBCSGdseUtaSF9SSG8yY2ktdjF6V0NwR09EMFNHZHVPUQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-22T16:23:38Z",
-   "media": 6,
-   "judul": {
-    "id": "Pertamina Patra Niaga Berikan Beasiswa kepada Dua Anak Mitra Pengemudi Ojol",
-    "en": "Pertamina Patra Niaga Berikan Beasiswa kepada Dua Anak Mitra Pengemudi Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "VIVA.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFhHRGFjeW5HUWJXYTBqblZtY0lMUEJDT0RPTVJxUkprZi1iZTZMcWhSM1B0aWY4ZmZ5a2NOUk5DMlJ2M3lhdUtKU2txX3RTc19mT2ZuWWVhRXNTdmpVUWRCT0FYYmNIOHlscnVHclhtQjY3Y1UxU2dCWHhQNnBidnFhQlpFUE54UlVxdW40UFFMMWdIalRfd291X0NpZWRPWVp0STZkOFd6Wi1EN1d4Y0ZUdlN5X01GVnFWdHlsa3VySlnSAcgBQVVfeXFMT2U2bzBJR0Ria2JMZ2xKUkpfdEQ5SHgyajBwVHRnZWNGbHNsQjlPNGpNczBxdVVsSDYydXk4aXAzYkRRTWJGZG5mY2RpM3hFM2cySU1haDJNOGJFM0w0QnJZRDJxV3Qwb2UyMHo5UkoxU0dncWQ5TlVtUWRXOERlSkdOUGg2ZUxYSDFkQ0N1S2NDM0ZLcDhTZFhwdjBuMEUtMEZtTFpaVVozelF6aUVxeWs3YzNTNFZPaC1aSmNGTEx0c1A0cEZUZnU?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T11:59:30Z",
-   "media": 1,
-   "judul": {
-    "id": "Pemkab Tanah Bumbu Serahkan Santunan BPJS Ketenagakerjaan Rp236,5 Juta kepada Ahli Waris Driver Ojol",
-    "en": "Pemkab Tanah Bumbu Serahkan Santunan BPJS Ketenagakerjaan Rp236,5 Juta kepada Ahli Waris Driver Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Redaksi 8",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZjY5Zk94MmFfWGhvUEs4bDlnakU1bnRyQVB5WnF5dkxQSHY3TWZ1TXVwMnItbXNkM1pRLXBuenpZaTZLY21YU3dJQjNTRlRYYlR4MFNDbGUzRDlWcm5DNG5ZS212VWUtdDBpOTdYYUE0RG1IejNDdkx4ZHNwSjR3dUFmeUltZ1FxTmdobER2cEFTQTZPUlBqRzVBOG1VblZieHpfeWFxWUdYamJ4aFJobGt1OGRiU0Zab1AtRkV3?oc=5"
    }
   }
  ]
