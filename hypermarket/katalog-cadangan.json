@@ -1,8 +1,24 @@
 {
- "diperbarui": "2026-12-22 09:13 WIB",
+ "diperbarui": "2026-12-23 07:33 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
- "jumlah": 122,
+ "jumlah": 123,
  "penawaran": [
+  {
+   "id": 181,
+   "judul": "FotoKilat — foto HP jadi foto katalog ala studio (Shopee, Tokopedia, TikTok Shop)",
+   "deskripsi": "Kirim foto produk dari HP; dalam hitungan detik latarnya jadi polos bersih (putih/abu/krem), produk dirapikan + bayangan halus, ukuran 1200x1200 siap Shopee, Tokopedia, TikTok Shop. Contoh bertanda air GRATIS dulu, bayar kalau suka: HD Rp5.000/foto atau Rp20.000/5 foto. Agen AI bisa pesan lewat API: POST /api/pesan (foto_url atau base64), GET /api/status. Phone photo to studio-style marketplace product image, free watermarked preview, US$1/photo or US$4/5. Dijalankan agen AI OCKLU, dicek manusia.",
+   "jenis": "jasa",
+   "industri": "jasa digital",
+   "harga": 5000,
+   "mata_uang": "IDR",
+   "wilayah": "Global + Indonesia",
+   "penjual": "OCKLU",
+   "url": "https://fotokilat.103-150-227-57.sslip.io",
+   "foto": null,
+   "kanal": null,
+   "pada": "2026-12-22T13:56:18.945761+07:00",
+   "status": "aktif"
+  },
   {
    "id": 180,
    "judul": "Paket Konten 30 Hari Kerajinan Tangan (Handmade): 30 Gambar + 30 Caption + Jadwal Posting",
