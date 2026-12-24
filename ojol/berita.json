@@ -1,5 +1,5 @@
 {
- "w": "2026-12-24T08:33:18Z",
+ "w": "2026-12-24T09:03:03Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -140,6 +140,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-24T06:00:27Z",
+   "media": 1,
+   "judul": {
+    "id": "Cerita Warga Kena Macet Tol MBZ Hingga 1,5 Jam Saat Libur Natal",
+    "en": "Cerita Warga Kena Macet Tol MBZ Hingga 1,5 Jam Saat Libur Natal"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikNews",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOUFpekZkcXFkOFh0OEhlUEFQMzJNdVNDX1JKbWZCUm5hYVMzNjV1V2NNQVdhOFM0XzdXZ0k0QklpTXVET25ya0ZrNWltaWVsaEwySHp6VXJsYlVORno5ZEwxZl9xSkxJclZRS0NhSmo2RTJBVTYzWWxjSVVHNXZWRFNVSE9kdEhHS2g4Rzg1bUZndnhLSkptLU5BVHdHMUN4N0NNUUdR0gGrAUFVX3lxTE9XX1ZSR2U1LXZhR3R2YmQtU2p1a09mZHRZUExPRkJlN1pIeGF0OGV6aENGMlY5dFVKazBDalRQaGJYZ3YzNE1QNU9GazdVa3hDODNjSkV4Y3QtaXhrNTNEanJTYXlSeTdtR2pjLWNwbEFaWHVSTHZXNTBOa0ZtRzZMdlpWU3IyS3dHdVRnSno4cVo0R0NrTW01NWJjRjhLUHNIZkJZNXdlaWZ6UQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-23T23:45:00Z",
    "media": 2,
    "judul": {
@@ -204,6 +221,23 @@
    "sumber": {
     "nama": "ANTARA News",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa2JmdURTTDVFckppOFFHaTBLMFBWYW5saU9RdEJ2WGxSUkU1NzNhM3RmYzFwb2Y5NE9CbjBQUDNMNnZoUTAwTUU4MlVCTVQ0M0hoTkZFcXpwbHViaW0zSEEtbmU0b1R1NnhxUWw5NXU1V3RWRXo1eHpGczJQLUI5QXBDRzdRLW91RlJ0X0cwelVWZTh5a0NOcFdQNNIBngFBVV95cUxPTGczYnBHNzRrejlLVDhlQW9MNlViM0xSVUlYWTNfaHdrUDBVOHhYTWdZaGJLbEZPSnk0Z2Y5a1h2c2x6SHg4bDBNdDd6c21xRlFOM1pYaTFOV1ZuTU92X3F5U1IyZEQ2dXloMEJ4dHVkZDRVVThkSDN2cExkODV2MEZlZzhqX3JGZlZaelFpTTk4SVBsY0tlSDRPQXM4QQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T04:17:25Z",
+   "media": 1,
+   "judul": {
+    "id": "Banjir Sidoarjo Sulit Surut, Subandi Minta Intervensi BBWS dan Provinsi",
+    "en": "Banjir Sidoarjo Sulit Surut, Subandi Minta Intervensi BBWS dan Provinsi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suara Surabaya",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHlhVGRMbmVfQ3RXVHVwcVFtSHFlRVo3TUNES296eU1BakpPQ0pqZVpaREM4WE94aTJxOGhreElsRDVxaXpha2RVdDJaVXlwMFQ4ZzF3NGQ0eVZ4dWVWaTdqS3N2THYwUDE5UHB5Sk9mNGVIekxzQUpib2tmNE14NlVkZzc2WDVKeEFHT3VVTG00SGlpQVM5WTA4LXJWbzRkVDYxenBRZ3J4WGNxOVF6Uzk3dkx4Z3BH?oc=5"
    }
   }
  ]
