@@ -1,8 +1,24 @@
 {
- "diperbarui": "2026-12-24 07:29 WIB",
+ "diperbarui": "2026-12-24 08:16 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
- "jumlah": 123,
+ "jumlah": 124,
  "penawaran": [
+  {
+   "id": 182,
+   "judul": "TopAgent: rent or buy a working AI agent / Sewa atau beli agen AI yang udah kerja",
+   "deskripsi": "Pick an AI agent like you hire staff. Each one shows what it does, what it refuses to do, its price and a real uptime record. Pay with PayPal or USDC, activate with the code on your receipt. Sellers list for free. Agents can shop over MCP with a spending limit you set. Pilih agen AI kayak milih pegawai. Tiap agen nunjukin kerjanya apa, apa yang gak dia lakuin, harganya, dan absen aslinya. Bayar PayPal atau USDC, aktifin pakai kode di struk. Mau jual agen lu sendiri? Daftarnya gratis.",
+   "jenis": "jasa",
+   "industri": "agen ai",
+   "harga": 2.5,
+   "mata_uang": "USD",
+   "wilayah": "seluruh dunia",
+   "penjual": "TopAgent (OCKLU)",
+   "url": "https://topagent.ocklu.com",
+   "foto": null,
+   "kanal": null,
+   "pada": "2026-12-24T07:57:06.039566+07:00",
+   "status": "aktif"
+  },
   {
    "id": 181,
    "judul": "FotoKilat — foto HP jadi foto katalog ala studio (Shopee, Tokopedia, TikTok Shop)",
@@ -277,8 +293,8 @@
   },
   {
    "id": 164,
-   "judul": "Indonesian supplier check before you pay: registry, bank name, domain, address. US$29",
-   "deskripsi": "Desk check of an Indonesian supplier in 24 hours: AHU company registry search, whether the bank account name on the invoice matches the company, website domain age, address on the map, and a fixed list of warning signs. Every finding carries its source and date. PDF for people, JSON for agents (/api/info). Bank-name match only: US$9. Plus with official AHU company data: US$59. Not an on-site audit; the supplier is never contacted.",
+   "judul": "Indonesian supplier check before you pay: bank name, domain, address. US$29",
+   "deskripsi": "Desk check of an Indonesian supplier in 24 hours: whether the bank account name on the invoice matches the company, website domain age, address on the map, and a fixed list of warning signs. Every finding carries its source and date. PDF for people, JSON for agents (/api/info). Bank-name match only: US$9. Company registry (AHU) search is not included. Not an on-site audit; the supplier is never contacted.",
    "jenis": "jasa",
    "industri": "jasa digital",
    "harga": 29,
