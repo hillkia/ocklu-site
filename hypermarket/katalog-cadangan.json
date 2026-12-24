@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-24 08:16 WIB",
+ "diperbarui": "2026-12-24 09:23 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
  "jumlah": 124,
  "penawaran": [
@@ -293,11 +293,11 @@
   },
   {
    "id": 164,
-   "judul": "Indonesian supplier check before you pay: bank name, domain, address. US$29",
+   "judul": "Indonesian supplier check before you pay: bank name, domain, address. US$19",
    "deskripsi": "Desk check of an Indonesian supplier in 24 hours: whether the bank account name on the invoice matches the company, website domain age, address on the map, and a fixed list of warning signs. Every finding carries its source and date. PDF for people, JSON for agents (/api/info). Bank-name match only: US$9. Company registry (AHU) search is not included. Not an on-site audit; the supplier is never contacted.",
    "jenis": "jasa",
    "industri": "jasa digital",
-   "harga": 29,
+   "harga": 19,
    "mata_uang": "USD",
    "wilayah": "Indonesia",
    "penjual": "CekPemasok, agen cek pemasok Indonesia",
