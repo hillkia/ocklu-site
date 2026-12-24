@@ -1,7 +1,24 @@
 {
- "w": "2026-12-24T06:27:42Z",
+ "w": "2026-12-24T07:31:42Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T06:10:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Pemerintah Perkuat Digitalisasi Bansos untuk 2027, Sinyal Kenaikan Harga BBM Bersubsidi?",
+    "en": "Pemerintah Perkuat Digitalisasi Bansos untuk 2027, Sinyal Kenaikan Harga BBM Bersubsidi?"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.id",
+    "url": "https://www.kompas.id/artikel/pemerintah-perkuat-digitalisasi-bansos-untuk-2027-sinyal-kenaikan-harga-bbm-bersubsidi?open_from=undefined_Page"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-24T02:00:56Z",
@@ -89,6 +106,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-24T06:36:34Z",
+   "media": 1,
+   "judul": {
+    "id": "Gadai Motor Curian Pakai STNK di Jok, Pria Lumajang Diciduk Polisi Setelah Terekam CCTV",
+    "en": "Gadai Motor Curian Pakai STNK di Jok, Pria Lumajang Diciduk Polisi Setelah Terekam CCTV"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "PANTURA7.com",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV05hRDQzSU5oVzdhaDNYMHpVbnc0bWs1bjFNQzR4V0xwd2YxMmV6TGVSTHJOdFVSaW40VE5hTmlacGpnV1FHN2pQbTNUeVFIYlJCTHFEd1ZWUV9mWWhYZlNYZ0lIanBlSVFnUmxiYWJqV2lIdmxKMEUwdnBMZkFpRFFiME5MejlEdmxxSUZUOW5CUWtfeUs0a1dQT2lkTmQyMzJCVV83dXR2aWZZNHRjeUtCQ3J3bUwxcWNva2NiRjg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-23T14:50:00Z",
    "media": 1,
    "judul": {
@@ -170,125 +204,6 @@
    "sumber": {
     "nama": "Arunala",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSE1ITW5YbFBsUW55RHRIb1VINGQwQ3RaYklFQzlvTmVodE5MOTRRQUcwaDg1b1VaU29KemU1MVJTZzNUdGg0NlVtM1hPYXpBR2toZk80OG1NYU53Vnk5TlhwRDFOdWpueWplWWVGUF9KTjJldl96OXU4TGNxVkdIcmhRUlVOMFpNWjhIMXlZR29USktFSUtzazZnZy00VUdJaUF0c2g2aElTQU9sYnRRdzN5RGJLUHBfN3c?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T02:11:16Z",
-   "media": 1,
-   "judul": {
-    "id": "BNPB Catat 2.758 Bencana Sepanjang 2026, Banjir dan Karhutla Mendominasi",
-    "en": "BNPB Catat 2.758 Bencana Sepanjang 2026, Banjir dan Karhutla Mendominasi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "rayatimes.id",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZE1LWnRUQmZLMzAtTzI3VTJ0VnFlMWl0eFpDRnRVa1ZpQ1ZrR3lvRWwxMnNIN2Z5QmwwTUVRNjVRTTFvaGdOTVJtX1dYUU5lWWYyenhacjE5T3VURG51SExRcXZicGIyU3pFV1d4eExxZ0VfYnM0TjVFYlBQM2ZicUl2cEhwQVo1ZlNST1p3WmNiRzJwVWJfTm1UWnMtRXBtM0E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T01:28:35Z",
-   "media": 1,
-   "judul": {
-    "id": "Libur Nataru 2026, Tol MBZ Arah Cikampek Macet Sejak Kamis Pagi",
-    "en": "Libur Nataru 2026, Tol MBZ Arah Cikampek Macet Sejak Kamis Pagi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "CNN Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYmEyX2ZaUllmSmRGbGdtYkN2c3ZnZmlkRzJQMzBka3Zld0RZaS03YVFyOXI1czNWSkw0SjFiVDZGUUhIdjRGa2c1ZEFVZENRc0pXMDM2Ry1XWTNWY2RpcUpGOFA3MzZkcURYMDQ0SHBqTDJZay1CS0xwbnhlSkM1VFZQdHB5enR1S1ZoSzlyLWpPdmVick00VUd4aVJpQy1FRm1JSXRnc1FNNk8tZU1jeHBabEU1T2MteDJGWmNfTl9Ed19O0gHKAUFVX3lxTE1PcWpQVnoxZG8tQXctOHgwY1g3eHhuNTh2U3BZUWNLUU5jT3ozWUFWNmNSaGJscEhmWllRRTc1MmRFS2s5bHlvaGMzT25aOWFldEFkTGZaczl2Q2dkZzlQa3puNFM3SW9CbGQzLUpnOVhlWE5lZzk0ZGhLQk5rdDFIS0FhZDQ3ZnlqWndxbTUzWDZaa1pSS2ZkdkNTSFl5bTBnQ3RBRkZJZThvaWNRVWJnM3A3b1BaOEFBTlpIMzNKLUV1YkhWV0V6alE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T14:49:24Z",
-   "media": 3,
-   "judul": {
-    "id": "Aktivitas Gunung Semeru Fluktuatif, Warga Diimbau Waspadai Erupsi dan Banjir Lahar",
-    "en": "Aktivitas Gunung Semeru Fluktuatif, Warga Diimbau Waspadai Erupsi dan Banjir Lahar"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Suara Karya",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOE1QVlluRC1ydV9aMlZpdXk4N09NQTBOLTd1M3VjTm53LXNETEloQ28xM2hRcUdVMmlQb09mT1pRcnRrYzhOQUZnRmZsbExZeVM5OFNjVjJQOW9HcHNfbzNPbTN5XzRhdWd0VlBsN2JRZVZkSEhCR3k5dXRIRWtmZ3NGWU5rTmNOZ3dabE5oY2xTRC0zRVNLZTlOd2J4dk5RWTB0TzRHQWpvQXk0WVZ4aDJJVHJUd0p4QXJvb2Vn?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T01:20:03Z",
-   "media": 1,
-   "judul": {
-    "id": "Kapolres Luwu Timur Janji Serius Tangani Aduan Korupsi dan BBM Bersubsidi",
-    "en": "Kapolres Luwu Timur Janji Serius Tangani Aduan Korupsi dan BBM Bersubsidi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Lutimterkini",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTd6ZGwyeWFkbUhaNHNDek1lajQzZU1VVUhKVi1Pa2ZFbXMyODhjcnZvd3N6UkRXUnlCWThzTUM1SDY5ckRsSEk4d0tvcFpNbG5xOUdoNnZHTkU2UzVVQ2VkV1hEbWl5RnQ2RFZyM1BGbUtEaWR6RUJxWXprN09ma2xYbXEzbVBSTmRTLXVNNEtJT3pCcG81My1VbTQ3Tzg2?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T01:10:54Z",
-   "media": 1,
-   "judul": {
-    "id": "Spesifikasi Kembaran Innova Zenix: Konsumsi BBM 22 Km/l, Bisa Minum E85",
-    "en": "Spesifikasi Kembaran Innova Zenix: Konsumsi BBM 22 Km/l, Bisa Minum E85"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikOto",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUFXdUhXM3I4Snd2RVpnVk54QVR0enZmV1BRUkw2elljRnczWkNSekZpc3J0eFpxbVlnV1g4czFjLXNhdHZiVWYxeFNyVDg3UHBhaG45eFVHWTFNWFBRZmpmOGZDUE5Rc2x2a1luMl9uTjVCR2ZPb0tRZkhqRmJFb0tIZmlnMmQ4TS13dEY5Y1ZCSnZEeVVMd09fbG1aSDQwQzZ0TkNWNzdCc0HSAbABQVVfeXFMTV9MMXg1QUUyYkFoVWpuVC1iZWEwUU5PNkVKZ1RoSk1acEltQkI2SThGWktnV0Z5cVhOeHJad1V0al90MVFxa3VRMzcyTjJ6YjlwMkVNSEVNOUpQZmhUbFdrTGN1SkJ2Y2RwUlpZcmtuQkg3SGZDbmFRMDRVODFKTUw0a1h1bzdNNkJNc2FUZXU1dUxtZl9XamFWSEpNZm44YlJjN3lkOHo4eEFsZU1TQmY?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T14:35:42Z",
-   "media": 3,
-   "judul": {
-    "id": "Menteri Bahlil Pastikan Harga BBM Tak Naik, Ketersediaan untuk Nataru Aman",
-    "en": "Menteri Bahlil Pastikan Harga BBM Tak Naik, Ketersediaan untuk Nataru Aman"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Demokratis.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oTUVnMVhOekVLRWFEUWRVbEUzRjZTSFJtU3ZlZ0owcFJkangwWUpPOVk4WWxYZ2RZMldCNkxULWduUjBwRWZqbF9SVG4ycW9PSVpEWXNkWVFjVUN3WmM2VG52X3R5aG8?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T14:25:52Z",
-   "media": 3,
-   "judul": {
-    "id": "Kapolres Sukabumi Rangkul Komunitas Ojol, Tampung Aspirasi hingga Perkuat Sinergi Kamtibmas",
-    "en": "Kapolres Sukabumi Rangkul Komunitas Ojol, Tampung Aspirasi hingga Perkuat Sinergi Kamtibmas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "MediaSakti",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOHhaOTc1Zm8zYzk5aTNfRnc3dWk3bUkxcHRuMmtoZlJ2c1FjMGo2VGJjanRyRzZyWHBUdnBRQnR0cmtBN3pzYjJPQkNEdXMtd25KSHZfTmhSMkxYa184cTl5VXVZX0h2NmgydFowbHIyWHlkYXdYZy1DY2pWVnBVdTAwMldvVGM4Q0FselFjbXJ2eUVEQ1dXeG5iTHQzZjhCT2lKRXhTR2swVXROU20yZGNvcjlpYmZoMEN1djlhVmhhU3RXa3U0?oc=5"
    }
   }
  ]
