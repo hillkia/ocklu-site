@@ -1,5 +1,5 @@
 {
- "w": "2026-12-24T07:31:42Z",
+ "w": "2026-12-24T08:33:18Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -106,6 +106,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-24T06:52:47Z",
+   "media": 1,
+   "judul": {
+    "id": "Stok BBM dan Listrik di Sumbar Aman Saat Nataru 2026-2027, Pasokan dari Riau Disiapkan",
+    "en": "Stok BBM dan Listrik di Sumbar Aman Saat Nataru 2026-2027, Pasokan dari Riau Disiapkan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Ingatlah.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORnBvb1RlYWNYaWhlMDdIdVlZa0h6RXZtNFdKNU5xOXFXVndteF9LU3Y2YmprbXlVTnRIa0w2elloaUpoUm9TQ1I3cm8yeVVyNkJaQVVsbXlpWVdUQVVSbHpNY0pmY3VjZ1J3NTVnTmhUSUlSU2ZoYUJLWWdycXYyS0hNNjUtX2RGLUxTTm53ZGJtTUM2dHpHQ1JIRUlaVTdDUld5S2F1N0ZNMnlMMEoydC1namNuSjJXUFhHOGo1RQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-24T06:36:34Z",
    "media": 1,
    "judul": {
@@ -119,6 +136,40 @@
    "sumber": {
     "nama": "PANTURA7.com",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV05hRDQzSU5oVzdhaDNYMHpVbnc0bWs1bjFNQzR4V0xwd2YxMmV6TGVSTHJOdFVSaW40VE5hTmlacGpnV1FHN2pQbTNUeVFIYlJCTHFEd1ZWUV9mWWhYZlNYZ0lIanBlSVFnUmxiYWJqV2lIdmxKMEUwdnBMZkFpRFFiME5MejlEdmxxSUZUOW5CUWtfeUs0a1dQT2lkTmQyMzJCVV83dXR2aWZZNHRjeUtCQ3J3bUwxcWNva2NiRjg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T23:45:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026",
+    "en": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "feedberry.com",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFB1S0xuTk9EYXhwdnJkQzV6b0Z2cEtHOUJwc19ZaW5KUUhTdF9SVGVIMTAzQ1NDbWJMWjI5OU1MTzBCZnBuMXFTRzA4aUxpVXEyNG9SNFNUQ2prdE13aXk0c1F3UVZoZlRlTjBHUFVyb0tWdzN4eWJDa1RZWFRBNC1yWUpOZkZfbnFZ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T05:26:31Z",
+   "media": 1,
+   "judul": {
+    "id": "Dhany Indraswara Hadirkan Game Nyelip dari Macet TB Simatupang",
+    "en": "Dhany Indraswara Hadirkan Game Nyelip dari Macet TB Simatupang"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Peradaban.id",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FLUJ0bkVTMmNJWllJVnpYam1zdEtzemZjdE9ucWxOMWIybnRyNHFCSDhzZmowbVJnaXl1Mk00MGJ6ZkZiWENDeU5CdVBXX2tEVFRnME51Ql9vWW4xd3RjM2pFdkNtdlVfd3VhazFVVnE?oc=5"
    }
   },
   {
@@ -153,57 +204,6 @@
    "sumber": {
     "nama": "ANTARA News",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa2JmdURTTDVFckppOFFHaTBLMFBWYW5saU9RdEJ2WGxSUkU1NzNhM3RmYzFwb2Y5NE9CbjBQUDNMNnZoUTAwTUU4MlVCTVQ0M0hoTkZFcXpwbHViaW0zSEEtbmU0b1R1NnhxUWw5NXU1V3RWRXo1eHpGczJQLUI5QXBDRzdRLW91RlJ0X0cwelVWZTh5a0NOcFdQNNIBngFBVV95cUxPTGczYnBHNzRrejlLVDhlQW9MNlViM0xSVUlYWTNfaHdrUDBVOHhYTWdZaGJLbEZPSnk0Z2Y5a1h2c2x6SHg4bDBNdDd6c21xRlFOM1pYaTFOV1ZuTU92X3F5U1IyZEQ2dXloMEJ4dHVkZDRVVThkSDN2cExkODV2MEZlZzhqX3JGZlZaelFpTTk4SVBsY0tlSDRPQXM4QQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T03:05:05Z",
-   "media": 1,
-   "judul": {
-    "id": "Layanan Ojol Khusus Perempuan dan Anak Resmi Hadir di Jabodetabek Halaman 1",
-    "en": "Layanan Ojol Khusus Perempuan dan Anak Resmi Hadir di Jabodetabek Halaman 1"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUs2ZzhCcEFrLVRkUUJuSEVFaVQ5eTRlOHdndmhWQklfTkxYMUNIbHpXTFdzLXRKZlUzTThQZERPN3BKN3A3bHFRbFNpbE5qdUhjbjl0ZHhJd2VPOWdHNU1JVXpuYzhMZF9sc1djS213MmFBNVFTeTZleFZuOVY1eE1xellqdGxRNnp3bnhEdWhCN3VVdGJPMlIyMkRMeWRISF8wWGk4S05kRTc5WjNTdU44ZFBPZUJ4ZnA1ejJsMUsyNUE1M0E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T03:00:47Z",
-   "media": 1,
-   "judul": {
-    "id": "Viral Kisah Ibu Ojol Bawa Bayi 10 Bulan: Cari Rezeki Demi Beli Air dan Popok",
-    "en": "Viral Kisah Ibu Ojol Bawa Bayi 10 Bulan: Cari Rezeki Demi Beli Air dan Popok"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Wolipop",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFJzcEpNTzdLcnRlYVVKWTQ2MlRLeTZ6SVA0WlV1M0VnSmVBWFdHWXJzZGdYVWR0YV9kWVdxdjZjU2thajFleHZVTC1MQUU5ZTNtWjZPWEhvRk1RN2pBb0ZTNFpabFIzTFBFU3hxSzg5WFpVQUwzdkxySE15djl3eXB2WnJmZHl4alA5X3o3TlFFR2t1U3BwTWVUZlVqeVFZbEVxR3l5bWdYNjhkNlh0V051dnNGY2YtYjFxbNIBwgFBVV95cUxQbmNidFV0V3FyenJTTTVMWjBEUFRUX2hPMERKa1VudU5CVnlkWVl2VDVueWJXMFpnNDE4Ni1NN1VQUWRhekVxamlyUFpNY1dWVk9hSTFHRHdib1ZXblpnN0I5OHhjNkZkYV9UbXdVQWoyRklqdmN6TDNzWXVreHY3Xzc3SVR3cWo0VGFJZkllWTFHMVV6eUQ0SnUtaDF1NkZzT2tHanBtajNkSmhsOGNhQ2VSZVloTUVROEhMRTBaaVN1Zw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T02:21:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026",
-    "en": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Arunala",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSE1ITW5YbFBsUW55RHRIb1VINGQwQ3RaYklFQzlvTmVodE5MOTRRQUcwaDg1b1VaU29KemU1MVJTZzNUdGg0NlVtM1hPYXpBR2toZk80OG1NYU53Vnk5TlhwRDFOdWpueWplWWVGUF9KTjJldl96OXU4TGNxVkdIcmhRUlVOMFpNWjhIMXlZR29USktFSUtzazZnZy00VUdJaUF0c2g2aElTQU9sYnRRdzN5RGJLUHBfN3c?oc=5"
    }
   }
  ]
