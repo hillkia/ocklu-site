@@ -1,5 +1,5 @@
 {
- "w": "2026-12-24T11:45:33Z",
+ "w": "2026-12-24T12:48:31Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -225,6 +225,57 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-24T10:19:06Z",
+   "media": 1,
+   "judul": {
+    "id": "Brimob Polda Sumbar Bantu Warga yang Terdampak Banjir di Tanggul Hitam",
+    "en": "Brimob Polda Sumbar Bantu Warga yang Terdampak Banjir di Tanggul Hitam"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTFJV0RBelJfU0V0c3JlZzdpTC13Mm96cWhzNW1sM084Y2paLUhoV1ZYeUd4Q2UyelJlbzZ1aWRYaHl4MndSOGljZXVEOVNwanRTWUNqQXBwQWJkLU9rMEVhOHEzNmZDUXVqblF2dEMtejM1MTFaQ2VNTmV0b0lNNTA1eC1RdjRaSlFmb3I5eUFTQWJfNGdBcHhOVGx5R3MtT2pfY3U2V2ZUVTU4ZVI4Nw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T10:04:43Z",
+   "media": 1,
+   "judul": {
+    "id": "Polri Melalui Brimob Polda Sumut Membantu Pembersihan Pasca Bencana Banjir Yang Merendam Smp Negeri 1 Tanjung Pura",
+    "en": "Polri Melalui Brimob Polda Sumut Membantu Pembersihan Pasca Bencana Banjir Yang Merendam Smp Negeri 1 Tanjung Pura"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWmZtZU9nRGZTNGgwUmZrUE4wX1E4XzU0cVA1NFQxTHc4YWZLdjd5ZFlYaWdBUGp2dTdxVWJaSkVHMFFkU2pNdy1YOWFjdlFmUDg4Y0JLRkRwamVYY19vNDc3WWd0LVRPWkdVajRnVXg2MFA1eGhZazNyTmJJVklIR3BsdEhhNmhnblpXS0RkNUtGQzZaOHg5SXJLLWV3eGhmeVlLUFNocHFGQnZYVnh4am9nMHhBUWIxTG5lc3FreUZ1NGwtZEtjLWlkTWYtOGxHVEFqWEVGc1NUOGE4VG40cWE4UG04aVM1M1ln?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T09:55:58Z",
+   "media": 1,
+   "judul": {
+    "id": "Polda Jatim Evakuasi Korban Banjir, 3000 Orang Diungsikan",
+    "en": "Polda Jatim Evakuasi Korban Banjir, 3000 Orang Diungsikan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWhJYUJqOFkzUXNZUU9zNHQyVmZQSXBSRzN2ZXRNc0RCbUVEb2g3a0Z6c09qZnc5Rk1BbnEzbGRMTG9PSnRrSmxNS19lSkZvRm1JT0QtSjZtVWRqLUxSd0dxaFduZExSQmlSeUNhdjA5N0dIZmQ1WkdsVHRMUXFvYjM0aVlheEtUMXBrLV9rU0dSWDd0UmtucjFzc01GZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-24T09:51:15Z",
    "media": 1,
    "judul": {
@@ -259,6 +310,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-24T08:59:35Z",
+   "media": 1,
+   "judul": {
+    "id": "Tujuh Desa Terendam Banjir di Kapuas",
+    "en": "Tujuh Desa Terendam Banjir di Kapuas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdFdSUDBfYTNtamE5dDRyZ2dMMnJUTkZGWUpHYnZiblJFQTFzdUpTVzM4eF9zUi1XVzZnNDVNczdVT2tsbXVZaTk0NW9tbnlwSHU4WHVYQ0ViSkoybzBsWUUtaGdlVEhmQjZ6cU1mR3pmVWdkMHlfLTNuRG14XzY0bDNkbw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-24T08:41:18Z",
    "media": 1,
    "judul": {
@@ -272,74 +340,6 @@
    "sumber": {
     "nama": "Suara.com",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXR0S1VXdm01Q2FLRWlhR3ZhOEl4SXRzbUhHRmp0WUhYV1dUbXVsOVpUUHdreVpGM01HWmRIWXJ5YXE5NUd0aFpqNENfYS1pa1FJQUZYNldRVUt0dFZSSU5kM0JoMUFWZFVWc1RJSmV1MUtOMHVKR2RyclNDNXhDT0Q4OFZxeWFHRWE0QW5fY0IwamJyNWFJeUJfVUNuVlN2VGxjUHpDZ0pTRG1Fd01KWWNjVk1ZcGthZUhhTy1MUVhOMFF4dXcwNNIByAFBVV95cUxOeldCTVhhVDhwcnN4ME1Ybmtld2VrcTRBQmF0LVRERnh1c2ZFY0IzZDZnVnJNRlBucW1LZHNsNjRxZVVsa1RQVnBoeXl0U1RhYndoSEtmVWlGY21vbkRCc180VS1VUXhqSVdsWjlxaTZLYVU2Q01rVl9VNmtFU1QxenM2QmM0Y1BpN1VqWnFfQ0lEdFpnaWIzUksyMUhwLXktSTMtd0VHdjIwOUVtNWxZdXVqYnFlR3l5bXhsdTBMZm4xWFAxdnozTg?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T08:26:23Z",
-   "media": 1,
-   "judul": {
-    "id": "Polisi Ringkus Enam Tersangka Pemerasan Sopir di SPBU Basirih",
-    "en": "Polisi Ringkus Enam Tersangka Pemerasan Sopir di SPBU Basirih"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Duta TV",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlhmYkNvTVROaDN4RXVKaEtvQ1hSVXdXNGNueDVpeFJOc2s1VnpNUXRfSjV1T2xESkEwT0pzYnFWMGoyQ1k4Y1BUS0RISXZNU3RLdHZ1S011elJNSEF1Ulpkb1dyR1pUMFI4RHFlcFVWMGd2RGFlVllMVThfWHBzNGc2X2ladzhl?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T02:00:00Z",
-   "media": 2,
-   "judul": {
-    "id": "Cerita Dita, Mahasiswa UGM Putri Pengemudi Ojol Tembus Magang di Gojek",
-    "en": "Cerita Dita, Mahasiswa UGM Putri Pengemudi Ojol Tembus Magang di Gojek"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikcom",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR21mMGZpRy1ROFprMW05RUhMbkFHRGhMTE4yQU1BcVU1SnZRTUJnNm5FRkl1bFhnWFFRdEJySDhPc3RzMmk4dFNTRGdDU01tME5IbEYzMGNHWmppZzFxUnVFbkdGVWRJRjduY0JOcHpzcGdPWUxPTkNHRTlNUUFFeU9oaWV1NmRDR0wxeGZLZDhERHVYcWZ2aTJ6R2ZISndtdm5BNDg3UWVLMWQ0VkxOYzNCSVRtd9IBuwFBVV95cUxNV2F0OWVDSGZiQWlrYzA0dGVjWEhmaTJmY0ZjNXJuSE5BZU9NTTdJc3RwRXIyanp4SmRYak1sbE9HQUx4N3RiNl95dXRXSHhhRmtWdnBjV2dRTVJTVU5HTVNmaFlHWUxpYW9aZzdJQzl4em5WNTRCcmhBSkJkQzBNSTF1Q2dFb3o3SUdjNVZfXy1Uc3JLWHdYNzZBUXZaX29xYjZmZkVoRjY5VEN0eDlla0txTlZOSFgxaEtn?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T07:54:45Z",
-   "media": 1,
-   "judul": {
-    "id": "Review Porsche Cayenne: Spesifikasi, BBM, dan Harga Bekas",
-    "en": "Review Porsche Cayenne: Spesifikasi, BBM, dan Harga Bekas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "OLX Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkRpTEl1dkZjY3BqMTJVOEF3WnpkVXlaQmsyTmR5aFB5SlFoTk9nUWZiU3MzSUsxeHhTNDZUZThjYlN5X3NwcWU5bHJqUzdFM0FnbWdtMUR2VFJwSGl5NTNvTFBQV01VUXVSeXZSX0syQkpKU016VmFUX1FoZkROdHI4OXk1NXBkNUpvMlB0TDVONEZNQnZwakVqWkk?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T07:52:32Z",
-   "media": 1,
-   "judul": {
-    "id": "Sapa Pengungsi Banjir Bandang Sumbar, Ketum Bhayangkari Hibur Anak-anak Pengungsi",
-    "en": "Sapa Pengungsi Banjir Bandang Sumbar, Ketum Bhayangkari Hibur Anak-anak Pengungsi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Tribratanews",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFBUY3ZKbGJySnJPUDFwYVFCQldqUzNfYVFKUElZVUZHYVlKYWZLdk1IMno2M21sRk56YXFVNjZyUWsyR3Q0Z0gzYkk5d2h3NEZhekVPLVFlbjhCM3ZnSUN2b1pRWkpzM1hiY3RjN0w5T21TRGdCSW9SeERRY1FjT2Jvd2E0dnNuc2JzLXZ4QjMzTzlrMjB6bW9zZnpVQVlnbkxub0dKQW0tSkU3SmpmQW5qSTFnNHNqd3l1MUlB?oc=5"
    }
   }
  ]
