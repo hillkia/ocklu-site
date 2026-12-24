@@ -1,7 +1,24 @@
 {
- "w": "2026-12-24T09:03:03Z",
+ "w": "2026-12-24T09:37:52Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T07:43:55Z",
+   "media": 3,
+   "judul": {
+    "id": "Pemerintah Siapkan Pasokan BBM Alternatif untuk Nataru di Sumatra Barat",
+    "en": "Pemerintah Siapkan Pasokan BBM Alternatif untuk Nataru di Sumatra Barat"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "ANTARA News",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYWVIczNNRXdCbnR5TDgycDhjSC1QSjNwT1hCbTN3Zm1lY05YOTQwc1VlTEQ2MkFvUWxRRFRjS0VsTlNpcFlmWS1ta2hUakFCbkN3V3JpVmtUaXJoUGk3d2hiZ05aX0dQVlNpVERhUGZBYWVMMHpOTnFJVkFaUzl5WUJwZExfYmx2dnUtOTFTQWlhWDBDTG5jeW5TSFhmamk0V2pMTTJFZS1TMFRVV2hyWkFhY1NjRTNMajhPaU1sVm9nQ2VpZ0xYRzlfLWdlSWRuVTZqMVpaN2NkdExzTngtQUpGQdIB5gFBVV95cUxOaE9scnFtazA0bHR6eXNNOUpWQXRic2tSeUZWWWJsbUxtYjlBekVON3dTUlpIdVM3bzV6dTc5ZVVxWGhGaTI0OV9EbzlJdS0tdW5TY1FMUmVwS0FjQnFYM3dwRXVXRDdNaU96UUdTQ2VVS2xZUWtYN0xkVGpvNDQ2aXhGMEIxV1FBd3dMek01ZGNxMUwzY2F4ZEUzblZmWTRVTjZUN1NLejV4NUdtRjRPaUZkODJVTzFMSFpyYVgwOTRuby1nY1AyVElWQ0xfTndwbWI0ZEJIRG5hRGZ1aXBQYUxLRXdwZw?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-24T06:10:00Z",
@@ -38,42 +55,42 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-24T04:08:33Z",
+   "waktu": "2026-12-24T09:01:47Z",
    "media": 2,
    "judul": {
-    "id": "Komunitas Ojol Tolak Status Pekerja dan Pengangguran: Kami Pelaku UMKM, Pengusaha",
-    "en": "Komunitas Ojol Tolak Status Pekerja dan Pengangguran: Kami Pelaku UMKM, Pengusaha"
+    "id": "Dhany Indraswara Hadirkan Game Nyelip dari Macet TB Simatupang",
+    "en": "Dhany Indraswara Hadirkan Game Nyelip dari Macet TB Simatupang"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "VIVA.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUTJRMjZ2aFpOek90cElQbEtsM0J0X05mSjV5UlRWV1cyakpWS01QRE5acnpDRE1NUWZZS0hqZU1vcGw1emkxelY0M2dzdWtpNTZSWE9TaVBkS3VILVdNRkFOYTc4cTNySnE4VG9uazZZdHVoMFFTejVTSjh1TklCRFhaN1pBbk5nbThOTDNvUEt5NlRzV3FDRVhJUzNRbnJOdTRVbzFvbFZUWTdnQm9KVWU5UjRMOFdm0gG-AUFVX3lxTFBXcVotaXBYVjA4V0hVOFZJeDdIUXNOd3JVZl9JMUpBRkxONGxmMmlmM0JHMTBwUUxBaERkQ3VPSTNwMzNxVHpkeGpWbmZpS2lOb0V3Vm1lVHNrb29LbDhmNjVSYW1lNi0yU2Z2b1hfTUZ0c1ViaTJzVXd0ZnR0YjVWeGtIR2dycnRScGJMX05kMWtfNDU2UHJZeTNDbVk5Rm9Wd1BzTThhSzBHck5QLWhremFDd0JSVThTOGpmRVE?oc=5"
+    "nama": "www.suaralandak.co.id",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pYnNpNTZfaTdpcUpfd1hwQ095ZjlrSlF0ajlhY2NJS0RtTzNERHRNNVJOeVJzSFNmanBpRXB6R2R6a3F2LTZPWWhVM21KZ3VLdzBRVkVZWTlnWEp0S0Zlbl8xM09ialJBSm1OeW9R?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-24T03:42:27Z",
+   "waktu": "2026-12-24T07:35:12Z",
    "media": 2,
    "judul": {
-    "id": "Pemerintah Siapkan Pasokan BBM Alternatif untuk Nataru di Sumatra Barat",
-    "en": "Pemerintah Siapkan Pasokan BBM Alternatif untuk Nataru di Sumatra Barat"
+    "id": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026",
+    "en": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "kontan.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbzV0OGJzQ3p5YWJ6UkZhMnJBRE41a3RCWnhabEY0ZndiWi1MeF9TbzNfSHpSY0loY2h0aFNsMi11UmdZOVZHUXY3RFgzLXVWSTFnQlROaThQbkwzU1dHVExHblBNN3VMVzg0MzhzQTVReGZiSGlhcXdZTl9tZWUxemR5U25nRnNrRFVQTU0wRkNCNTNxdEFZOW15aExyTUczeTZBQlRPQzBod9IBowFBVV95cUxQbkJsSWphMnE2Q0lDSEluczdMdDhiT2pIOERPcmR3cHZLZUQwZ0d3dkZIVDc5MjNJRnVWSzVLQTh6cDlUM09zRXg2Ykx0WUZzbWF1U2hmUUZ6MjJKazlxaG1VcGRZeFZnWDdOWlhMajhRRXZfUTlHSjdEV0p0M1JsZVp6WHFpam5XX2RPUWhURXVhc1g5RjJQTVpabE5od1hLdF9J?oc=5"
+    "nama": "MetroTVNews.com",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkRhSkxHQVZBNXNHWXQ2TTE5MnJUX2dPQlB3SlpucFlYOFpqcTFLZzAwVnZUS2FSZ1dKQXUxdzQ3SG4tcDZmaEdaLXZpcjM2OWduTUlwSUtvWEF5M2ZNbGNsc1hkbWgzN1lIZ1lET0Rob2MxRVhTMnVLNnUtS0YtVHVCWC1LQU16ZElISHR4aFVHMmZ1Sl9sVTNrbUhHLVc3WUR0cS16VjJEcXpyVy1BV0F6V3VxSXllNTZkQnZUZHN0T1A5?oc=5"
    }
   },
   {
    "jenis": "berita",
    "waktu": "2026-12-23T23:00:00Z",
-   "media": 3,
+   "media": 4,
    "judul": {
     "id": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026",
     "en": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026"
@@ -85,6 +102,57 @@
    "sumber": {
     "nama": "BeritaSatu.com",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMXo0ZkRfTkRZZUdCeHFpZzRpUVBPcFBIZGliWWJxZHJGRDN4b1lCUUNvSE1rcFl5b0tUaHM3Y05LaE5OcGZqS1Uweko3ODFmUFJvenZQMmRjbmhnNHJoUW1DOFB4MDVEMXhfYUpYcWwtTkJpZHNBZlFTTzRIcXd0TURjWllLelpVcGdBcUFJZGRaZGNGSmxlYXhmQ3hNRDJUMkx0eVlhank?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T06:08:04Z",
+   "media": 2,
+   "judul": {
+    "id": "KBDOB Tolak Status Ojol Jadi Pekerja, Khawatir Fleksibilitas dan Driver Lansia Tersingkir",
+    "en": "KBDOB Tolak Status Ojol Jadi Pekerja, Khawatir Fleksibilitas dan Driver Lansia Tersingkir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "gebrak.id",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkcxcmZmVGVzYS10VkNhNTkzWF9wNWM1TTgzYkJpaVBPMGRpNGtPTERkNnU2ZERSbVVPbUROSzNmYnd6QnpINWFRek5hcnFZeFM1SWo3TEVvdTYxem9vSGJrODFKT3RaTzZiRWpFWmxsRzZ6TnlJTU5VWTBhamJKQ29ocC1NNDNPeXVveTlXTlRlTWpweXQ0Ykt0eWM3WklJLWduMGVJUEw0dlBYR2pGTHZTdGpsRG5FTVRtU1RRVjc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T05:52:48Z",
+   "media": 2,
+   "judul": {
+    "id": "Anwar Hafid Letakkan Batu Pertama Masjid Al Hafidz, Ratusan Ojol Terima Sembako",
+    "en": "Anwar Hafid Letakkan Batu Pertama Masjid Al Hafidz, Ratusan Ojol Terima Sembako"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TrueStory",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU1hreHdIOTVDRVBTaFY5R3B3azVnZm1Udmt5aHIxcGpBd3FOQ2FBRDZhODFLdHRlT0M1YjJ2am5oaUc4TEVzS0RCRDA3SkhLNENSLVVlZG1mZ3M1c2FTck5XWlVUNjZKRy1IaU50THBqQkxjZ3U4SF9kMUgxalZhekgyVGdnOS1SNUI0M2pRdGVsSF9tSkxSX0JRSm9YbHhaNUE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T04:26:21Z",
+   "media": 2,
+   "judul": {
+    "id": "Komunitas Ojol Tolak Status Pekerja dan Pengangguran: Kami Pelaku UMKM, Pengusaha",
+    "en": "Komunitas Ojol Tolak Status Pekerja dan Pengangguran: Kami Pelaku UMKM, Pengusaha"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "VIVA.co.id",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWFSRjByTmstRlhKU3RXU3h3TGJJVUtvY2FZVm02aGdDVG1jSkxIa1Z2RjNTWmNNaHBOODdjRnZaMVBVNFFIR0pCNGlFLTExV1pkT0lIdW5mZVhzZ1Q0SzNNQ21HSFNiVHByd21MajZ3WFJIYlUtb25STlVyN0sxMm5zcktvRmtCbTJwZE5XbWlsQnZpWXRlQjNSRzZRamtyb29Gck1kYk5sb0oxV0c1Yjg5Q01xQQ?oc=5"
    }
   },
   {
@@ -102,6 +170,57 @@
    "sumber": {
     "nama": "detikcom",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR21mMGZpRy1ROFprMW05RUhMbkFHRGhMTE4yQU1BcVU1SnZRTUJnNm5FRkl1bFhnWFFRdEJySDhPc3RzMmk4dFNTRGdDU01tME5IbEYzMGNHWmppZzFxUnVFbkdGVWRJRjduY0JOcHpzcGdPWUxPTkNHRTlNUUFFeU9oaWV1NmRDR0wxeGZLZDhERHVYcWZ2aTJ6R2ZISndtdm5BNDg3UWVLMWQ0VkxOYzNCSVRtd9IBuwFBVV95cUxNV2F0OWVDSGZiQWlrYzA0dGVjWEhmaTJmY0ZjNXJuSE5BZU9NTTdJc3RwRXIyanp4SmRYak1sbE9HQUx4N3RiNl95dXRXSHhhRmtWdnBjV2dRTVJTVU5HTVNmaFlHWUxpYW9aZzdJQzl4em5WNTRCcmhBSkJkQzBNSTF1Q2dFb3o3SUdjNVZfXy1Uc3JLWHdYNzZBUXZaX29xYjZmZkVoRjY5VEN0eDlla0txTlZOSFgxaEtn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T07:54:45Z",
+   "media": 1,
+   "judul": {
+    "id": "Review Porsche Cayenne: Spesifikasi, BBM, dan Harga Bekas",
+    "en": "Review Porsche Cayenne: Spesifikasi, BBM, dan Harga Bekas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "OLX Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkRpTEl1dkZjY3BqMTJVOEF3WnpkVXlaQmsyTmR5aFB5SlFoTk9nUWZiU3MzSUsxeHhTNDZUZThjYlN5X3NwcWU5bHJqUzdFM0FnbWdtMUR2VFJwSGl5NTNvTFBQV01VUXVSeXZSX0syQkpKU016VmFUX1FoZkROdHI4OXk1NXBkNUpvMlB0TDVONEZNQnZwakVqWkk?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T07:44:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Usai Insiden Asap di Pelita Air, Kemenhub Ingatkan Aturan Power Bank",
+    "en": "Usai Insiden Asap di Pelita Air, Kemenhub Ingatkan Aturan Power Bank"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbVJETFlZS19LZHI1aFN3WEFTb0VJY3BNMVdBNUdUT1RnYUNaT09xdGtrbVNscU9LU2F4Y2JuVUNWSzZrRUYtd2tMTWhEcXc1TEtBRldZTWYtaGZBTmVsam1jNXVkVTVYaTg1UVVnblRHemVzV0tKa29mS3A4TE03dnZiWlV1eWJyc2RmSnhNM3piXy1pQXVfRWtqUmt2V29uQkgxZWJOLTJQSXZPaGt2SHl5ZGpOUzdSWlE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T07:06:59Z",
+   "media": 1,
+   "judul": {
+    "id": "Driver Minta Pemerintah Tak Ubah Status Ojol Jadi Pekerja, Dorong Skema UMKM",
+    "en": "Driver Minta Pemerintah Tak Ubah Status Ojol Jadi Pekerja, Dorong Skema UMKM"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suarabekaci.id",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNaX0VyM2ZwT0VoaHJQVkN2XzEtV0hIanp6LUwwc1N4SzJ1ekpDQ1I5RUpUNUZuaHBOcWh5S2c4ZElCZU9pcjhFaWtSMEU3aEJMR0RNa2U4QW5MN0xFTHotUHNMTzJKWDVOc0RKZFhNeFdCU0NKMDJEdkNZcEFnWVJwN0duVHY2Q25PM0RYVDAxV2xzOTRnX25wbmJtY3YtUVNpclBHZ3BZVUg3OFNBS0tXNEs1VzVhQmRmM040aGPSAcYBQVVfeXFMTzJacG9UeHp6b0lNc2VxY3Riblc2cU4zWVVtRndmaktjWkdlZ2FLQlNseGVCWVhHTzFVb3ExZVhGX2pKRFBBdUZ5LXlpWlY5RlVLZ1poU0tncXNCMGtKNlFmWUxTUG1heUIxNUR4SGpCWmM0NVJfYnpHZXFHNWJRR0h4aHFPRXZOdEdqcnkyZXlCdnM3UXV6YUFiVTVvMVFLbkJuaG81RFc4ZlVCRlFQMFYzN1FQRTVoVDFjaTI3UERPUGlId1BR?oc=5"
    }
   },
   {
@@ -174,19 +293,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-24T05:26:31Z",
+   "waktu": "2026-12-24T05:28:53Z",
    "media": 1,
    "judul": {
-    "id": "Dhany Indraswara Hadirkan Game Nyelip dari Macet TB Simatupang",
-    "en": "Dhany Indraswara Hadirkan Game Nyelip dari Macet TB Simatupang"
+    "id": "Tak Ada Jawaban Saat Dipanggil, Pria Pengemudi Ojol Ditemukan Meninggal di Kamar Kos",
+    "en": "Tak Ada Jawaban Saat Dipanggil, Pria Pengemudi Ojol Ditemukan Meninggal di Kamar Kos"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Peradaban.id",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FLUJ0bkVTMmNJWllJVnpYam1zdEtzemZjdE9ucWxOMWIybnRyNHFCSDhzZmowbVJnaXl1Mk00MGJ6ZkZiWENDeU5CdVBXX2tEVFRnME51Ql9vWW4xd3RjM2pFdkNtdlVfd3VhazFVVnE?oc=5"
+    "nama": "KR Sumsel",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDNkLXdNRVJEYllFb1l2ckxqQ0ZZX3NBOWVLLVIzYUVUdDRNQVJzS2tDUERJaXpHQ1ZPRE9WRl9KOGhEdnp2dnh5UmREWnpPaGdDZUJWczRHYUMyYUVjV3loekdLZEZaZFlwaFRBQzhVWm1GNWQ0OHU1NnFqdW1zUXdWMjV6R0Z6UGRDeS1ncVhmTFNPdVBGYnRfd25DQU1sYVhqRmpuTDl6N1QtNU5XYklselZFZEZqQXlsMA?oc=5"
    }
   },
   {
@@ -204,40 +323,6 @@
    "sumber": {
     "nama": "detikFinance",
     "url": "https://finance.detik.com/energi/d-8809690/wakil-ketua-mpr-ungkap-data-den-soal-pertalite-muncul-angka-rp-14-000"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T04:27:25Z",
-   "media": 1,
-   "judul": {
-    "id": "KBDOB tolak usulan status pengemudi ojol jadi pekerja",
-    "en": "KBDOB tolak usulan status pengemudi ojol jadi pekerja"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "ANTARA News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa2JmdURTTDVFckppOFFHaTBLMFBWYW5saU9RdEJ2WGxSUkU1NzNhM3RmYzFwb2Y5NE9CbjBQUDNMNnZoUTAwTUU4MlVCTVQ0M0hoTkZFcXpwbHViaW0zSEEtbmU0b1R1NnhxUWw5NXU1V3RWRXo1eHpGczJQLUI5QXBDRzdRLW91RlJ0X0cwelVWZTh5a0NOcFdQNNIBngFBVV95cUxPTGczYnBHNzRrejlLVDhlQW9MNlViM0xSVUlYWTNfaHdrUDBVOHhYTWdZaGJLbEZPSnk0Z2Y5a1h2c2x6SHg4bDBNdDd6c21xRlFOM1pYaTFOV1ZuTU92X3F5U1IyZEQ2dXloMEJ4dHVkZDRVVThkSDN2cExkODV2MEZlZzhqX3JGZlZaelFpTTk4SVBsY0tlSDRPQXM4QQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T04:17:25Z",
-   "media": 1,
-   "judul": {
-    "id": "Banjir Sidoarjo Sulit Surut, Subandi Minta Intervensi BBWS dan Provinsi",
-    "en": "Banjir Sidoarjo Sulit Surut, Subandi Minta Intervensi BBWS dan Provinsi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Suara Surabaya",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHlhVGRMbmVfQ3RXVHVwcVFtSHFlRVo3TUNES296eU1BakpPQ0pqZVpaREM4WE94aTJxOGhreElsRDVxaXpha2RVdDJaVXlwMFQ4ZzF3NGQ0eVZ4dWVWaTdqS3N2THYwUDE5UHB5Sk9mNGVIekxzQUpib2tmNE14NlVkZzc2WDVKeEFHT3VVTG00SGlpQVM5WTA4LXJWbzRkVDYxenBRZ3J4WGNxOVF6Uzk3dkx4Z3BH?oc=5"
    }
   }
  ]
