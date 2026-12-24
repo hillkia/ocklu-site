@@ -1,7 +1,24 @@
 {
- "w": "2026-12-24T01:03:52Z",
+ "w": "2026-12-24T01:53:36Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T23:00:00Z",
+   "media": 3,
+   "judul": {
+    "id": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026",
+    "en": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "BeritaSatu.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMXo0ZkRfTkRZZUdCeHFpZzRpUVBPcFBIZGliWWJxZHJGRDN4b1lCUUNvSE1rcFl5b0tUaHM3Y05LaE5OcGZqS1Uweko3ODFmUFJvenZQMmRjbmhnNHJoUW1DOFB4MDVEMXhfYUpYcWwtTkJpZHNBZlFTTzRIcXd0TURjWllLelpVcGdBcUFJZGRaZGNGSmxlYXhmQ3hNRDJUMkx0eVlhank?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-23T14:50:00Z",
@@ -17,6 +34,23 @@
    "sumber": {
     "nama": "detikFinance",
     "url": "https://finance.detik.com/energi/d-8809690/wakil-ketua-mpr-ungkap-data-den-soal-pertalite-muncul-angka-rp-14-000"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T14:35:42Z",
+   "media": 3,
+   "judul": {
+    "id": "Menteri Bahlil Pastikan Harga BBM Tak Naik, Ketersediaan untuk Nataru Aman",
+    "en": "Menteri Bahlil Pastikan Harga BBM Tak Naik, Ketersediaan untuk Nataru Aman"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oTUVnMVhOekVLRWFEUWRVbEUzRjZTSFJtU3ZlZ0owcFJkangwWUpPOVk4WWxYZ2RZMldCNkxULWduUjBwRWZqbF9SVG4ycW9PSVpEWXNkWVFjVUN3WmM2VG52X3R5aG8?oc=5"
    }
   },
   {
@@ -55,6 +89,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-23T23:45:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Tarif Listrik 13 Golongan Nonsubsidi Tetap di Q4 2026",
+    "en": "Tarif Listrik 13 Golongan Nonsubsidi Tetap di Q4 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "feedberry.com",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFB1S0xuTk9EYXhwdnJkQzV6b0Z2cEtHOUJwc19ZaW5KUUhTdF9SVGVIMTAzQ1NDbWJMWjI5OU1MTzBCZnBuMXFTRzA4aUxpVXEyNG9SNFNUQ2prdE13aXk0c1F3UVZoZlRlTjBHUFVyb0tWdzN4eWJDa1RZWFRBNC1yWUpOZkZfbnFZ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-23T09:20:37Z",
    "media": 4,
    "judul": {
@@ -68,6 +119,91 @@
    "sumber": {
     "nama": "cakrawalanews.co",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY05WQlVxUVlsbF90dllFSkdURHR1aUxYWmRuaE50d18yNVFBWDF5XzdVZzBjSDg4Q2VQLS16bF9mMjZfejFGdHhFUUVSVFhHRm85N3Y4WGUtNTJJcUNhdjZfaE03a245c2xNV2RacFhEOWlVZUFCbExJNm1SbExDRW5HLWkya3BOVDhNR2lfR0Y2NkFuRUVnQVFiQWlmV0lfTlNsRk54R0I0UQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T23:29:20Z",
+   "media": 1,
+   "judul": {
+    "id": "BNPB: 335 Unit Rumah Baru Tahan Bencana Disiapkan untuk Korban Banjir Lahar Dingin Marapi",
+    "en": "BNPB: 335 Unit Rumah Baru Tahan Bencana Disiapkan untuk Korban Banjir Lahar Dingin Marapi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUsyREVtTEVROFhlc09oSnFDb0U5SG0yN2tkTW0zNjhCVm9rcmFOajJSV05QTlZiVXVsUTVzblhQbXN0Z2JiVG5BcFJ4MThkQ0J6Vjc3enV4YXJNSjVKZ2hvdDhDNWRXd09XeDJLbXlkYjJPWE1HOHBYVFBwcHJZWVNHaHRsckh6QzFQVlVkbm5PV21veTBWcDgtbzNYQTV1Y2lfS3FhNlByZ0c0SnZrSVYzX3R6c09oVjE3R0Vqb3FIM3dUOXNYSQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T23:29:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Fakta Unik Pria Barito Utara Nyolong di Halaman Parkir Masjid, Barang Curian Dibawa Kabur Ojek Online",
+    "en": "Fakta Unik Pria Barito Utara Nyolong di Halaman Parkir Masjid, Barang Curian Dibawa Kabur Ojek Online"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kalamanthana",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3BNcTRoRGg0Vk1VTjJmdERYOHdna0NfcEhsVHB2VGVvLUstQWhzYlN3MTNUdGdjSFhrYnZqMTVYcFVRVlROZkcwbzZuUEU5T1UxbEVJTDY3aTY1QVlydE85aWFGXzZYNjNUQ1lSMThTd3VRaXlkVmU2U2xCTFdmampGcVhMenNKYjhXOGhsYjN2TzBNcTRBb1pjWjRaaENTTGJPRGllUnExWmg2SGUwbk9pRFo3ZTlmZURfdVBOV3pJQ2o0d0xFQWFRWDFkWWxXbXBGUNIB0AFBVV95cUxOLVdEYUdQUjRNX3NhOHJaY2RaZ2VYdktXR2dLbGM4MkVhMnFGTDF0MzVXRlRWZ2hEc1J1TlRwMm41RDl4d2xBdi1fMXEyRnZmajd0MTFfaG94Sk9wdUVpS3V4LWc0SGJSYURfYTJLSDQwRk9Hc1h5eng5OVVrTmt6Y1RwWEw2ZUh1VHNNbmFOOHBqTUd4RDJqclpvU3Z4dnhuZ2VkS21FZ3dGMlJZMmpscGJHb25sU0FucDdDSDhJNk1Fd0RvektXdEhBWEliMFVV?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T22:47:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Indar Maryati, 54 Tahun, Bertaruh Tenaga di Jalanan demi Empat Anak",
+    "en": "Indar Maryati, 54 Tahun, Bertaruh Tenaga di Jalanan demi Empat Anak"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "DPD PDI Perjuangan Jawa Timur",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcms2UEIySXJYTml1MmpPcklHRHFac2VrNEVKXzhYa1JNclI2YUlDQXNBenIzTHV3WGRwdmY3VUhUZlZLY2p6Mk51YXdZZE81WGVzcTVDMnNhVjNYLVhDU2k3Q01UdEZNSGhFTWQ3S2xuM0lhd2E4VnZIOUdnSml5UUFGS1dFTGtUdDFMdm1SVVhhZHVmM3NrNU42d18xc1U?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T22:38:35Z",
+   "media": 1,
+   "judul": {
+    "id": "Polda Kalsel Berikan Bantuan Sembako Untuk Korban Banjir di Banjar",
+    "en": "Polda Kalsel Berikan Bantuan Sembako Untuk Korban Banjir di Banjar"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3k3Mm45R1BQN0xZUUttV1A4bTktZXFhSWxGczgtYW9NSkVXbkstZ19QRUplQXdmb2FpTXBtdUYzZUxRVVBTZlR1YjJTMFFVcGt3TDZ1MW44WnJuTkQ4UmJ4bW9IdDV2OWdQMXBBb2ZrZWk2c1pCSDB6cC11X2lpN2h0bFc2ZmZrWFpiYU5sb1FJeExmakRLOTlXaDJPbGR1UmtuZFdzYzNGbXM?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-22T21:38:00Z",
+   "media": 8,
+   "judul": {
+    "id": "Pertamina Patra Niaga Berikan Beasiswa kepada Dua Anak Mitra Pengemudi Ojol",
+    "en": "Pertamina Patra Niaga Berikan Beasiswa kepada Dua Anak Mitra Pengemudi Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "beritaplus.id",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFNvY1lUTW1oMkJTVkFteW8zWW5BckdpMWx1T3VxRnNWSlhfakxrQWJrMjVZaUViTGdDaTBnWndPMHFPU2FnVjNBWTVTdmU0Vm9JbFJwaWhBb3NvRjg1bGMyTXRUTmk0d1pzVEI3M1lZOVdYUl9yaHNMM3dpR2gxZGpvTkd6Q2ppVEU0R1kzWjYwX18xUXVKaGpZODRQdlVPRGfSAacBQVVfeXFMTllUWGlpS0lPcm5Cb0RlZHNNYkN2M0xpcmtLdlVNZkFFSHVnY2hSYUstM2dNZkVneERERkFKNEFqSXhYcjZVOUFrNmhXRktpS3pvR3RkY3pWeXNWdDNpcE5sekZSeGFQTmxrczF6TGtEQjlEZjBMeFJlVlF6akwwU1Z2bm9MVWZ1QXBvMWZPOWNmREh5QU0wRFNOaXl6dHZSQ0NRenJ2ajA?oc=5"
    }
   },
   {
@@ -89,42 +225,8 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-23T14:35:42Z",
-   "media": 2,
-   "judul": {
-    "id": "Bahlil Pastikan Pasokan Energi Aman dan Harga BBM Stabil",
-    "en": "Bahlil Pastikan Pasokan Energi Aman dan Harga BBM Stabil"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Demokratis.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oTUVnMVhOekVLRWFEUWRVbEUzRjZTSFJtU3ZlZ0owcFJkangwWUpPOVk4WWxYZ2RZMldCNkxULWduUjBwRWZqbF9SVG4ycW9PSVpEWXNkWVFjVUN3WmM2VG52X3R5aG8?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T13:05:11Z",
-   "media": 2,
-   "judul": {
-    "id": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026",
-    "en": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Sakato.co.id",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVh3blFndjVvV2ttaTBNMnpmYkNGMFFGVjd5OURadC1hajVmb0pIejg4RXdSVzRLSFdybldGYUFkZjJjcng2bFZPLUJoTVd5Z1I1bzA4WlA3c0s3SlVQam96dTFNRTkzZnNKb21xLWhsTnJhVDdfTEhRSFRJU1J1VU5QdmVGSm5wZ0Y4SmZxcUpfQTVlTHNqYW1xWVk?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-23T08:29:35Z",
-   "media": 2,
+   "media": 3,
    "judul": {
     "id": "Semeru Masih Level Siaga, BNPB Ingatkan Ancaman Erupsi dan Banjir Lahar saat Nataru",
     "en": "Semeru Masih Level Siaga, BNPB Ingatkan Ancaman Erupsi dan Banjir Lahar saat Nataru"
@@ -136,6 +238,40 @@
    "sumber": {
     "nama": "news.okezone.com",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMUxhQ3JEWEtfNXdvOVctNmVNVHF6NWtWUkh0OHdvUWVwT2hjcVUyMk5kaUxNbUFuTlUwc2MzSkhFZ29uYzM0bkRGbVQxOEEtMW4tWGF5X1RsMDM3ZUZsUEluZ3NISlp1N0ZwQkMyTE55N0JqVk9HWlNNQlhVWDVWcFd3RFlOTTZ3aVRGMWlYMDF6aXRWX3VYOUVabzRXcjlGbDlxVkVYanhTNkN1U3lyV0RXa1ZxTWkteXRzLTdnOGVWNHZVd2FPNFpDV2luZkXSAc8BQVVfeXFMUDFMYUNyRFhLXzV3bzlXLTZlTVRxejVrVlJIdDh3b1FlcE9oY3FVMjJOZGlMTW1Bbk5VMHNjM0pIRWdvbmMzNG5ERm1UMThBLTFuLVhheV9UbDAzN2VGbFBJbmdzSEpadTdGcEJDMkxOeTdCalZPR1pTTUJYVVg1VnBXd0RZTk02d2lURjFpWDAxeml0Vl91WDlFWm80V3I5Rmw5cVZFWGp4UzZDdVN5cldEV2tWcU1pLXl0cy03ZzhlVjR2VXdhTzRaQ1dpbmZF?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T18:05:03Z",
+   "media": 1,
+   "judul": {
+    "id": "Pakar UGM: Material Longsor di Hulu Masih Picu Risiko Banjir Bandang di Sumatra",
+    "en": "Pakar UGM: Material Longsor di Hulu Masih Picu Risiko Banjir Bandang di Sumatra"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Headline.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZndDY1lpdFNBWkI0elZJUVlqdlQtTEVHNk0wVVhGaHZFRUx6WWRBWkFGY0FvTElvOHowM2FpR1BKTDk3eWROSzU0SkhvQ1VkR3d1Zkx1emFDX21CQ04xQTNUVGxaak5nOV9BOV80Q2xGSW83emlZdS1aWWc0QXhSVTFMYm0yOTBuSXRHYXRBTEhYcFA1TTdFVGhPVE1GUFVnQVNTSS1EaHBNVU8xRVJvb19lWQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-23T17:40:45Z",
+   "media": 1,
+   "judul": {
+    "id": "Jangan Paksa Motor Matic Terobos Banjir! Ojol Hebat Itu Bijak, Bukan Nekat",
+    "en": "Jangan Paksa Motor Matic Terobos Banjir! Ojol Hebat Itu Bijak, Bukan Nekat"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompasiana.com",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTng2NkhrMzF4WGhkZmVmckI4cWptTDVsdkxrYmx0TmNMMFJJVzlmbEM1c3l3UkVGUkdZa1h2VUlOQm5XWUxIMFZQYnI1eFlIZFpPcjNaMENVRkpjbVdxdmhFUnRNQ0RSdFNyRmZZTE5IWVZlSnJBZm94RldLRDB2b0ZkWTJqMDhjc21ZbU1INkxnZHUyR2ZsLXFjLWZfRVdyaXlaVkhfNEd6Z2xvQ0MyLWQ4QkNzRWpubUoyYTIwYkswSjgtQkM0eEc3S1h2MnpObndoUU10dWgwcDQ?oc=5"
    }
   }
  ]
