@@ -1,14 +1,14 @@
 {
- "w": "2026-12-24T10:41:31Z",
+ "w": "2026-12-24T11:45:33Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
    "waktu": "2026-12-24T09:10:00Z",
-   "media": 3,
+   "media": 4,
    "judul": {
-    "id": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
-    "en": "Singapore police shoot dead bus driver after 21 injured by dangerous driving"
+    "id": "Indian bus driver shot dead by Singapore police after 21 injured in highway rampage",
+    "en": "Indian bus driver shot dead by Singapore police after 21 injured in highway rampage"
    },
    "isi": {
     "id": "",
@@ -340,74 +340,6 @@
    "sumber": {
     "nama": "Tribratanews",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFBUY3ZKbGJySnJPUDFwYVFCQldqUzNfYVFKUElZVUZHYVlKYWZLdk1IMno2M21sRk56YXFVNjZyUWsyR3Q0Z0gzYkk5d2h3NEZhekVPLVFlbjhCM3ZnSUN2b1pRWkpzM1hiY3RjN0w5T21TRGdCSW9SeERRY1FjT2Jvd2E0dnNuc2JzLXZ4QjMzTzlrMjB6bW9zZnpVQVlnbkxub0dKQW0tSkU3SmpmQW5qSTFnNHNqd3l1MUlB?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T07:44:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Usai Insiden Asap di Pelita Air, Kemenhub Ingatkan Aturan Power Bank",
-    "en": "Usai Insiden Asap di Pelita Air, Kemenhub Ingatkan Aturan Power Bank"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbVJETFlZS19LZHI1aFN3WEFTb0VJY3BNMVdBNUdUT1RnYUNaT09xdGtrbVNscU9LU2F4Y2JuVUNWSzZrRUYtd2tMTWhEcXc1TEtBRldZTWYtaGZBTmVsam1jNXVkVTVYaTg1UVVnblRHemVzV0tKa29mS3A4TE03dnZiWlV1eWJyc2RmSnhNM3piXy1pQXVfRWtqUmt2V29uQkgxZWJOLTJQSXZPaGt2SHl5ZGpOUzdSWlE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T07:06:59Z",
-   "media": 1,
-   "judul": {
-    "id": "Driver Minta Pemerintah Tak Ubah Status Ojol Jadi Pekerja, Dorong Skema UMKM",
-    "en": "Driver Minta Pemerintah Tak Ubah Status Ojol Jadi Pekerja, Dorong Skema UMKM"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Suarabekaci.id",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNaX0VyM2ZwT0VoaHJQVkN2XzEtV0hIanp6LUwwc1N4SzJ1ekpDQ1I5RUpUNUZuaHBOcWh5S2c4ZElCZU9pcjhFaWtSMEU3aEJMR0RNa2U4QW5MN0xFTHotUHNMTzJKWDVOc0RKZFhNeFdCU0NKMDJEdkNZcEFnWVJwN0duVHY2Q25PM0RYVDAxV2xzOTRnX25wbmJtY3YtUVNpclBHZ3BZVUg3OFNBS0tXNEs1VzVhQmRmM040aGPSAcYBQVVfeXFMTzJacG9UeHp6b0lNc2VxY3Riblc2cU4zWVVtRndmaktjWkdlZ2FLQlNseGVCWVhHTzFVb3ExZVhGX2pKRFBBdUZ5LXlpWlY5RlVLZ1poU0tncXNCMGtKNlFmWUxTUG1heUIxNUR4SGpCWmM0NVJfYnpHZXFHNWJRR0h4aHFPRXZOdEdqcnkyZXlCdnM3UXV6YUFiVTVvMVFLbkJuaG81RFc4ZlVCRlFQMFYzN1FQRTVoVDFjaTI3UERPUGlId1BR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T06:52:47Z",
-   "media": 1,
-   "judul": {
-    "id": "Stok BBM dan Listrik di Sumbar Aman Saat Nataru 2026-2027, Pasokan dari Riau Disiapkan",
-    "en": "Stok BBM dan Listrik di Sumbar Aman Saat Nataru 2026-2027, Pasokan dari Riau Disiapkan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Ingatlah.com",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORnBvb1RlYWNYaWhlMDdIdVlZa0h6RXZtNFdKNU5xOXFXVndteF9LU3Y2YmprbXlVTnRIa0w2elloaUpoUm9TQ1I3cm8yeVVyNkJaQVVsbXlpWVdUQVVSbHpNY0pmY3VjZ1J3NTVnTmhUSUlSU2ZoYUJLWWdycXYyS0hNNjUtX2RGLUxTTm53ZGJtTUM2dHpHQ1JIRUlaVTdDUld5S2F1N0ZNMnlMMEoydC1namNuSjJXUFhHOGo1RQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T06:36:34Z",
-   "media": 1,
-   "judul": {
-    "id": "Gadai Motor Curian Pakai STNK di Jok, Pria Lumajang Diciduk Polisi Setelah Terekam CCTV",
-    "en": "Gadai Motor Curian Pakai STNK di Jok, Pria Lumajang Diciduk Polisi Setelah Terekam CCTV"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "PANTURA7.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV05hRDQzSU5oVzdhaDNYMHpVbnc0bWs1bjFNQzR4V0xwd2YxMmV6TGVSTHJOdFVSaW40VE5hTmlacGpnV1FHN2pQbTNUeVFIYlJCTHFEd1ZWUV9mWWhYZlNYZ0lIanBlSVFnUmxiYWJqV2lIdmxKMEUwdnBMZkFpRFFiME5MejlEdmxxSUZUOW5CUWtfeUs0a1dQT2lkTmQyMzJCVV83dXR2aWZZNHRjeUtCQ3J3bUwxcWNva2NiRjg?oc=5"
    }
   }
  ]
