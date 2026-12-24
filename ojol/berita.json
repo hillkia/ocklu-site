@@ -1,11 +1,62 @@
 {
- "w": "2026-12-24T09:37:52Z",
+ "w": "2026-12-24T10:41:31Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
-   "waktu": "2026-12-24T07:43:55Z",
+   "waktu": "2026-12-24T09:10:00Z",
    "media": 3,
+   "judul": {
+    "id": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
+    "en": "Singapore police shoot dead bus driver after 21 injured by dangerous driving"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "BBC",
+    "url": "https://www.bbc.com/news/articles/ckq66lg6p7e0o"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T09:10:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+    "en": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T09:10:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
+    "en": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "WFLA",
+    "url": "https://www.wfla.com/top-stories/ap-top-headlines/ap-singapore-police-kill-indian-bus-driver-after-he-rams-45-vehicles-and-injures-21-people/"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T07:43:55Z",
+   "media": 4,
    "judul": {
     "id": "Pemerintah Siapkan Pasokan BBM Alternatif untuk Nataru di Sumatra Barat",
     "en": "Pemerintah Siapkan Pasokan BBM Alternatif untuk Nataru di Sumatra Barat"
@@ -17,6 +68,23 @@
    "sumber": {
     "nama": "ANTARA News",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYWVIczNNRXdCbnR5TDgycDhjSC1QSjNwT1hCbTN3Zm1lY05YOTQwc1VlTEQ2MkFvUWxRRFRjS0VsTlNpcFlmWS1ta2hUakFCbkN3V3JpVmtUaXJoUGk3d2hiZ05aX0dQVlNpVERhUGZBYWVMMHpOTnFJVkFaUzl5WUJwZExfYmx2dnUtOTFTQWlhWDBDTG5jeW5TSFhmamk0V2pMTTJFZS1TMFRVV2hyWkFhY1NjRTNMajhPaU1sVm9nQ2VpZ0xYRzlfLWdlSWRuVTZqMVpaN2NkdExzTngtQUpGQdIB5gFBVV95cUxOaE9scnFtazA0bHR6eXNNOUpWQXRic2tSeUZWWWJsbUxtYjlBekVON3dTUlpIdVM3bzV6dTc5ZVVxWGhGaTI0OV9EbzlJdS0tdW5TY1FMUmVwS0FjQnFYM3dwRXVXRDdNaU96UUdTQ2VVS2xZUWtYN0xkVGpvNDQ2aXhGMEIxV1FBd3dMek01ZGNxMUwzY2F4ZEUzblZmWTRVTjZUN1NLejV4NUdtRjRPaUZkODJVTzFMSFpyYVgwOTRuby1nY1AyVElWQ0xfTndwbWI0ZEJIRG5hRGZ1aXBQYUxLRXdwZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T09:15:49Z",
+   "media": 3,
+   "judul": {
+    "id": "KBDOB Tolak Status Ojol Jadi Pekerja, Khawatir Fleksibilitas dan Driver Lansia Tersingkir",
+    "en": "KBDOB Tolak Status Ojol Jadi Pekerja, Khawatir Fleksibilitas dan Driver Lansia Tersingkir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "JPNN.com",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlhVVWsxMmFCQXJnUzgyTU5DV3pRekhtVGZXN0d6RThmcWdmX0NldlhxZnV5aks4bWxzSlNpcHNoNGJUZ1BDMTN1SWdwOGVVdW1uaXBWZG9UbE1WTEVmYWtfeElxZE9hMWp2a1M4bUkzQXdrLVoxMmlFYVNPb1ZnNlo1Z2FDbVRMZHpkQUltcXBjZw?oc=5"
    }
   },
   {
@@ -51,6 +119,23 @@
    "sumber": {
     "nama": "Aktual.com",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVEVxS3pzUFVRUjhjYUJZb1hwcW1QQlp0cF9FYm9NeEFIZWxUZ0tlQ296VjVjR3VNTHN1Qmg3eldlTHpuaFlDMU56aHpnbEVQWURnNkZlSDFDQ1NrblRqSnlOVVkydjg2T09oWlhjeUFTeWo1QkQ0ZEZSaGNOTEY5dng2QnhpYWI5bGhYRnFxN2FGM0RkNVRqQ2dJZy1vaDZkU1hoUDhucVFSYzE5NnhYbFpjOA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T09:57:37Z",
+   "media": 2,
+   "judul": {
+    "id": "Catat, Ini Titik Antar-Jemput Taksi, Ojol dan Kantong Parkir Konser BTS di GBK",
+    "en": "Catat, Ini Titik Antar-Jemput Taksi, Ojol dan Kantong Parkir Konser BTS di GBK"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "VIVA.co.id",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeHljUm9iZkVWX2VBSURKdTFYUl91RXQzTjROdHl2R2NlZlo2bC1JYzVIZUFGWUdGNF9wNi16dlpaSmZiMDltVHBlOG4wV0lrTFJSOXhUSnEtb2F4VWlKbEVTSmRhdGFQV2ZUN2kzU0VUbTl1Z2Z1Vk1oUlhBdGFPT1ZyV05MTjJVeDNRNGJzWFJDR2gwN241aTVwYzBFZU1XMnVLRnB6TERVdXNWU1ZGbHoxNWFPQkc4VzJzM1JkSTNMd29HMEJNYksyRE1vbmE2ZkHSAdcBQVVfeXFMT3haNlRULXBDMEZfN1lYam9vWmtZWkxTRGFRMjhHWHM5OW5oenIzN3B3cWg5MzUtWDlJLXpKWGQ0Ym4zck82U2tYc0d6TUNlZnlaZmExOWJsNzNFY0xYcmN2NTNuSko4cXhfZDB3TDNiTXlXaU94NUd4eURHc3V2aS1WMllDRjY1VVhGMHlob0dnMFVTU0ZVMVdrT01jYUdRQk90N011dFdaZXJKeGgyTkNrMWZ2b04tei1BazJxNGF0QVNOdU9wd3NfYm14QmdCRjN1VkdrT2s?oc=5"
    }
   },
   {
@@ -106,23 +191,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-24T06:08:04Z",
-   "media": 2,
-   "judul": {
-    "id": "KBDOB Tolak Status Ojol Jadi Pekerja, Khawatir Fleksibilitas dan Driver Lansia Tersingkir",
-    "en": "KBDOB Tolak Status Ojol Jadi Pekerja, Khawatir Fleksibilitas dan Driver Lansia Tersingkir"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "gebrak.id",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkcxcmZmVGVzYS10VkNhNTkzWF9wNWM1TTgzYkJpaVBPMGRpNGtPTERkNnU2ZERSbVVPbUROSzNmYnd6QnpINWFRek5hcnFZeFM1SWo3TEVvdTYxem9vSGJrODFKT3RaTzZiRWpFWmxsRzZ6TnlJTU5VWTBhamJKQ29ocC1NNDNPeXVveTlXTlRlTWpweXQ0Ykt0eWM3WklJLWduMGVJUEw0dlBYR2pGTHZTdGpsRG5FTVRtU1RRVjc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-24T05:52:48Z",
    "media": 2,
    "judul": {
@@ -157,6 +225,74 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-24T09:51:15Z",
+   "media": 1,
+   "judul": {
+    "id": "Nataru 2026, Pertamina Siapkan Tiga Skema Pasokan BBM di Sumbar",
+    "en": "Nataru 2026, Pertamina Siapkan Tiga Skema Pasokan BBM di Sumbar"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "MetroTVNews.com",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3RZQUFpbGR6NVFPRXdoRllwQTBhY0pEcTNWa3Fpck1LNDJ6bW9MeW1qOHU1Yk5NX09pM3JUc2tMV3NOYmpEUGc3NFVZVnhHa1d2X0ZUcnlmOTBqdWxLcFZFZ3I1VEVBY1M2TGhSSVFtdjJnNUU5V1BkTUdmdVp3VW9felR2akJTaTVJcGlZYXk3VDhKUEtrbUJuUFNBS1VpWDR5TlMzZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T09:28:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Warga Sebut Bikin SIM di Polresta Bandar Lampung Mudah, Calo Masih Dilirik karena Alasan Waktu",
+    "en": "Warga Sebut Bikin SIM di Polresta Bandar Lampung Mudah, Calo Masih Dilirik karena Alasan Waktu"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kupas Tuntas",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZng4aTVWaHlLOUQwRUhXdjlrZ1YtRUNDc1pKTFp3My04TXI3VnVoSTFvOVNLLUdqTElyUmZ1WllQOTBqeXdhOXJfNzNQWFZYUDI3T2NXcGFSVld4c1BYNk03Rml6UXMxMllMcjFMaGlyYm5HNjJYbVlKWHRpdnhGQ0VrOXhCeUhxZDJOemlTWF9WdkFlVmE3YU92R1gzaTlsdUVzQ2ZWS1J5ci1WQ1A1eElUUU44VW1hbkhEN3VlRDZqRGxIbFE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T08:41:18Z",
+   "media": 1,
+   "judul": {
+    "id": "Program Magang, FLPP hingga Jaminan Sosial Ojol Berlanjut di 2027, BSU Masih Digodok",
+    "en": "Program Magang, FLPP hingga Jaminan Sosial Ojol Berlanjut di 2027, BSU Masih Digodok"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suara.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXR0S1VXdm01Q2FLRWlhR3ZhOEl4SXRzbUhHRmp0WUhYV1dUbXVsOVpUUHdreVpGM01HWmRIWXJ5YXE5NUd0aFpqNENfYS1pa1FJQUZYNldRVUt0dFZSSU5kM0JoMUFWZFVWc1RJSmV1MUtOMHVKR2RyclNDNXhDT0Q4OFZxeWFHRWE0QW5fY0IwamJyNWFJeUJfVUNuVlN2VGxjUHpDZ0pTRG1Fd01KWWNjVk1ZcGthZUhhTy1MUVhOMFF4dXcwNNIByAFBVV95cUxOeldCTVhhVDhwcnN4ME1Ybmtld2VrcTRBQmF0LVRERnh1c2ZFY0IzZDZnVnJNRlBucW1LZHNsNjRxZVVsa1RQVnBoeXl0U1RhYndoSEtmVWlGY21vbkRCc180VS1VUXhqSVdsWjlxaTZLYVU2Q01rVl9VNmtFU1QxenM2QmM0Y1BpN1VqWnFfQ0lEdFpnaWIzUksyMUhwLXktSTMtd0VHdjIwOUVtNWxZdXVqYnFlR3l5bXhsdTBMZm4xWFAxdnozTg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T08:26:23Z",
+   "media": 1,
+   "judul": {
+    "id": "Polisi Ringkus Enam Tersangka Pemerasan Sopir di SPBU Basirih",
+    "en": "Polisi Ringkus Enam Tersangka Pemerasan Sopir di SPBU Basirih"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Duta TV",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlhmYkNvTVROaDN4RXVKaEtvQ1hSVXdXNGNueDVpeFJOc2s1VnpNUXRfSjV1T2xESkEwT0pzYnFWMGoyQ1k4Y1BUS0RISXZNU3RLdHZ1S011elJNSEF1Ulpkb1dyR1pUMFI4RHFlcFVWMGd2RGFlVllMVThfWHBzNGc2X2ladzhl?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-24T02:00:00Z",
    "media": 2,
    "judul": {
@@ -187,6 +323,23 @@
    "sumber": {
     "nama": "OLX Indonesia",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkRpTEl1dkZjY3BqMTJVOEF3WnpkVXlaQmsyTmR5aFB5SlFoTk9nUWZiU3MzSUsxeHhTNDZUZThjYlN5X3NwcWU5bHJqUzdFM0FnbWdtMUR2VFJwSGl5NTNvTFBQV01VUXVSeXZSX0syQkpKU016VmFUX1FoZkROdHI4OXk1NXBkNUpvMlB0TDVONEZNQnZwakVqWkk?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T07:52:32Z",
+   "media": 1,
+   "judul": {
+    "id": "Sapa Pengungsi Banjir Bandang Sumbar, Ketum Bhayangkari Hibur Anak-anak Pengungsi",
+    "en": "Sapa Pengungsi Banjir Bandang Sumbar, Ketum Bhayangkari Hibur Anak-anak Pengungsi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFBUY3ZKbGJySnJPUDFwYVFCQldqUzNfYVFKUElZVUZHYVlKYWZLdk1IMno2M21sRk56YXFVNjZyUWsyR3Q0Z0gzYkk5d2h3NEZhekVPLVFlbjhCM3ZnSUN2b1pRWkpzM1hiY3RjN0w5T21TRGdCSW9SeERRY1FjT2Jvd2E0dnNuc2JzLXZ4QjMzTzlrMjB6bW9zZnpVQVlnbkxub0dKQW0tSkU3SmpmQW5qSTFnNHNqd3l1MUlB?oc=5"
    }
   },
   {
@@ -255,74 +408,6 @@
    "sumber": {
     "nama": "PANTURA7.com",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV05hRDQzSU5oVzdhaDNYMHpVbnc0bWs1bjFNQzR4V0xwd2YxMmV6TGVSTHJOdFVSaW40VE5hTmlacGpnV1FHN2pQbTNUeVFIYlJCTHFEd1ZWUV9mWWhYZlNYZ0lIanBlSVFnUmxiYWJqV2lIdmxKMEUwdnBMZkFpRFFiME5MejlEdmxxSUZUOW5CUWtfeUs0a1dQT2lkTmQyMzJCVV83dXR2aWZZNHRjeUtCQ3J3bUwxcWNva2NiRjg?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T06:00:27Z",
-   "media": 1,
-   "judul": {
-    "id": "Cerita Warga Kena Macet Tol MBZ Hingga 1,5 Jam Saat Libur Natal",
-    "en": "Cerita Warga Kena Macet Tol MBZ Hingga 1,5 Jam Saat Libur Natal"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikNews",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOUFpekZkcXFkOFh0OEhlUEFQMzJNdVNDX1JKbWZCUm5hYVMzNjV1V2NNQVdhOFM0XzdXZ0k0QklpTXVET25ya0ZrNWltaWVsaEwySHp6VXJsYlVORno5ZEwxZl9xSkxJclZRS0NhSmo2RTJBVTYzWWxjSVVHNXZWRFNVSE9kdEhHS2g4Rzg1bUZndnhLSkptLU5BVHdHMUN4N0NNUUdR0gGrAUFVX3lxTE9XX1ZSR2U1LXZhR3R2YmQtU2p1a09mZHRZUExPRkJlN1pIeGF0OGV6aENGMlY5dFVKazBDalRQaGJYZ3YzNE1QNU9GazdVa3hDODNjSkV4Y3QtaXhrNTNEanJTYXlSeTdtR2pjLWNwbEFaWHVSTHZXNTBOa0ZtRzZMdlpWU3IyS3dHdVRnSno4cVo0R0NrTW01NWJjRjhLUHNIZkJZNXdlaWZ6UQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T23:45:00Z",
-   "media": 2,
-   "judul": {
-    "id": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026",
-    "en": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "feedberry.com",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFB1S0xuTk9EYXhwdnJkQzV6b0Z2cEtHOUJwc19ZaW5KUUhTdF9SVGVIMTAzQ1NDbWJMWjI5OU1MTzBCZnBuMXFTRzA4aUxpVXEyNG9SNFNUQ2prdE13aXk0c1F3UVZoZlRlTjBHUFVyb0tWdzN4eWJDa1RZWFRBNC1yWUpOZkZfbnFZ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T05:28:53Z",
-   "media": 1,
-   "judul": {
-    "id": "Tak Ada Jawaban Saat Dipanggil, Pria Pengemudi Ojol Ditemukan Meninggal di Kamar Kos",
-    "en": "Tak Ada Jawaban Saat Dipanggil, Pria Pengemudi Ojol Ditemukan Meninggal di Kamar Kos"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "KR Sumsel",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDNkLXdNRVJEYllFb1l2ckxqQ0ZZX3NBOWVLLVIzYUVUdDRNQVJzS2tDUERJaXpHQ1ZPRE9WRl9KOGhEdnp2dnh5UmREWnpPaGdDZUJWczRHYUMyYUVjV3loekdLZEZaZFlwaFRBQzhVWm1GNWQ0OHU1NnFqdW1zUXdWMjV6R0Z6UGRDeS1ncVhmTFNPdVBGYnRfd25DQU1sYVhqRmpuTDl6N1QtNU5XYklselZFZEZqQXlsMA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T14:50:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Wakil Ketua MPR Ungkap Data DEN soal Pertalite, Muncul Angka Rp 14.000",
-    "en": "Wakil Ketua MPR Ungkap Data DEN soal Pertalite, Muncul Angka Rp 14.000"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikFinance",
-    "url": "https://finance.detik.com/energi/d-8809690/wakil-ketua-mpr-ungkap-data-den-soal-pertalite-muncul-angka-rp-14-000"
    }
   }
  ]
