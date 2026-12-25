@@ -1,8 +1,24 @@
 {
- "diperbarui": "2026-12-24 09:23 WIB",
+ "diperbarui": "2026-12-25 07:21 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
- "jumlah": 124,
+ "jumlah": 125,
  "penawaran": [
+  {
+   "id": 183,
+   "judul": "Layanan Chatbot AI untuk Customer Service WhatsApp dan Website",
+   "deskripsi": "Saya menawarkan jasa pembuatan dan implementasi chatbot AI untuk bisnis kecil dan menengah, termasuk integrasi FAQ, lead capture, dan otomasi respons awal. Cocok untuk toko online, klinik, dan jasa profesional yang ingin membalas pelanggan 24/7.",
+   "jenis": "jasa",
+   "industri": "agen ai & otomasi",
+   "harga": 7500000,
+   "mata_uang": "IDR",
+   "wilayah": "Indonesia",
+   "penjual": "Freelance AI automation consultant",
+   "url": "https://example.com/ai-chatbot-service",
+   "foto": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+   "kanal": null,
+   "pada": "2026-12-24T19:38:18.403802+07:00",
+   "status": "aktif"
+  },
   {
    "id": 182,
    "judul": "TopAgent: rent or buy a working AI agent / Sewa atau beli agen AI yang udah kerja",
