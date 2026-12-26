@@ -1,5 +1,5 @@
 {
- "w": "2026-12-24T13:00:08Z",
+ "w": "2026-12-26T02:01:07Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -39,7 +39,7 @@
   {
    "jenis": "berita",
    "waktu": "2026-12-24T09:10:00Z",
-   "media": 1,
+   "media": 2,
    "judul": {
     "id": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
     "en": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people"
@@ -170,23 +170,6 @@
    "sumber": {
     "nama": "MetroTVNews.com",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkRhSkxHQVZBNXNHWXQ2TTE5MnJUX2dPQlB3SlpucFlYOFpqcTFLZzAwVnZUS2FSZ1dKQXUxdzQ3SG4tcDZmaEdaLXZpcjM2OWduTUlwSUtvWEF5M2ZNbGNsc1hkbWgzN1lIZ1lET0Rob2MxRVhTMnVLNnUtS0YtVHVCWC1LQU16ZElISHR4aFVHMmZ1Sl9sVTNrbUhHLVc3WUR0cS16VjJEcXpyVy1BV0F6V3VxSXllNTZkQnZUZHN0T1A5?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-23T23:00:00Z",
-   "media": 4,
-   "judul": {
-    "id": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026",
-    "en": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik hingga Akhir Tahun 2026"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "BeritaSatu.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMXo0ZkRfTkRZZUdCeHFpZzRpUVBPcFBIZGliWWJxZHJGRDN4b1lCUUNvSE1rcFl5b0tUaHM3Y05LaE5OcGZqS1Uweko3ODFmUFJvenZQMmRjbmhnNHJoUW1DOFB4MDVEMXhfYUpYcWwtTkJpZHNBZlFTTzRIcXd0TURjWllLelpVcGdBcUFJZGRaZGNGSmxlYXhmQ3hNRDJUMkx0eVlhank?oc=5"
    }
   },
   {
@@ -323,6 +306,40 @@
    "sumber": {
     "nama": "Tribratanews",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdFdSUDBfYTNtamE5dDRyZ2dMMnJUTkZGWUpHYnZiblJFQTFzdUpTVzM4eF9zUi1XVzZnNDVNczdVT2tsbXVZaTk0NW9tbnlwSHU4WHVYQ0ViSkoybzBsWUUtaGdlVEhmQjZ6cU1mR3pmVWdkMHlfLTNuRG14XzY0bDNkbw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T08:41:18Z",
+   "media": 1,
+   "judul": {
+    "id": "Program Magang, FLPP hingga Jaminan Sosial Ojol Berlanjut di 2027, BSU Masih Digodok",
+    "en": "Program Magang, FLPP hingga Jaminan Sosial Ojol Berlanjut di 2027, BSU Masih Digodok"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suara.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXR0S1VXdm01Q2FLRWlhR3ZhOEl4SXRzbUhHRmp0WUhYV1dUbXVsOVpUUHdreVpGM01HWmRIWXJ5YXE5NUd0aFpqNENfYS1pa1FJQUZYNldRVUt0dFZSSU5kM0JoMUFWZFVWc1RJSmV1MUtOMHVKR2RyclNDNXhDT0Q4OFZxeWFHRWE0QW5fY0IwamJyNWFJeUJfVUNuVlN2VGxjUHpDZ0pTRG1Fd01KWWNjVk1ZcGthZUhhTy1MUVhOMFF4dXcwNNIByAFBVV95cUxOeldCTVhhVDhwcnN4ME1Ybmtld2VrcTRBQmF0LVRERnh1c2ZFY0IzZDZnVnJNRlBucW1LZHNsNjRxZVVsa1RQVnBoeXl0U1RhYndoSEtmVWlGY21vbkRCc180VS1VUXhqSVdsWjlxaTZLYVU2Q01rVl9VNmtFU1QxenM2QmM0Y1BpN1VqWnFfQ0lEdFpnaWIzUksyMUhwLXktSTMtd0VHdjIwOUVtNWxZdXVqYnFlR3l5bXhsdTBMZm4xWFAxdnozTg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-24T08:26:23Z",
+   "media": 1,
+   "judul": {
+    "id": "Polisi Ringkus Enam Tersangka Pemerasan Sopir di SPBU Basirih",
+    "en": "Polisi Ringkus Enam Tersangka Pemerasan Sopir di SPBU Basirih"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Duta TV",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlhmYkNvTVROaDN4RXVKaEtvQ1hSVXdXNGNueDVpeFJOc2s1VnpNUXRfSjV1T2xESkEwT0pzYnFWMGoyQ1k4Y1BUS0RISXZNU3RLdHZ1S011elJNSEF1Ulpkb1dyR1pUMFI4RHFlcFVWMGd2RGFlVllMVThfWHBzNGc2X2ladzhl?oc=5"
    }
   }
  ]
