@@ -1,11 +1,11 @@
 {
- "w": "2026-12-26T03:02:11Z",
+ "w": "2026-12-26T04:06:27Z",
  "dari": "Kroog",
  "berita": [
   {
    "jenis": "berita",
    "waktu": "2026-12-25T22:50:49Z",
-   "media": 6,
+   "media": 7,
    "judul": {
     "id": "Remaja 17 Tahun Tewas Disiram Air Keras, Tersangka yang Menyamar Jadi Ojol Ditangkap",
     "en": "Remaja 17 Tahun Tewas Disiram Air Keras, Tersangka yang Menyamar Jadi Ojol Ditangkap"
@@ -17,6 +17,23 @@
    "sumber": {
     "nama": "gebrak.id",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUGkyRk81enFWWmhUcnQ3N0M4X255bm1HNkk1Q25GZ1g1TUJyR0pIOWJ0VXk1X01rRXNKeFBCdWRqSEpxaE9DeTg3VDRMV1dYTlItcUJQbGh3RUI3S3dUbHZicE9xamplLTdBZ3IwNWlSY0VhNnNFTGV1QWpUeWtmbk1GZ29MMF9OQjVPYUtMdzlIcXdzMVM4V0ZwdjJiQTRrOVlYOVJ1N1RLU1hXczJnamg5SDY1bXNRQWJxcg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T04:01:45Z",
+   "media": 4,
+   "judul": {
+    "id": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026",
+    "en": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "porostimur.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUy1BaUFCbEZLX20wWmNFSzR6N2ZzT0RxNTJHV19SbDVySE1WeWpVZDdUZUJ5MWFvS1RNcGNCdXBxZzRROGxPbW4yZThQVWpjeldHUEM0WWZna240SU83Sm9YZWdYdjVpMy1Wb2xXTkZIb25ralNxOUtXRjRfV1cwTkNkaGdqVGxhNHN2Vlh5ZC1TZnMzMTlSSg?oc=5"
    }
   },
   {
@@ -55,23 +72,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-25T15:15:49Z",
-   "media": 3,
-   "judul": {
-    "id": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026",
-    "en": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "JournalArta",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kbHh3aVNfWmVrQVlBZUd5bm9ZcFRETEpfNVgtOWVBZXdPbU5UNnhxR1JaU2RfVkdIY19OaGhsNVRQLS1fWmdMTkU1Z0pROE8yMkFxQ2ROd2doWjJOaV9pdXRpUE1Kek9mT2Rxb0ZDVkRWZzNFS2c?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-26T01:30:08Z",
    "media": 1,
    "judul": {
@@ -102,6 +102,23 @@
    "sumber": {
     "nama": "Fraksi PKS",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd2tpcUZRUS1BSDFlTXIxeUN4dXNOdDNBOUFmM3VyZnhMM0FlNjJXYWw4Ry1sakVwQjVWeHQzaVZROTU1VFFIeUd6Yk8xa2lMVDY5RGViRlM4b3g0NWFnU2wtSlNCUU9jdTFsSlp2SEVYYUdMQ21iOFBXYmJDUVREeElvdmx2OV8zUjB0WlUxdGJtMEtKV0pGQzRtWGJxazNPQVEyYVZRVUJ6WlREanl6MXMxUEQzRUFEOWtZQkFEN25kMld3RkZSOUIwaElHRkZjeHBwdm5iWkNnaktwTkE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T01:00:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Citra Positif Kapolri Suyudi Meroket, Institusi Polri Masih Macet, Kasus Kematian Steven di Rumah Anak Mantan Kapolri jadi Batu Ujian Berat Reputasi Keduanya",
+    "en": "Citra Positif Kapolri Suyudi Meroket, Institusi Polri Masih Macet, Kasus Kematian Steven di Rumah Anak Mantan Kapolri jadi Batu Ujian Berat Reputasi Keduanya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "AFU.id",
+    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTy02TGhBM0tjSHY0V1RScGI5bzk2bXNmZDZVektyMW1UTEsyaWx6Wl9UT0ZxS3JmcExYUWJEQkNUWFJrb19ScnV4d0gyY0JWMHAtVnVCTXFuSGE5clBRVUlzTlczRE5vUWVRLUNDY0hOYWZLOFlNRHEyVUlfZWRDaGZiOXdjS0lFRXZGel82cUFvXzlXU1J2VFU3RWY4NHpGcFd5N0pzUld3NjgxSGZwNDBZaGtNWS00YWFKVEpSWnJFeWNVZFc4QWtCRVBHcndRMElmZDhaUnFFX1lyUUV3RnY0MDNNeTgyQzBtRzFyUHFMVnJ2WGw2V1hFN0pPb2NUc21oMmx1TkpxUWpuTnU1UWVUaw?oc=5"
    }
   },
   {
@@ -187,6 +204,23 @@
    "sumber": {
     "nama": "news.indozone.id",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkJ2QXBObTl3b2txSFBKckJHc2hremRKQkktX3lJY1VPSFdYMURGQjdURVVuUTc0MXZYSEY5YVNYaWZ2dDFJREMwY05wZzcxM3JIOFh0b3F5WGpVeEJEUGUxMUMzRXdoNFV6eDZ2UkdEc0gzYmY3SG1GSHJaVmczX3piVndaN0tLdWVnOUZycUVsanNEc1plUVU4QzFXenpIeUZJYVdmeXFJZnItLWdJMA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-25T19:08:33Z",
+   "media": 1,
+   "judul": {
+    "id": "KPK Dalami Uang Titipan Tersangka Kasus Korupsi DJKA Kemenhub, Periksa Empat Saksi",
+    "en": "KPK Dalami Uang Titipan Tersangka Kasus Korupsi DJKA Kemenhub, Periksa Empat Saksi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "JakartaTerkini.id",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOHF1ZUlFelNpUVBqNjFrendlNnJuZWl5a2ZTem5uaEh4T3NXSEc1Si1qXzd6d3hGY0NHUll5cGZlSllfVUk3akptZC1rRkVqWmU1djl3REJFUklqNklMQkxESmNwSHM3RW00VEJRZk1mcjN4X3pmT0VRZWJMZURWOHFHUGRBVTIwRmZ5T1RoTkR0bUF1eGtzWTJiVm9jYm9MQlRPSzRVOHZNdmg3QUdRbmgwWllzUDdvRHBVV2JnR0VRNkdIREJoWkdB0gHPAUFVX3lxTE85VHZHb3UwUWdtdjFYZTRoSGM5RlN5ZkhTM3BIenpjWnlLZVNfY21vZEstNjFLWXZkOXF4QUpEOWk2NlNDR01SdUFMN1cybTNGbzBCMnMyUmVOemNxVDBUdi1MTk5BTjJZdmdNQmMwSkZ0dUQzSFFQSWVNdEkwLWJkTkl4Z043eHRDQUxBaHpmYU45LVVkeDlWM1VBRmwwRmcxS3RiLXpaeXRFRXJMdGdiSS1jazJlcUVTUURQWWxmVHpqeUNUNW5LdE51ZVVRWQ?oc=5"
    }
   },
   {
@@ -374,142 +408,6 @@
    "sumber": {
     "nama": "Mitra TNI POLRI",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQzg1VHJsTVZFUkN0dWkzSFVzVTJ3QUFndVZTYlJyQ3NzUExVRVVUYnVQd3lQeXhJUUozWmptRnlVX3Y4VklVMmF4RW5EeEg3bUp5OEwyU1ZGWU1zaWtYMEVkRjJhZHpQaU0zVDZ3cURUU0VsRm12YV9KcmQ1d0lKejBqMkUtbGlJb0ZVN0lITmhxdHJ0YnJhbFQzd3FFb2lpRXd4aUVpdTZwRVJLOTdLVmUwRlN2RkhPQm95dk5fSVEzMk5SVDRxQnZ2b0NKMTZ5bk9DeDNiLTZuRm9JWmZpSU1VOFVfZm9ud0hTejVmTUV4QUM4aHhVVWxkVG9xUQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T14:09:45Z",
-   "media": 1,
-   "judul": {
-    "id": "Libur Nataru 2026 Bebas Was-was: Stok BBM, LPG, dan Listrik Dipastikan Aman",
-    "en": "Libur Nataru 2026 Bebas Was-was: Stok BBM, LPG, dan Listrik Dipastikan Aman"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Ayo Bandung",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSE9UZ2hIWkRlRGhSbU0zQnpaeGZQbHBRZWdTdWV3WDEzWExLakNlY0ZDeVlCbnVPR0V2SXpESnJKY3hOQ05BdklKcTRXSU05b1B1T3NlN0YxWWt1MDZlTml3NkJpcFJPaHVWV2NoTjNzZzRxdEUxMmw1WndQdnQwZ2t4VkxGQVdlNnBHWUp5ZEt3WFRmeGljeGJFeXJQVy1vZFc3Q1Y0dzlnbVI3czc2OVJCRXZxUdIBuwFBVV95cUxPc21wcjZOSy1WcVotU0JYMzlRY0VIT0VwaTFYSFJDNk1PLXp0bFlVRlJkalFKb0gtbDFwdEZ0TVRNQmVrT3FqdWxFSFFTd3NGNW5BRDZlVlpGSUJnTGl0UElzd1RYMlhtUUJsTnI3VjVyb1pWVERVRVRmUnhCQ2hjVTRCZFY2MnNTYUowcnhTXzQzQUpSM25JRl9IZ2pOUEY2VFFEWmxGdzVPM3c0WlBUdi1Wd0FjOXpVcWg4?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T13:00:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Prabowo Resmikan Proyek Kilang BBM Terbesar RI, Bisa Tekan Impor Solar",
-    "en": "Prabowo Resmikan Proyek Kilang BBM Terbesar RI, Bisa Tekan Impor Solar"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "CNBC Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkxXT2s4R04ydFhwaDZlUDdkUXBkcG9TdThrNUNyRzVEMHJWbXQyeE85VzdUNERRM1RtYmJhQzNBX2lwQmhRN2N4cXdra3M5alh5ZDBZWFNkOGJEYTFBbnpQeEdUemlGZ0ltS3VsWVl0ZGVGM2FNcHIxd0hwakQyaFRfUjhRcFFuYXV2SFpCcmNCU2steldHdm9Vd0J4YnRaVmZMM2g5UUtLX0lISmtfNjNXOFpwZ3NSa01kRU1WeXdSOXhEemhF0gHMAUFVX3lxTE5Zb0tUUFdLNEpKRzdnT1puVEs2U1Z5RTlNUDVRd2dTMXFnbDFuZmY1ajJ4N1VBeEVSbWp2QUhHR0hxaEtJc2xYSS1POVZHNEhfdzJzZURHWVZIUGVxbVFRbzhlSXhtZThZVjEyaDRUN1JtNHFJMVdXLVRWQ05ReU5HSHpwb3VQNC1HaHkydk1pd18zd1FiSUNYbkZOdkxZTURHZmdsR3ZRQzV4R1dZb1pSNVNnZnl4NGIxdEl1LVVnZzZyTzFhMkF4dEhxWA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T12:51:48Z",
-   "media": 1,
-   "judul": {
-    "id": "Banjir dan Cuaca Ekstrem Landa Sumut, 80 Rumah Terendam",
-    "en": "Banjir dan Cuaca Ekstrem Landa Sumut, 80 Rumah Terendam"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Aktual Online",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWo4dkpQeXR0dnpmSXNyYUxIcUZXWUxEZVAtai14c1p6aWFjX3lWbkhEbG8tZGhDVGo1bUZlTVktdk85NVVQOUlCVUtZNVlJc1hBOU9rRFRHekQya0E3SThmdHJMYk5WX2FMUklub28wNDAyVFBzcnIyVzljWHluRTluTjRZUEpVS0E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-24T09:10:00Z",
-   "media": 4,
-   "judul": {
-    "id": "Indian bus driver shot dead by Singapore police after 21 injured in highway rampage",
-    "en": "Indian bus driver shot dead by Singapore police after 21 injured in highway rampage"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "BBC",
-    "url": "https://www.bbc.com/news/articles/ckq66lg6p7e0o"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T12:41:24Z",
-   "media": 1,
-   "judul": {
-    "id": "Dua Kasus Penyiraman Air Keras di Tangerang, Menyamar Jadi Ojol hingga Kurir",
-    "en": "Dua Kasus Penyiraman Air Keras di Tangerang, Menyamar Jadi Ojol hingga Kurir"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ1lCRmRWSlF2ajEzTU8yUzVSU3BQR0V5bTlaRUJXcXRCamtNQURCM0JnYkRYVUZCWlFwdDNGSnNGcjg4VHVVWHpXcUVBSV9iYmV5b0xrYTdlYjQ1cHJIX3AxTEhsd3N6TjVjTE1XNGpzQmNaMktzTlRnWUVZTkg1TFVfRHBjSkxsRUdYTHNOWHE5TDFzMlBYSkN2WmxPbUo3SnN0RFdZMVBjMXBhYkxNUGpFVmZENTNWVEV4aW8wWEdTNFhCaTY1QmkxLXRFQQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T00:30:20Z",
-   "media": 3,
-   "judul": {
-    "id": "Gubernur Sulteng Letakkan Batu Pertama Masjid Al Hafidz Dan Salurkan Sembako Untuk Ojol",
-    "en": "Gubernur Sulteng Letakkan Batu Pertama Masjid Al Hafidz Dan Salurkan Sembako Untuk Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "deadline-news.com",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEhsM21pNzRaVXg2TmJhRERYa045V1dJU1lYQ29wb3UzTXZMVGJxN0dCVlZXcXZPbzdlWGl3aUg3UWRRSldISmc2TXBiVWt2bmdabURzODJEMC00Rm5INktPc2pzcFlEUTZNSzN5WGV6WlFFUG1rOUVxUThhbUdRTEtLZ01UcFZHalZKeVdsWVk0QWYwclE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T10:45:21Z",
-   "media": 1,
-   "judul": {
-    "id": "HDCI Dan Polresta Balikpapan Gelar Jumat Berkah 400 Paket Makanan Dibagikan Kepada Warga Dan Komunitas Ojek Online",
-    "en": "HDCI Dan Polresta Balikpapan Gelar Jumat Berkah 400 Paket Makanan Dibagikan Kepada Warga Dan Komunitas Ojek Online"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Tribratanews",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMENqY05yOUhTZ1JEVlk4SldqTE82OTYwc2w2RE9VUDNNU2E5Y3pXd2VlMEhveVhzeVgwS0RvVEhWdFhRRUU0STI3eUI1a2NyZDJLZm1SaXdUN1RwSWpNQjhTSkIxREROU2JKRm9YSzAtMENHLVNBaVp6WWd3ekNDTlhLQ0VZZnVnTktVUlYyTl9xMnpzcDEzc3FaMnp5dXVaRG1uWlN6NTdlOXhKVUNvYmdQT040VTdQNzJfaFRVc1ZRZnlhUmxudmxSeEMwR29FRlBCMmpKMTVaYW45UE1BTEIwV09TR1FNNEo0?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T10:40:41Z",
-   "media": 1,
-   "judul": {
-    "id": "Pastikan BBM, LPG, Avtur dan Listrik Aman Selama Nataru, Komisi XII DPR RI, Rokhmat Ardiyan: Awasi Destinasi Wisata Jatim-Bali",
-    "en": "Pastikan BBM, LPG, Avtur dan Listrik Aman Selama Nataru, Komisi XII DPR RI, Rokhmat Ardiyan: Awasi Destinasi Wisata Jatim-Bali"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "investigasi88.com",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMnllZnpvX1RnXzcwby03cExVa0h1OFhaVFdQRUEwQmZfUTRSYjBhZXU4MGNvcnRCdlpYRXBVaUNDQjktTUlkTmk1WjlfQ3MtVi1mLUNOMzZwb3N5Q0dUcHZ1NC1tZ2Q3bno2Z1RhQ0RoUTNHOHlyUmhvX05WYmM2MHlxZk1HazNseHh5WGZYN0ZsMy13dC1HalQ5UnJNWS1qa0FXb3hEdDdmUHFGanBDMjR2TXBDS0c1SjZDRkFFQmRlMFYwZV9SVXk1d3VOWVFob2p5YXFvLWl3TWhOV1NGODhR?oc=5"
    }
   }
  ]
