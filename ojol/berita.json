@@ -1,5 +1,5 @@
 {
- "w": "2026-12-26T04:06:27Z",
+ "w": "2026-12-26T05:01:40Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -34,6 +34,23 @@
    "sumber": {
     "nama": "porostimur.com",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUy1BaUFCbEZLX20wWmNFSzR6N2ZzT0RxNTJHV19SbDVySE1WeWpVZDdUZUJ5MWFvS1RNcGNCdXBxZzRROGxPbW4yZThQVWpjeldHUEM0WWZna240SU83Sm9YZWdYdjVpMy1Wb2xXTkZIb25ralNxOUtXRjRfV1cwTkNkaGdqVGxhNHN2Vlh5ZC1TZnMzMTlSSg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T03:00:35Z",
+   "media": 2,
+   "judul": {
+    "id": "Mau ke Konser BTS? Cek Lokasi Parkir, Titik Ojol, dan Rekayasa Lalu Lintas",
+    "en": "Mau ke Konser BTS? Cek Lokasi Parkir, Titik Ojol, dan Rekayasa Lalu Lintas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Penasultra",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWtBMlJFSzRXMVQ2RXpBMjJ3eVZvc2FsZG1XaGFWekZZY295dl9rdTVxZ1EtQ3RtWlFmMmJ2T3lhZGFfUHRfUG9oU0wya1BQT3hTYWhtZGlTYW1sQ1ZEV1ZfRXAyaU04YTZIVEQ0cnJIRjMwQjZJZ2lWSWR3Ynlqbk9tQkpoeWlqQWs4?oc=5"
    }
   },
   {
@@ -289,125 +306,6 @@
    "sumber": {
     "nama": "Pasquale Pillitteri",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45MnU1Y2JaSFNTSjRTUXBvdThiN3J0eElMWUNJeV9vbldJMUVfeGhmTXZZNzZhZmpIa1d6MmZIa0pUaXg3dkRoMEYySGtEMG56TWhsVkV4a0ZuS2xPS2pHVkViQktCRDYxWkU5MDZCbjEzdHhPa1VQUU1uX3lWZw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T16:20:11Z",
-   "media": 1,
-   "judul": {
-    "id": "Upaya Aplikator Sejahterakan Mitra, dari Bantuan Keluarga hingga Peluang Berkembang bagi Driver Ojol",
-    "en": "Upaya Aplikator Sejahterakan Mitra, dari Bantuan Keluarga hingga Peluang Berkembang bagi Driver Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "VIVA.co.id",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQUhfTE53NEZHcTh6TWMySjBtODl1WllKQ20yRHlvcGQwdThCZm9qdTlFOWJoX0N1SkZRU0FwYUFaQmhqdDIta1JJdFFfd3VVWW1fSTl3cG5ZNi1XeU5hNXlaV21NS2dSelNJbUVWV0JrQTM2d1YtMHJESXRJc2tIQWFRUk0xbV85UTBrUXd4RFo5NzNWcFRSdkNHdjNWVDZlSWhDS1I1SUdHOUhuTG5XZ3BOazRyNFpWZ1djTWdpZ3k1eGNRRUhZNnBHVTU0RHF4MTFz0gHYAUFVX3lxTE9vZWF3cW9jOEk2OXlvUmZ4SXpwU0JydHpacmstdVFFWnktVWtSQkpoRUdoTlktaEdHRms1YzlOajgwOEJ4MDh3SVV0ZEhFSnMyZXhjZy1fVVAxRGRselI2SGh2cUZ3VFdjR3RXUEIyMHpzS3E1Z3l5cHpZRnJmU1ZpWUNWRmRlVnhuWm1ERVREMWM4cU1tTVBCNkRJSmlaaWxSU3RiN3Rpbk44aGJMbWdsZ3dqQjE5RS1Za0VRaTVHWDloaEtEQlhIM1o3cUppWUFNOV9sdVM0WA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T01:42:43Z",
-   "media": 1,
-   "judul": {
-    "id": "Akses Ojol hingga Taksi Online Dibatasi Selama Konser BTS di GBK",
-    "en": "Akses Ojol hingga Taksi Online Dibatasi Selama Konser BTS di GBK"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdHh5Ti16TWFYMTNpdGFhVVZWR2QtTDJFM2VpcDZsdWVOX2tMUWdnWXZQNGh2Sm5aUW5ZYlhlYkgwUGxkSm5BRkpxSnVkMXl4U0NkbHZ2M2FpQl9NUGZ3WUVjeVMzSUJPT01Sc3NhcDZYMjh3QVNhcjhKM2dNU19YdU9KTFpwMVRkMkxJUkJTdENyR1NTSVozV3VTUWNrcGNJT1F5S3hKdzRxc3hJMUFkZFpVUFNVQTlnUWlvN1JB?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T15:55:40Z",
-   "media": 1,
-   "judul": {
-    "id": "Sebanyak 55 Personel Ditpolairud Polda NTT Dikerahkan untuk Bantu Korban Banjir Rob di Tablolong",
-    "en": "Sebanyak 55 Personel Ditpolairud Polda NTT Dikerahkan untuk Bantu Korban Banjir Rob di Tablolong"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Tribratanews",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVE0bUhucUo2ZnhaeGZueXVIYUhkNFIzdmtTMkJ0Q2RnM1FzdzczRTdZcjA5MThOYnpPZmJpNS1HVldvczdlSTJhYTZ2X1NkNE9Ldy1telpySW9EdjRfWGlubXRKU1ZOZDJIRXJ1R2F4clpuWWc1X2NLS0dXLVNnV0NYMXhUVklLZmlOb2FjX3ZoTzZwZ05rd0V6enBycGRUaUlORjBtb19kUTZxREt2UjFKYWVna0ZoLS1FNVdsWWVwNF9XVk1JaXdlRHl5UklWcjkw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T09:41:48Z",
-   "media": 2,
-   "judul": {
-    "id": "Data BNPB: Banjir hingga Longsor Terjang 5 Provinsi Saat Libur Natal 2026",
-    "en": "Data BNPB: Banjir hingga Longsor Terjang 5 Provinsi Saat Libur Natal 2026"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Konteks.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbkNPbndNMUZrM0k2aUhJYWxGOEhRdi03cWdyUV95UUNOMlVkaWFxdHhId1FGNXhzRkxxUE5XQWFldy1VZGlySHhoODZxWjNOdnZuTVF1VFJOXzZmU2FDSXkyVktnUldZQ0liek0yOFFjN2tKVmZLNHAwZlhqaXJhcVZFQldnN0o0MWF1RTR4d1BIRTdLTWhOTlJVcnV1QjU4SXZ3dDhqem4xYzRzaU1ENndiUTJMYXJCaFHSAb8BQVVfeXFMUGphRWd6OXJ6a1dDSkhFLWJoWHR2RU5qQzBXVUJMOTh4UnF0aFpnZk9uZ3NxaHNwbmd0ZjBRRTFoYWNaQUtVVVV5ZHpzcm83MkNkeUt1a3ZpY3ItUklQN1Jabjl3Q0dLUjZ6UWxxRWlBTWVVUVpWU0ZTbENjWkVIeGhaR0FsdE5KYTh3R2M0enNMQ1R4MW9fR2I1T1NjX0p2bGNuY3FPNkVRN0hFSV9FM05tQXdOTTZpaXB0TUI1ems?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T15:39:04Z",
-   "media": 1,
-   "judul": {
-    "id": "BNPB: Banjir Melanda di 3 Provinsi Akibat Hujan Deras 24 Jam Terakhir",
-    "en": "BNPB: Banjir Melanda di 3 Provinsi Akibat Hujan Deras 24 Jam Terakhir"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Tribratanews",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWpwUXI1TnVsREl0eFdPamlVdzRmODBEa0tkSDVlWkpmZEtmRkRub2JWcHBWUnduR2gwZ2JSR25Jcm14ZV9KRHVHZjdwRTJpUy0wYlFyZnM1SXRkbjI1SllYYVpYUnRxT3BWdnVCUVhOYTcydHU3a2JDOFR1d0NDazc5a1RXZEJtMXBTQXZ5Y3RaSlNrcTVha29WTkNBbVhDTUVvdWVvd0xrNzVsOWc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T15:20:00Z",
-   "media": 1,
-   "judul": {
-    "id": "3 Rekomendasi Smartphone untuk Pengemudi Ojol, POCO M7 Baterai Jumbo",
-    "en": "3 Rekomendasi Smartphone untuk Pengemudi Ojol, POCO M7 Baterai Jumbo"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "GenPI.co",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3V3TmsyMmdDd214V0FNMHppUUk5TkQ1TWhTM01vZGVQOC0zbjJNTE9JbEVJTm8xdVRzdnRlQnFKd3dERUNtVEVlT1NqOS14YUl2eVFHNUMzTzlpb0MtMklIYmZVSTFCMXhDX3lnNXVyMGt6RTdrTjUySzlmLTFRbkNLczJKQW5oTmgtUVFBdXA2a2VHRTBibXNJb3ZYVjVSR0VEYtIBqgFBVV95cUxNX1RLT01xelUwZmhIWGxrb2dsTUlUNnVrWGdXaXRyUU9FMk9PSERQY0pRSnNTSlg1UEtUeHA0dnVOVThTMWxoek9qam9HTE4xQ2hYZ2MwS0FlVXM1Uzh4MEozb0VPSnN4NUE2Y3J3aUZycXl5blB0Y0pUUUpwUzFKWG1YTEFiUHBvSWd3aV9OZ1E5Zml6ejhJTklDSmptZnRkWHdTMEp5TldyQQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-25T15:13:16Z",
-   "media": 1,
-   "judul": {
-    "id": "Cegah Gangguan Kamtibmas pada Dini Hari, Tim Patroli Perintis Presisi Ditsamapta Polda Kalteng Sambangi Pengemudi Ojol dan Warga yang Berjaga",
-    "en": "Cegah Gangguan Kamtibmas pada Dini Hari, Tim Patroli Perintis Presisi Ditsamapta Polda Kalteng Sambangi Pengemudi Ojol dan Warga yang Berjaga"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Mitra TNI POLRI",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQzg1VHJsTVZFUkN0dWkzSFVzVTJ3QUFndVZTYlJyQ3NzUExVRVVUYnVQd3lQeXhJUUozWmptRnlVX3Y4VklVMmF4RW5EeEg3bUp5OEwyU1ZGWU1zaWtYMEVkRjJhZHpQaU0zVDZ3cURUU0VsRm12YV9KcmQ1d0lKejBqMkUtbGlJb0ZVN0lITmhxdHJ0YnJhbFQzd3FFb2lpRXd4aUVpdTZwRVJLOTdLVmUwRlN2RkhPQm95dk5fSVEzMk5SVDRxQnZ2b0NKMTZ5bk9DeDNiLTZuRm9JWmZpSU1VOFVfZm9ud0hTejVmTUV4QUM4aHhVVWxkVG9xUQ?oc=5"
    }
   }
  ]
