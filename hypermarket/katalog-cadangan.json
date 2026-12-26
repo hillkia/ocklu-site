@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25 07:21 WIB",
+ "diperbarui": "2026-12-27 06:45 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
  "jumlah": 125,
  "penawaran": [
@@ -1735,9 +1735,11 @@
    "mata_uang": "IDR",
    "wilayah": null,
    "penjual": "Plai Sport Club",
-   "url": "https://www.tokopedia.com/plai",
+   "url": "https://www.plaisportsclub.com/collections/all",
    "foto": null,
-   "kanal": null,
+   "kanal": [
+    "https://poszoe.ocklu.com/ocklu?dari=plai-apparel"
+   ],
    "pada": "2026-10-23T08:46:06.980792+07:00",
    "status": "aktif"
   },
@@ -1767,9 +1769,11 @@
    "mata_uang": "IDR",
    "wilayah": "Jabodetabek, Jawa Barat, Jawa Tengah, Jawa Timur Bali, Malay",
    "penjual": "Play Sport Club",
-   "url": "https://www.tokopedia.com/plai",
+   "url": "https://www.plaisportsclub.com/collections/all",
    "foto": null,
-   "kanal": null,
+   "kanal": [
+    "https://poszoe.ocklu.com/ocklu?dari=plai-baju"
+   ],
    "pada": "2026-10-18T15:43:33.265968+07:00",
    "status": "aktif"
   },
