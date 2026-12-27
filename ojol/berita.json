@@ -1,7 +1,126 @@
 {
- "w": "2026-12-27T01:33:40Z",
+ "w": "2026-12-27T02:02:25Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-27T01:11:25Z",
+   "media": 2,
+   "judul": {
+    "id": "5 Titik Antar-Jemput Ojol Saat Konser BTS di GBK Jakarta, Catat Lokasinya",
+    "en": "5 Titik Antar-Jemput Ojol Saat Konser BTS di GBK Jakarta, Catat Lokasinya"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribun Travel",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXZiZ2FZcnZGWWhRRTBXYk5CYzRpQmRUcVJCWC12M2NLUVQ5OUJyMVVieEpISGFsTEx4NlVoRk1XLWp4NHk3N295a0VFX2NGZ1hLLVdGYXlxTXZSaDJobnZqY2QtcXA3NHFzU2pNRV9ONU1NQ1FCRzEzNUxKa3dtb1VrUFJDVUJBLTdZTlBhWHhMUi1TanI1X1hhMnB6dDgzTWdLbzNNbkg1OW9ucFlNNGtDY04?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-27T01:48:32Z",
+   "media": 1,
+   "judul": {
+    "id": "Tolak Perubahan Status Ojol Jadi Karyawan, KBDOB Soroti Fleksibilitas Kerja",
+    "en": "Tolak Perubahan Status Ojol Jadi Karyawan, KBDOB Soroti Fleksibilitas Kerja"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Mu4.co.id",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaW0tMm9ScTBuWGRDY0NRQWg4b1JPSzdKNVhiUFk1di1LZFZiak9lTUs2MmFGTEVZU3FYR21hTzJrWk5oTXZIUTZzSWpaZWV3MU1wTkJiNTgyOVQ2TW5maGZGcGQ2c2pnWGlMWFFoTlJLXzdNRE5nSnZZOG1NX1I5ZUt3RXBNNWVMNTFKLWh2cXl2M190cktFbA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-27T01:38:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Nyamar Jadi Ojol, Terduga Pelaku Siram Air Keras Pengendara Sepeda Motor",
+    "en": "Nyamar Jadi Ojol, Terduga Pelaku Siram Air Keras Pengendara Sepeda Motor"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "indomedia.co",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWNUd2J1bzdLZnppUWZ5ZzNuRDg4U3RnVWtvRnJvcTAwdk5peVdDVS1OS3cyaFJLWWVSM0NSZWtkZUI5U3NyOWt0SFN0Zy16YzloOVN3bkl3V2hMNjFnY0dPV01wdjBvVHZIVnpzd3R3SlBqT09EZmpaYnBLaEREWA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T14:52:29Z",
+   "media": 3,
+   "judul": {
+    "id": "PLN Operasikan Transmisi Palu 3-Tambu, Hemat Konsumsi BBM Rp8,3 M per Tahun",
+    "en": "PLN Operasikan Transmisi Palu 3-Tambu, Hemat Konsumsi BBM Rp8,3 M per Tahun"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkVE1VTy1jakJJY3VyYjJTQW9WN25hZlI2YVZIbFFfYXVRR0Yxdkx2VTVCMmYtUXh5dFY1NjN3blBJM1RIbEZUT3RsRmpkbnpNamR6Y3F1bWZBZkhVOXZNQ2EwWDViZW1aaGRlMg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T23:11:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Konser BTS World Tour 'ARIRANG' Berkah bagi Pengemudi Ojek Online",
+    "en": "Konser BTS World Tour 'ARIRANG' Berkah bagi Pengemudi Ojek Online"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Media Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUhJNHlLR1VLN1dHUlgtRThiTm9IQ1dSM19rZFJINUtmTnVoenNFeUtmUlcwd3VpZ3UyZzRna3doU3AyYm8xSmpKNTlYWkpkVDJIQzBKVE1DTHJwd3g0My05NmpfbFFjczR0dF9PQU8tdEhsLUE0c3ZNU0ZwSUJ4dTRMUFYtclRub0VFUTQ4S1hmcExmci1TR2x3RmR3NjBhNW1MSVZrMG5YRUhZbGc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T21:40:45Z",
+   "media": 1,
+   "judul": {
+    "id": "Tiga Pekan Banjir Landa Pelalawan, BPBD Perkuat Upaya Penanganan",
+    "en": "Tiga Pekan Banjir Landa Pelalawan, BPBD Perkuat Upaya Penanganan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Cakrawala",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSk5UQ1YwMkJSX0YzVUVkbUEyVU50a0JickN1RWlwWGM3bTZWZ3hwX0VDOHZJWnFGWFdEVUJQWU5FanE3ckkta0w5a2tJQm14aDk3dUE2UVFTRlhTei1HMVAySGlHd2FLR2V2OXVBakFyREo4MlM0V2ZhTHdwUEdDaE40QVJDemdTQVhlTkhqT1VGamxHVi1zaU9HblJ4TjNaNlR4Z1dZQTg4bV84T0JXStIBtgFBVV95cUxOVzRERXBlX25FWDB1Z1MzcEpkQ1dNQi1hVlJkZUxQdnpuYl8zQ3BmVkdvdncwN0tYRWFfaUwwRXVGX2VTSllBYUo4eHdxXzdKbDNPMWlVVFdGRDFPc0JLUENVZE5ubldNMnVPZUxBZXlsdmcyRzVFZExWNzh5U3pEVXdSVzk3czlNMHR5cDVxSkNNYlNqTXczcHNDUDB6MTZJdTQyRWZjams0VU53eFBiSlRjYzUydw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T04:01:45Z",
+   "media": 5,
+   "judul": {
+    "id": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026",
+    "en": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "porostimur.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUy1BaUFCbEZLX20wWmNFSzR6N2ZzT0RxNTJHV19SbDVySE1WeWpVZDdUZUJ5MWFvS1RNcGNCdXBxZzRROGxPbW4yZThQVWpjeldHUEM0WWZna240SU83Sm9YZWdYdjVpMy1Wb2xXTkZIb25ralNxOUtXRjRfV1cwTkNkaGdqVGxhNHN2Vlh5ZC1TZnMzMTlSSg?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-25T22:50:49Z",
@@ -21,19 +140,36 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-26T04:01:45Z",
-   "media": 4,
+   "waktu": "2026-12-26T12:14:00Z",
+   "media": 2,
    "judul": {
-    "id": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026",
-    "en": "Bahlil Pastikan Harga BBM LPG dan Tarif Listrik Tidak Naik Saat Nataru 2026"
+    "id": "Kembangkan Ekosistem Ojol Motor Listrik, TransGo Siapkan Infrastruktur",
+    "en": "Kembangkan Ekosistem Ojol Motor Listrik, TransGo Siapkan Infrastruktur"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "porostimur.com",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUy1BaUFCbEZLX20wWmNFSzR6N2ZzT0RxNTJHV19SbDVySE1WeWpVZDdUZUJ5MWFvS1RNcGNCdXBxZzRROGxPbW4yZThQVWpjeldHUEM0WWZna240SU83Sm9YZWdYdjVpMy1Wb2xXTkZIb25ralNxOUtXRjRfV1cwTkNkaGdqVGxhNHN2Vlh5ZC1TZnMzMTlSSg?oc=5"
+    "nama": "BeritaSatu.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2UwSFdoUVBGRWJrVTdkelMtRG1PYTlLRVplTjFMRTF6MEVQRjl0UTVBZmVFeXQ0M0E2eDlDSkFVNHNfUGsyYV9Za2sxbU5jRm5rRVVvdUs0ZFp1ejVhU0tSMDVvN0tUQXNWVUV5b0JJOUlaWDdSVVNvNXVFOXpxcW1fYXVvOUlPVXphNF91ZWlxSkpzcnFrUnFWNk1wN2hhT2pnRkU5Q1dUOWkxVGU1WjdJSQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T12:13:31Z",
+   "media": 2,
+   "judul": {
+    "id": "Menyamar Jadi Ojol, Pria di Tanggerang Siram Air Keras Mantan Pacar hingga Tewas",
+    "en": "Menyamar Jadi Ojol, Pria di Tanggerang Siram Air Keras Mantan Pacar hingga Tewas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kilat",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFTMUxnR1ZkNWtOOEpIZUdWU2E1Z1A0TFJYdFg4cFJfX1RUUHhjVVgtNkNFVTV5M2xxdjNJeDUtUG0xVzlJUHp1bTd5ZEtXVk1KMVFIODdlRWJxQ1ZiQUZ3YUtGSHBid2J3Y0REd0VWZ3d1QUw2eUJDWkZqUXhmcTRVY2RMUE9CckhYcXFDYXJla3FaOGh6WGNTVE5feENQSklRaUxFZ3hSOHV5N2M4ZEJib2wtS2NVN0hOd1dzaWlXMTRveWJEbtIBzgFBVV95cUxNTG40QXg4WVo3ZDM3aHNrX1k0RU9SRmRhYk1kdk5fXzFIRzd2enN4T3dSS1F3Nm1XRHMwQ2UyUFhBSHJqZmdTTmdwaDRGMTBrRUZlbGFuem1ielM4Z0dXOTNzMlQ1bl9KUkFwTUhURGhzTU9zSEQ2OXlCWlNVYWZ0QktlWXB5WW9Uc3BfdU9yUGVsdmpOdUFnWjhySHRPM0lvaEpUcjk0TlN3eEFUWC1UNTZoTnFDMzVmNHFtaHB1R1p5V2pyVHR5N1VoUzhLZw?oc=5"
    }
   },
   {
@@ -55,53 +191,172 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-26T10:38:59Z",
+   "waktu": "2026-12-26T16:15:48Z",
    "media": 1,
    "judul": {
-    "id": "Viral Pria Diduga WNI Patok Tarif Cium Hajar Aswad, Wamenhaj Minta Aparat Saudi Bertindak Tegas",
-    "en": "Viral Pria Diduga WNI Patok Tarif Cium Hajar Aswad, Wamenhaj Minta Aparat Saudi Bertindak Tegas"
+    "id": "Kapolda Metro Beri Bantuan ke Driver Ojol Penyandang Disabilitas di Depok",
+    "en": "Kapolda Metro Beri Bantuan ke Driver Ojol Penyandang Disabilitas di Depok"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Radar Kediri",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTjVhWkgxa3dreENrQWZNMXFSWXU4WV9Kdko1WHB4d1JRSTdBTlhjcDZjNWlvenpJem4xNm4xdGRVZFU3UzVwNmlxNExnbFdOdVNGbW5XZ1kyQlc4UjVfaVdUSjFLZW1vZmFUelFpdGtFaThQcnFLenlLbXB1REMtWTVOaVlLMmJ1TXI2WnJycFl0a1Y5bkJDa19Zc3EweHBEYzlFeEZYQkU1WjlvVUFiRkIwX0ZjUFdXaDkzUUVTcXVrWDNWX3pWa2dKTkE5eHBza0VOYmttaXpIbnJNN09iaWFldUdzaGvSAewBQVVfeXFMTVA1N196YnducHNnaVZaTHUzZDRKMkF0NUp0Yk5zSjhXTXVYR25ZemFCR1hYT081NW0tV3Q5VWU4eFpZSmp0ZnczWnh0ZkJobE43czR5M1VCdUhvMTd6YmJSOHN1VUxQUGcxeTVPVWg0Mm81M19tOFlZX0xBcGFEc0xKbnR6YmZGV2lnSEZrRjNRV2RvWXZ0djRtQ1ZnaVVlMENNeHNQX3lyY2s4Q1pjLUVZZW01Y2tuR2lzR1E5cjQtcmlLZzJxbHFMN0JqdE1UdkhiOS1RODBwaHRkMjRUMUJNZ2VRNTdOUlhRRDA?oc=5"
+    "nama": "detikNews",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa004QXo5eFdHakRDYzRtY2NQbkxmZTA2NHZGbFJxNnhwMWx1S0JYU0MtM2pBdE11X1hFR0lHcS1EU04xZkw2VllEV1ZQbEdLVXZnRjFTRFZISUk2dWFDb0pPZlpBbWxvV194dzl6ckNIU20xWEhCREF0eFhWZ0djYWtKTGwxbDBUcWN0aTJ6UmhZNERuTmZzLTFPTnIyeWY1T3AzZWctZVhxWTd5YVFfSmQyY9IBuAFBVV95cUxPOW52bzlITnhwTkdUQ0gxem12aENfbXZ0V2NfNjNRREh0ZlVINWZyN2p4eWVndnlQcW9HZmxUWjlVbjJ5Z1BxeG1FUXh2bUllbjJWeXJGTmJHSmtOVFJab2VOU3JLZjNJTkNrUmI5Yl93RlBJeFFJbWxnVExwY1kySG5wUnV0bWM3dEp4VnBERXNIb2dfMUR4QVQxSVJ2cnM4SlRfcm52X1Q0MmZRQzRyRElvQ0RYUjZH?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-26T03:50:34Z",
-   "media": 2,
+   "waktu": "2026-12-26T15:50:58Z",
+   "media": 1,
    "judul": {
-    "id": "Driver Minta Pemerintah Tak Ubah Status Ojol Jadi Pekerja, Dorong Skema UMKM",
-    "en": "Driver Minta Pemerintah Tak Ubah Status Ojol Jadi Pekerja, Dorong Skema UMKM"
+    "id": "Konser BTS Bawa Berkah bagi Pedagang Merchandise dan Ojol",
+    "en": "Konser BTS Bawa Berkah bagi Pedagang Merchandise dan Ojol"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "IDN Times",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSV9Jc0ZnbGhxX1Y3Y2JVNWZabmdUUkNEeG1EVEZkeWs3dEk4ek9aOUxPRDY2OUdIb3dPa3E1LU1ubjNvWmZDbnBsSE9KbFhKQTRUTVZCLTFIQm9CS1dCZERWYWV5ZU54eTIwR0xqV2VOY29TanhmMU0tcFkteFp4NlE3ODB0WHA2MzZSTVBycVpuTFZseHZ3Q3liMFJxYVRDMmRfQ2E5bC1UUkJvaUQ1eWR3S1VXRDdjWlNqanFFb0Y0T3JuRWfSAcsBQVVfeXFMUHV4TmJMXzh1MzVwRXNCTHVxVUVFRlBTcmF1bXNTbGdUUURMamIwTkVMdkFTdUctU1JIWk9OejBoaERQaXE0dlQyTGxkblpzSnpjWldmX1pEc1lfeHhxYUJzWENEOGRrQVN1Q0llSjB3dUl5S3dockRJU1pIdzRxVVluQ2VLdDZucjNZdEFrQ0E4bWF2RGVDR25GQ180aDVWZ0p5TFBwbWhuajVyUUI3cUZwdGtKSGlPUElTam94QU5DNjUwc0tsYV9aRUE?oc=5"
+    "nama": "MetroTVNews.com",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2F5Z2xWUW13d21TZUxOWG1oVjBOSVM2VkJSaDQ1WFZKeHZhNHBEcHJwZWN3eEVnRHNNTXNZeFpNOGltWGgzVlNHNkE4RnNjX1F1ajFqcU5jZFdhQ1lTTEg4dmZGazhXQ3k2aTRna19OMEgtWjdCQmhiYVNjM0c3Y3hnZnpOd0NEd0Z2WXZfT2c1OUJkWWYzM3JzV0NKWFZY?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-26T03:00:35Z",
-   "media": 2,
+   "waktu": "2026-12-26T15:42:24Z",
+   "media": 1,
    "judul": {
-    "id": "Mau ke Konser BTS? Cek Lokasi Parkir, Titik Ojol, dan Rekayasa Lalu Lintas",
-    "en": "Mau ke Konser BTS? Cek Lokasi Parkir, Titik Ojol, dan Rekayasa Lalu Lintas"
+    "id": "Kapolda Metro Jaya Buktikan Janji Bantu Pengemudi Ojol Disabilitas yang Sedang Hamil",
+    "en": "Kapolda Metro Jaya Buktikan Janji Bantu Pengemudi Ojol Disabilitas yang Sedang Hamil"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Penasultra",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWtBMlJFSzRXMVQ2RXpBMjJ3eVZvc2FsZG1XaGFWekZZY295dl9rdTVxZ1EtQ3RtWlFmMmJ2T3lhZGFfUHRfUG9oU0wya1BQT3hTYWhtZGlTYW1sQ1ZEV1ZfRXAyaU04YTZIVEQ0cnJIRjMwQjZJZ2lWSWR3Ynlqbk9tQkpoeWlqQWs4?oc=5"
+    "nama": "tribrata tv",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNODNxVmJCYzN4dTU3YU4zNXpaNW9kVXJVU1dCcldaSzE1dm42MVpZdmpRZGZSSHVWeGVCeWk5RGMyT0t4aGQ1RXdkaFBjaEt4c2tDbDBUYURuT3JTXy1xdWo0SGh5dE1BbHFmLU9IZGZJSjBBbHdkR1NiQ0xfeEJ6Sk9SVWJCaGNQVkh1SU41LTFfZjFLb0RmYWpZWUNuWmFnVFJpdXRIVWRWUFlqWnZpUkttX1FFS1hkM0RULWt1bWN5X0Z1?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T15:20:00Z",
+   "media": 1,
+   "judul": {
+    "id": "3 Rekomendasi HP untuk Pengemudi Ojol, Realme C75x Tahan Benturan",
+    "en": "3 Rekomendasi HP untuk Pengemudi Ojol, Realme C75x Tahan Benturan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "GenPI.co",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXFJak5xM05qRVZPY0luLURCdkV6YzlyUGtXZkF4OFVJWV81anJ5UUlsQzlZcVIzWHlvWWJpczN0elhyMzJGVWRERjcwWW5qQVJzMEVZajA5cFlFQnp3WkwybzhFT1o2Tkc3OU5oQUJpeUFDMlk4UnZmaFRqVFZZeWF0TExpWFJjbDQ0T3RKU01aTF9UM1hrN3ctTHRNcm5O0gGmAUFVX3lxTE5teGllUVBvUHVUSUp1b253dHFKTkVYTVE1LVJ2Sl9uQlBqeHNyRFVkeFlqX2YyMEJDZUI4djdGXzFzeko3VUJkMDM2XzdCS09hZnBSakFPaE0xQUFPcU1lMG9LZ0tjSVNtWnlrcFJaLXRvVzQ3MU5kWHRfSV9qWG9kbzBlTDkxUEtHaExuT3VVZmNaV29RSk8yQkNQZG5LR0kyMFVVTlE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T14:33:25Z",
+   "media": 1,
+   "judul": {
+    "id": "Presiden Prabowo Sebut Pemerintah Akan Inventaris Seluruh Kerusakan Akibat Banjir-Longsor di Sumatera",
+    "en": "Presiden Prabowo Sebut Pemerintah Akan Inventaris Seluruh Kerusakan Akibat Banjir-Longsor di Sumatera"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTHFVVXpJN1F1Mm1rSDdGNEV4V0xtYklGVXNnNmI5cUhidjkyX1JwYjlWUHc3ZExvVjh1RDZSM3pyd0pQNHFGd2YtWFVYTzFyRFl6UHFPM09wTk5maEVpOGNrczdvZjFRdkIzcDgtS2NhamFCX3VRYTB3WjdZUG5YMHlpRmlsRXpWU0t0aWE5S2k0NUZqNWQ2bjZaeGhGS1VrUVhQYklWUjE0VDNGX3Z6U0NZMm1GdXkyUHpOWnAzbFF2cGRxOWZhX3lKUG96WUFrS1B2bWtwRnRmZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T14:00:46Z",
+   "media": 1,
+   "judul": {
+    "id": "Foto : Skenario Adik di Banyumas Siram Air Keras Iparnya: Pakai Jaket Ojol, Rambut Palsu, hingga Bakar Bukti",
+    "en": "Foto : Skenario Adik di Banyumas Siram Air Keras Iparnya: Pakai Jaket Ojol, Rambut Palsu, hingga Bakar Bukti"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSDlheUl4dGxUdTlIVzJ6NGdKa21CVVlaMm41WmZLTllDejllUnpyanM0M19HaHpGaFFWa2k0MXlna1hHVk16S3hpcmpQN3E1dFhmOGpiYWFPbXNtbk92N0VMbmxLZExBUkxZTDlma2NQOVF5NXlCTDRYRUpLallrVU50YnBnc1JnYUUxMXdYR291Mk5mZXIxVkVjZHpLTUZpRGtlOXJXRHJCWldNc1VHT0hNYmFtbzVSZTR4ZFpzZDBkUTJoLXVLLQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T14:00:05Z",
+   "media": 1,
+   "judul": {
+    "id": "Kisah Guru Honorer Jombang, Gaji Rp150 Ribu tetapi Penghasilan Ojol Tembus Rp1,5 Juta",
+    "en": "Kisah Guru Honorer Jombang, Gaji Rp150 Ribu tetapi Penghasilan Ojol Tembus Rp1,5 Juta"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Surya.co.id",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSWttdGRpcE5fSEhuNkoxZnFCek5WaFJDa1Zjc2xJUHc4cUhKTldiYlFoeVFIQjZqZzJIcDhFc0hfM3RIZkxCaDFBWnQ0aE14NHdNUEFxWlo3VkVxRGtmM0ZmcERqNmNad1NSLUFMVDFOTVIwSUJ4cGxqM2VYZG15TnlqeUJMRmtlM3NIVjN2Y3VCNzI3NDhKUzFhdHAwQXIxTFRQSThiZUpDZloyQ1dYcWNGM0xNUHV4Q1BTNGRTVkkwTjZBMnhJYTdjenVNTHc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T13:10:57Z",
+   "media": 1,
+   "judul": {
+    "id": "Pasokan BBM dan Listrik Sumbar Aman",
+    "en": "Pasokan BBM dan Listrik Sumbar Aman"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Khazminang.id",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BMEJZWURJZ3pRdmRFTHM1NGt1a3h6YVo0V0FQSlVyX0dBOFNQY3piSDZUUjJHMzQwOENTMUoxNWp3NkNwYzEwYjRqcWRIclNBY2VlV1V5eE9naGs5Sy1CUGd6c3A4WTlyQXc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T13:09:36Z",
+   "media": 1,
+   "judul": {
+    "id": "Harga Pertalite Diwacanakan Naik, Pengeluaran Ojol Bisa Bertambah Rp260 Ribu per Bulan",
+    "en": "Harga Pertalite Diwacanakan Naik, Pengeluaran Ojol Bisa Bertambah Rp260 Ribu per Bulan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "NU Online Jakarta",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOS1fNy1UMG1IZXdKREhaVm83dU9nc2ZGZHBUTnJqbHN1dUZ2NEF3bUdhZUt0WXdqTkZaejZkcWxJYW9oU1FoRHVQYVRNSDlpMGR3TEhmZ0wtMDY2OHFwMW15OTBPenNxUzNWYWdJanRZQ1BzelBpc2NsSGllTF9BbmdZeTNUcENHa3U1el9kQ1hCNHZGa1k0WjBxZmFiSk5CQjNxNFI4Y1RLUFZNVWF0WU02Uy14UFg2bHFIZ1pqQ01sRTTSAcgBQVVfeXFMT0dYdXUtSF9iT21pdndZbkJ6ZFEwSVMwSDFySnozUGVuRi03czZ3a0ZKT0htN1NJZlRxb3B5ZG1WUEhZb0NRVjBXeklrbTVtdkpyVDZFSzVkNFV4OS12bnVvaXJvVG04b1pIS3dvd3NNSGMzM2xnWnhBTmJaQ0Utb2dFVm5Fdnl5ejJXV3Q3bUNfUXNVeEp5VWl0TDQyTFBldTNicnNrV3BJNW92WERaUjdIem9hS25PcVE4QjFiWGhLS29CdkFoN3c?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-26T13:04:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Orang Nikmati Liburan, Zul Justru Gas Ojol hingga Pagi",
+    "en": "Orang Nikmati Liburan, Zul Justru Gas Ojol hingga Pagi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "RRI.co.id",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUW1SQ1I2WGhENmZMOTNNaC02Mkx4SXBHV3V4dWNtVG9xbC1lbldPOHljcE1pel94X09MNWVrUXk2REQ2ckNlWV9YbTlrN3VqaHpUQlBPM2c5VkIzU0duelhjYndEZjI3c0VvbWFXQm5UNWtvZGNGYTk0VjFOMWdQaXYtX0RHTDdGRDZNdXA3dDc4VjZ3M1pfVlNmUQ?oc=5"
    }
   }
  ]
