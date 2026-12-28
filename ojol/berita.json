@@ -1,5 +1,5 @@
 {
- "w": "2026-12-28T02:29:34Z",
+ "w": "2026-12-28T03:28:04Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -38,6 +38,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-28T02:30:59Z",
+   "media": 1,
+   "judul": {
+    "id": "APKLI Merah Putih: Jangan Hisap Hak Ojol, 5 Juta Pengemudi Jadi Tulang Punggung Ekonomi Rakyat",
+    "en": "APKLI Merah Putih: Jangan Hisap Hak Ojol, 5 Juta Pengemudi Jadi Tulang Punggung Ekonomi Rakyat"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "zonasatunews.com",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hcE1lVHFrd3dLUjBnbVM3OGpVRllQbUJjVVVBcmE2cjVGTHpySmNPbjdsX1lxNVpzT0VnUE9ZdlJaRmpFZDhnMkszZ1lPLUU?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-27T19:16:00Z",
    "media": 2,
    "judul": {
@@ -55,7 +72,7 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-28T00:55:00Z",
+   "waktu": "2026-12-28T01:07:19Z",
    "media": 1,
    "judul": {
     "id": "Di Tengah Euforia Konser BTS, Pedagang Pernak-pernik hingga Ojol Ikut Mendulang Rupiah",
@@ -67,7 +84,7 @@
    },
    "sumber": {
     "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkd1TVhaUzMxdmtBOUd6dmhBUFVEcWtDQWlQb01QWnMwdnRxcHF1V09ORVo2TENXZmtOSDRzMHR4MnIteTRaTXJjUDF0NnEyRjFTbWNrUWZhT0hzZHpDM3BqanpSNDJJYzZLTDkwS1YtdGRoZGxmbW40UW5jLVJmcHJtcER5bFFkOUNrUUp1TTludnY3X3dKZjNKSnhzeXMzOW00MDhOYlM2Zm83b3NLNmg2bHU1dE5JTXR1bFdRRExPUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPREI1SGM3ZHpiQzNVdE9FUjVHdWZZaXFrSUdiZlVNYklUeHMwWlVReVFSU1dGaWNVS2xBTThLb0RQTDNtM3JwRFY0RzVCU2Zfdmw2Y01DQzdSc2NhbFJJWGxrQ2VueXJHTGNXZGtuZmNTa0p3aTFjNy1PQS0tMEpWWjZxVGdEM2VwcVluRkktZXM2REJfUndzSE9IeHZ6ZnJaMTJXN3hCNmctZE5JSnEyS0o0dkkyemhPR3g3MnZ1ekE3TnhSN3h2ajFkdTA?oc=5"
    }
   },
   {
@@ -340,108 +357,6 @@
    "sumber": {
     "nama": "RRI.co.id",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3lDeVJyQXlOd2xoeG1ZdERndUg5MmFCRXVvRFFadVhPNXNjWGxpSlNNYUxSSkVoaFJhX3Eta3pvUHdmT29QZXNHd05fQU40WkoxSUpRUlpzM3FPbTd5U0lGbVptdkhudXEwbGpZMWlqTnF3NGR3TDlFMFF0Wi1mR1YtZmFwdU1LaUFPLWtSdVpjbVdKMS1EamhWaw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T15:03:52Z",
-   "media": 1,
-   "judul": {
-    "id": "Ojol Erlan Cari Pesanan di GBK Saat Konser BTS Jakarta",
-    "en": "Ojol Erlan Cari Pesanan di GBK Saat Konser BTS Jakarta"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Limapagi",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CUzItc1h2NGFYRV9BbHlIYk41VE16cWNHc09mdDNyZnpHckl0RzM4RkMwai1VSHBxRnVRejFGYWM2TTJ1NURYVXV2TXlFal9mZFd3Um5zd2N4WkRoQWJMaFFNSHY1U005?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T15:00:01Z",
-   "media": 1,
-   "judul": {
-    "id": "Banjir di Pontianak dan Kubu Raya, Pengemudi Ojol Keluhkan Pendapatan Menurun",
-    "en": "Banjir di Pontianak dan Kubu Raya, Pengemudi Ojol Keluhkan Pendapatan Menurun"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Tribunpontianak.co.id",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObEtBZ3c0bk1VNE5taUNGOG9XcmpObVlLS3F2aVVMSHhVbkJVVVRJSWYxeHlURGlTUDhSNTNsVWl1N3JNWHJVaTRuVHRGSWlDOERmdmR1V19VMjh3c1lPZ09KdER0OUR5bnV3Z3pwU21vMDBkTmlmSlNxTDFpajFHWWllVFlaWTBHZWxmby1pUEk0ZmE4SXdGdVFiVmw5dWtyQl9laUNwYThmN0JxUTZuVjNPVU1ZcmRoWFhRcExISFFrZS1Obkpn?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T14:36:32Z",
-   "media": 1,
-   "judul": {
-    "id": "Konser BTS jadi Berkah untuk Ojol, Sekali Antar Rp70 Ribu",
-    "en": "Konser BTS jadi Berkah untuk Ojol, Sekali Antar Rp70 Ribu"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Medcom.id",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNS1diekxFRVVJcUstd3g4VWFjeGRWa0dyVWdpZWQwcm1felJlb1pqZW40d2VjUWlkSlFyX2tMZnJwcVhMUmc5WS13bl9BTnJXSDFZN1VEb1dUdzdpTjJYbTRLUE9mbEhGVURRZk9QNzlUY1ltUzNUbzZ3dkYzX2ZoVWU0YU1vSV91Ylg0azJBVHdSVnVzTmxHUlpDTEp0dkttSzRNSWNITVdIcFpyaThHbXVObi1MQi1nZ2FHMUJRaVZmcXAyVFZrNlZPM0QxT2V2TThQdTgyeUZZdzhpc2FTWWFpY0RrUllkamJwWWdsY0VqNVR0N09IRGZzX1NwMVFUejNR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T08:32:55Z",
-   "media": 2,
-   "judul": {
-    "id": "BPH Migas Pastikan Stok BBM dan Energi Listrik Jateng Cukup Selama Nataru",
-    "en": "BPH Migas Pastikan Stok BBM dan Energi Listrik Jateng Cukup Selama Nataru"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "gadget.qoo10.co.id",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlBUeS1pZEpWMXZBSTZWN2RZYlRjbXI0bHJnMmdIc3RtWHN3QVh3aW1YOF80OHZmNGFLSVRIaWpyUDEyQzNUZWpCVU14TzNaMW5KcVd5a0pDbE01N05JblRLdmNhTTA4NWtfaDllYWJUakoxWG1pNTdSckgxNHpjVU5TSkl1bi1VZUxaTXdaRUJXcWpoalE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T14:33:34Z",
-   "media": 1,
-   "judul": {
-    "id": "Jelang Bubaran Konser BTS Hari Kedua, Ojol Berebut Penumpang di Kawasan GBK",
-    "en": "Jelang Bubaran Konser BTS Hari Kedua, Ojol Berebut Penumpang di Kawasan GBK"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWlNEQnpCVGtUa1NYOXRVdTVHck1JVUpIalVKcTcyN190UjdmN2RSTGhkcnpMNldnV1VpY2dpRFYyVENfWk5nM2hWN2V2MVItTTlvWktEV3pGRHBkNmpORWp2M2tMelBOU1BuN0hSemlUNUlIVlM0X1BfYzJqWGhHUW5pQVJqUzNCb3ZMNjBSOTJiTnRTSENSb2kxd1JsZW5INE1QaHVDM08tWGxxY3NkSUZZVVRoWHo3SEctalExQVJDckdBbERpSnBVYTdERlk?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T14:05:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Tarif Transjabodetabek Naik Jadi Rp 10.000, Pemprov DKI Ungkap Biaya Riil per Penumpang",
-    "en": "Tarif Transjabodetabek Naik Jadi Rp 10.000, Pemprov DKI Ungkap Biaya Riil per Penumpang"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSjZpZ2Yxa25JbHdZeEhvSlUzajJpWlMxUE5KZVhYUkM0eVl4RS1YdTR6RU5zSjNTaXpTU0NqMlJtdlp6azRKcW1XSkVnQ0l2RWc1cXV5dzNvdlpBWTV4WWNxc083YTZlbTZQbVZDcUhFNkRrTGFHMUZiUFJfVmZObUFqTjA3bXczSHdCX25TOUMtejBNVVQzNjRPT2xGRF9Sd3VVeEZLVzgzUmlDOVV5NjZKS3d2VlVDTmZQUU9vdUZ0OFhqbmc?oc=5"
    }
   }
  ]
