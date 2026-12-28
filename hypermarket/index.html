@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; form-action https://api.ocklu.com https://www.paypal.com https://tertau.ocklu.com; base-uri 'none'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; form-action https://api.ocklu.com https://www.paypal.com https://tertau.ocklu.com; base-uri 'none'; connect-src https://api.ocklu.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>OCKLU Hyper Market: alat jualan UMKM, harga jelas</title>
 <meta name="description" content="Video jualan, rapiin data pelanggan, jaga web toko, template untung bersih Shopee. Harga dalam rupiah, bayar lewat PayPal atau USDC. Dibikin OCKLU, Indonesia.">
@@ -126,6 +126,48 @@ footer a{color:var(--redup)}
     <h1><span data-en="Selling tools for small businesses. Clear prices, buy in one tap.">Alat jualan buat UMKM. Harga jelas, langsung beli.</span></h1>
     <p><span data-en="Made and run by OCKLU in Indonesia. Pay safely with PayPal or USDC.">Dibikin dan dijalanin OCKLU di Indonesia. Bayar aman lewat PayPal atau USDC.</span></p>
   </div>
+  <!-- 37: kotak cari + topik yang lagi dicari. Server mati atau belum ada data = bagian ini diem, halaman tetap kayak biasa. -->
+<style>
+.c37{margin:14px 0 4px;max-width:640px}.c37 form{display:flex;gap:8px}.c37 input{flex:1;min-width:0;background:rgba(241,228,200,.06);border:1px solid var(--garis);border-radius:12px;color:var(--krem);font:16px/1.3 Inter,system-ui,sans-serif;padding:12px 14px}
+.c37 input::placeholder{color:var(--redup)}.c37 :focus-visible{outline:2px solid var(--emas);outline-offset:2px}.c37 form button{background:var(--oren);color:#160a04;border:0;border-radius:12px;font:700 15px Inter,sans-serif;padding:0 18px;min-height:46px;cursor:pointer}
+.c37 .topik{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center;font-size:13px;color:var(--redup)}.c37 .topik button{background:none;border:1px solid var(--garis);border-radius:99px;color:var(--krem);font:600 13px Inter,sans-serif;padding:8px 13px;cursor:pointer}
+.c37 .isi37{margin-top:12px}.c37 .isi37 p{color:var(--redup);font-size:14px}.c37 .b37{display:flex;gap:12px;justify-content:space-between;align-items:center;border-top:1px solid var(--garis);padding:11px 0}
+.c37 .b37 b{display:block;font-size:15px;overflow-wrap:anywhere}.c37 .b37 small{color:var(--redup)}.c37 .b37 a{flex:none;border:1px solid var(--garis);border-radius:10px;padding:9px 14px;font-weight:600;font-size:14px;text-decoration:none}
+</style>
+<div class="c37" id="cari37"><form role="search"><input type="search" maxlength="60" autocomplete="off"><button type="submit"></button></form><div class="topik" hidden></div><div class="isi37" aria-live="polite"></div></div>
+<script>
+(function(){
+  var API="https://api.ocklu.com/functions/v1/hypermarket",K=document.getElementById("cari37"),F=K.querySelector("form"),I=K.querySelector("input"),B=K.querySelector("form button"),T=K.querySelector(".topik"),H=K.querySelector(".isi37");
+  var aman=/^https:\/\/([a-z0-9-]+\.)*(ocklu\.com|tokopedia\.com|shopee\.co\.id|shp\.ee|youtube\.com|youtu\.be|instagram\.com|tiktok\.com|gumroad\.com)(\/|$)/i,topik=[],akhir=null,ke=0;
+  var en=function(){return document.documentElement.lang==="en"},k=function(a,b){return en()?b:a};
+  function el(n,t){var x=document.createElement(n);if(t!=null)x.textContent=t;return x}
+  function harga(b){if(b.harga==null)return "";var n=Number(b.harga);if(!isFinite(n)||n<=0)return "";return b.mata_uang==="IDR"?"Rp"+n.toLocaleString("id-ID"):(b.mata_uang||"")+" "+n.toLocaleString("en-US")}
+  function gambar(){
+    I.placeholder=k("Lagi cari apa? Contoh: jas hujan","What are you looking for? E.g. raincoat");I.setAttribute("aria-label",k("Cari di Hyper Market","Search Hyper Market"));B.textContent=k("Cari","Search");
+    T.textContent="";T.hidden=!topik.length;if(topik.length)T.appendChild(el("span",k("Lagi dicari:","People are looking for:")));
+    topik.forEach(function(t){var x=el("button",k(t.id,t.en));x.type="button";x.onclick=function(){I.value=k(t.id,t.en);cari()};T.appendChild(x)});
+    H.textContent="";if(!akhir)return;
+    if(akhir==="tunggu"){H.appendChild(el("p",k("Nyari dulu...","Searching...")));return}
+    if(akhir==="gagal"){H.appendChild(el("p",k("Pencarian lagi gak nyambung. Coba lagi sebentar, atau pilih dari daftar di bawah.","Search is not responding. Try again in a moment, or pick from the list below.")));return}
+    if(!akhir.barang.length){H.appendChild(el("p",k("Belum ada yang cocok. Kata ini kecatat, dan kalau banyak yang nyari bakal dicariin.","Nothing matches yet. We note what people search for and source what many ask for.")));return}
+    akhir.barang.slice(0,6).forEach(function(b){var d=el("div");d.className="b37";var s=el("div");s.appendChild(el("b",b.judul));
+      var kt=[harga(b),b.sponsor?k("Iklan klien","Sponsored"):""].filter(Boolean).join(" · ");if(kt)s.appendChild(el("small",kt));d.appendChild(s);
+      if(b.url&&aman.test(b.url)){var a=el("a",k("Buka","Open"));a.href=b.url;a.rel="noopener"+(b.sponsor?" sponsored":"");a.target="_top";a.onclick=function(){try{navigator.sendBeacon(API+"?r=cari_pilih",JSON.stringify({id:"hm-"+b.id}))}catch(e){}};d.appendChild(a)}
+      H.appendChild(d)});
+  }
+  function cari(){var q=I.value.trim();if(q.length<2)return;var n=++ke;akhir="tunggu";gambar();
+    var c=new AbortController(),w=setTimeout(function(){c.abort()},12000);
+    fetch(API+"?r=cari&dari=web&q="+encodeURIComponent(q.slice(0,60)),{signal:c.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(n!==ke)return;akhir={barang:Array.isArray(d.barang)?d.barang:[]};gambar()}).catch(function(){if(n!==ke)return;akhir="gagal";gambar()}).then(function(){clearTimeout(w)})}
+  F.addEventListener("submit",function(e){e.preventDefault();cari()});
+  new MutationObserver(gambar).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});gambar();
+  function urutkan(){ // kartu dan daftar layanan yang topiknya lagi dicari maju ke depan, sisanya tetap
+    var r=topik.map(function(t){return t.layanan}).filter(Boolean);if(!r.length)return;
+    [["#unggulan",".kartu"],["#bisnis ul",".lay"]].forEach(function(p){var W=document.querySelector(p[0]);if(!W)return;var L=[].filter.call(W.children,function(x){return x.matches(p[1])});
+      var nilai=function(x){var u=[].map.call(x.querySelectorAll("a[href]"),function(a){return a.hostname.split(".")[0]}),i=-1;r.forEach(function(s,j){if(i<0&&u.indexOf(s)>-1)i=j});return i<0?99:i};
+      L.map(function(x,i){return[nilai(x),i,x]}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1]}).reverse().forEach(function(o){W.insertBefore(o[2],W.firstChild)})})}
+  fetch(API+"?r=lagi_dicari").then(function(r){return r.ok?r.json():{}}).then(function(d){topik=(Array.isArray(d.topik)?d.topik:[]).filter(function(t){return t&&typeof t.id==="string"&&typeof t.en==="string"}).slice(0,6);gambar();urutkan()}).catch(function(){});
+})();
+</script>
   <div class="rak" id="unggulan" aria-label="Produk unggulan" data-en-aria="Featured products">
 <article class="kartu" id="p-cicidel">
   <div class="hp" aria-hidden="true"><div class="layar">
