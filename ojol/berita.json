@@ -1,7 +1,24 @@
 {
- "w": "2026-12-28T05:41:43Z",
+ "w": "2026-12-28T06:28:47Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T03:21:33Z",
+   "media": 4,
+   "judul": {
+    "id": "Menyamar Jadi Ojol, Pria di Tanggerang Siram Air Keras Mantan Pacar hingga Tewas",
+    "en": "Menyamar Jadi Ojol, Pria di Tanggerang Siram Air Keras Mantan Pacar hingga Tewas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Suara.com",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZC1KdmxVNjBPeGs1VFVmNTR6eWF1SXNCSUdJMm1xVXVNWnhZNHFfMXNqcXk5eTBoSS1obkZBQmpuOTJzcTBaZGF3R1Y5WmhwQTRLVWk4a0wtWTNLemxpRjhNMzdxbEdHREJsRkl3TlNmWFYzV053MlZLVmM2MkdWLWVSLVlMVWthcjFobUlfRlJHc1BDSUdCcE9ua1o1UG83a1JxU1ZBekJnY3pZMTFLRHBUeGFqYjd1c2dqZW4tWGJ2c3lzMEpPR3FNT2h6S3JweWN3ZXJlY2rSAdgBQVVfeXFMTkdSSV9SazN1VkVkdkRWQWYzdnVGSkJ4dTVsV0xqaWlNbWpERjFQRXJDRkRhdE1ZUkg4UkphdW9VdDRiUFNZX29yMFd3bS03aHRoWGd4N01GM2FuTDRkQXNfN3l3ckxQaEdITy1Hb1F0WldtQUcwaU5hQV9TQmxnb3lUc19CT1NUSURVbEF0azZtYWJlMHNpMGxVb3NuR1RBbXlVbzBMeFVEb3c2RDkxX0pveENzbmkxN2trWkh1dEFWR01wWTI2WVd3SjBTSHlLSTdMSXQySVFL?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-28T02:27:13Z",
@@ -17,6 +34,23 @@
    "sumber": {
     "nama": "riaurealita.com",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkl0QWRKakZNRWxJSE5vNERoN0puVHlkWEFMQ2Y0elhINFE3U1FJVEV3OEZ2OFlmV1hkRXpXdW85bDd3M2hBakZ0STZmbkhKUEt4SHpQdGVGaUNtWkJ3alh1WE5tUTZrekt0MldjeFNZM0ZEOG5BZFplLXk0UUNqb2ZNLXBWQlR0UEMwWng1UEpHTkFwT1dzWXdnTEdZX1pSWS1hY1F3QdIBpgFBVV95cUxNRU0ycUNHQnJHcFpUV2p6bEpXRXY0RVhWSmpvQUUyZlVkSldsMUlzZXV2UWM4MElxZjU2TWcwMHZxZTVPX3JtcUxCdVBmeDlNeWM1V3NQR2JQWTJ1SEZLSjZVNEk5UjBFeVFRckxRNWp0dUtHdzhoV2Y2dFRfWjdGRFhJTWQxMmFDendFYkF0eEhodmU4cTdkam9MaW50djAwMlZJZlh3?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T05:22:00Z",
+   "media": 3,
+   "judul": {
+    "id": "Viral Ojol Patok Tarif Tak Wajar ke Penonton BTS, DPR Minta Aplikator Tindak Tegas",
+    "en": "Viral Ojol Patok Tarif Tak Wajar ke Penonton BTS, DPR Minta Aplikator Tindak Tegas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY2M3RGpyTjN3WV91Y3MtSGVwVjBGbzlvLTdFRmF1RDVtc1Y3aWVCSGxjYnphUTFJZ29oVW5oUTV2WDVlMDBrZFFaRTU4S3Fjc2FBQzQwUWZtakZBdUJYeVRXVUtrTllVbTZfX1lxakZfZUJxREdLNlpTU3JMR3VDdHFTMEtOVDNpbWdnY3pscjJyeTI1c3ZTZDBCaWZNUkYxVlVMSWxYNElyQW8teFMwcTNOVTcwRnkwV2dGaEpoWS1BT0Fwbmc?oc=5"
    }
   },
   {
@@ -38,6 +72,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-28T05:54:00Z",
+   "media": 2,
+   "judul": {
+    "id": "JELANG TAHUN BARU 2027, POLSEK BOJONGSOANG GANDENG KOMUNITAS OJOL PERANGI MIRAS DAN NARKOBA",
+    "en": "JELANG TAHUN BARU 2027, POLSEK BOJONGSOANG GANDENG KOMUNITAS OJOL PERANGI MIRAS DAN NARKOBA"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "SUARA PAKTA",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMjg3aVh3ZGREajRmbTZvZVV2ODN3Skt0UGNuZGpGcW5fcmFMc2JiNWVYdEhkTHh3ZDE4bllabzdRM3pqSnAyRHNLSXM3OU96eEVUeE95VzJacTk4Ry1iTzJibkpDejNpSFBHX0IyakYzM0EwUEtCMEp0SGxwY0x5RkFR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-28T04:19:18Z",
    "media": 2,
    "judul": {
@@ -51,23 +102,6 @@
    "sumber": {
     "nama": "MerahPutih",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb2ltdXRSR05JUzNNN0FpSEpKVHBIVHI0endYalFLaWQ0cFY4OEpnYS1GZzVNM0JrbXB6RkoxQlNBNlZpdkUxTXY1dnlxRjcxcXd0ZEs0UW5SaXlLYldLUkd6RFR0anlTSXU4OXRsa0d0WTVVbkdQMGZNNDhwTTFQZGI1QUtaYlNTTDhWZHlpVXVKUdIBkAFBVV95cUxOU1A2Y25uYkMwanJfMVMwWFJoNy1rY1BlbkJhNk5OZm5ZdzBpRVNMX1d4amFhbVZYUUxNdFA5b3d0V2JxMkxIdXV0OXV0a09Lc2JfUGJwb3VEMkhLUnRLTUVaUTJyNDlxR0pKelJ4MkpUVWt5YWNzaVJzTnZlR2l5dmF4RzhYTGx1bzFfRy1mOW0?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T04:04:21Z",
-   "media": 2,
-   "judul": {
-    "id": "Viral Ojol Patok Tarif Tak Wajar ke Penonton BTS, DPR Minta Aplikator Tindak Tegas",
-    "en": "Viral Ojol Patok Tarif Tak Wajar ke Penonton BTS, DPR Minta Aplikator Tindak Tegas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "FPKB DPR RI",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR2JFSU1sMXltY1FaanVQc1IzZHRHd1FVQlgybVRvcVRCX092REcwcnpEWHA0NXNTZXE1YWJPY2otM2FmRHNxT0N6VHh0OTNlQ2FwYkxqLXJzakU5b0V3NEg3bzM1aTMwWEtoNlpBazZGZGU2UXJjRWxyRk96ODd3QkkxaXhJczdhazFEamV6ZC1aUDVCVHJYUVhEcnZ4REd0eDZHcmt0T2FyYVZtSDgyUWVDcC15Mm5vSFJ1cGUtRmZxQQ?oc=5"
    }
   },
   {
@@ -89,6 +123,57 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-28T05:21:07Z",
+   "media": 1,
+   "judul": {
+    "id": "Pengemudi Ojol Meninggal di RSUD AWS, Polisi Periksa Sopir Travel dari Wahau",
+    "en": "Pengemudi Ojol Meninggal di RSUD AWS, Polisi Periksa Sopir Travel dari Wahau"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "RADAR BONTANG",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejcycUpYeGhQNVhxc216RDRkdzFYaVgyQmhUWjJheTJrMjQyNS0tc2daWmU1SUpWTnlSNmh4UUYtalJ4Z0xoenRMdk9BV0x5X285YVVEbXN0bldORlNQeXJxYlM0WGRHcUJpaDdWTU9oRzc5ZDg3RnI3LWZpQndQX09FYU5FSHVuZ1FIMkRJemh1WFpCT21zQzJCNmdMaXN3TXk4?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T04:54:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Petani Tak Perlu Menebak-nebak! Kalcer Bantu Kenali Ancaman Banjir, Kekeringan dan Hama Padi",
+    "en": "Petani Tak Perlu Menebak-nebak! Kalcer Bantu Kenali Ancaman Banjir, Kekeringan dan Hama Padi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tabloid Sinar Tani",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2tuRkxIdzVsMDF2Xy0zemtwdHljRjcwaWw5ZHFQZkxVWWt6R1liX0ZsVjU4NVQtQmdkZzhTVHNhM29xYjZTMjlrSXRyVXp2OFM2WE51Rk11ZHhhcXctMlVpOTB2YXhJWV9fekZvNzBZa3JHVlNsYkZXQmt4VTBLemhEZ2JVMXoxT1Z2WUFRNEp6d25oTmJYdTYxOXdVaFdhWTVoU3NJclEyajdhaFhoZkdrLTlpTDZvQWhfOEdXUEpYMHJFeDUtVEJqMmlXeWVsNkpzRkJuUUFRNnZXMGhYOVJkQkRsTGFjQk5Mag?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T04:30:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Hati Tenang, Telah Hadir Layanan Ojek Online Khusus Wanita dan Anak di Jabodetabek",
+    "en": "Hati Tenang, Telah Hadir Layanan Ojek Online Khusus Wanita dan Anak di Jabodetabek"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Gridoto",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXNIdE1QMGc3OGE4dGN4eTJLcGVhTFphMUQzdDJVR2tCZHZvYVJvdG90ejNneV91SXJmTFN1b2R6T3pFWWpmTWpfZ3hkMTBhbC12YjBIOWQxcnEwWlQ5d3NzLTR6dVFsLU9ibVZodHJLMVdqbHFoM05yZG4tV2tid05fNm91SEtEd25TaExtQzM1ZWdDRjBCeGFkSVBPaGhpcjZ1UHRsenNhY2NMUFJHNk1rUS1oMTIycDdmc9IBuwFBVV95cUxQWi1TSkJpa0tyUndrQk0xZk5FX1l6c3dXQXVlYWFKVmFuaFZDejdnaFl1M2VVZG45blBrb2F6dDRFNWZqRVhmNjAzdkZ1b2o3Ujlqd2Z3aDV4OTZBZ2JyR3NFU2hXM1VJaURQOFg4QzFCSmhNZUZLMDdVYUg5a2h5bzRIenZhRjZPUkxVdXZFZDhuRGFQWjNleE9oU25NVm5BZ3pPT0s4WlQwTDlWeThwX1JuMUltYXJfQ0tv?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-28T04:06:11Z",
    "media": 1,
    "judul": {
@@ -102,23 +187,6 @@
    "sumber": {
     "nama": "Monitor Indonesia",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3c3eXZ3ZXBmTmFnRUJCWlgxeU1iSjdqYXNIWlc2TWczdmRvSnlpSEE1TFpHaC1yNHVsNUdkREtTQ25lLUcyZFRfNUh1S1c5WmplNWc2SDJPNzNsWjhtdF9YMnB2SnNSWWd3bkVjSnNRbHJJODFyYVZpSy1tYUFOa3R3SnNsbGNKaTk0Zkliak8xVWNrODk5ZTVfb2dhX0xTWGdraDFOeDNvSlRoZlJ0LW1CaVdpS090WjhGMVFxZnpsQUV5cXEtbDg1Y0tDVk0?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T04:03:49Z",
-   "media": 1,
-   "judul": {
-    "id": "JELANG TAHUN BARU 2027, POLSEK BOJONGSOANG GANDENG KOMUNITAS OJOL PERANGI MIRAS DAN NARKOBA",
-    "en": "JELANG TAHUN BARU 2027, POLSEK BOJONGSOANG GANDENG KOMUNITAS OJOL PERANGI MIRAS DAN NARKOBA"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "jurnalpolisi.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXJ1UXVDRGhEcF9FdTVyMno2ZDFDYVVOMTFJVFYtWS13anI1a2RXallUeVhnRC1saEt6YWs4cFhuWnBCVzZrQUctZERRbDE3SV9PeVRyOG0ydnBiNUJNM3YwQ1d2N29qVnF1NUVnOWFrSWg0UzQyVXhfWkpfMm45NXN2UWRUbGxycEIyMFEzS0JVRUluTFI0RTdSeTF5UHhaZ3RuLVpqWmFoOTRRS1F6M0ZIUjBxM3F0UXc?oc=5"
    }
   },
   {
@@ -221,57 +289,6 @@
    "sumber": {
     "nama": "zonasatunews.com",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hcE1lVHFrd3dLUjBnbVM3OGpVRllQbUJjVVVBcmE2cjVGTHpySmNPbjdsX1lxNVpzT0VnUE9ZdlJaRmpFZDhnMkszZ1lPLUU?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T01:56:03Z",
-   "media": 1,
-   "judul": {
-    "id": "Kemenhub Ungkap 4 Awak Pesawat Terindikasi Narkoba Dinyatakan Negatif",
-    "en": "Kemenhub Ungkap 4 Awak Pesawat Terindikasi Narkoba Dinyatakan Negatif"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikFinance",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTNwalU1cmhzRzNoWElaeHlMQ1dHTVR6aUlCLVdVSW5DdWJKU1o2azM3UUR3NmItT0F5TlhpV2pqWm1qR3lZeER3Rk1COC1PLUpuOEw5b1NlNTEzS2dOb1FieGVGSnpPN3B5cUdra2hUOWNiNFlVU21QYkFrSlc5UDRJVU5WX0Fmdjlya2hPVWhUWkdFcWs0REtsSEpQeFpvTl9xekp6a2FpWThPd1FmMWJYR3c0N0hDdGNIaHFyNjhpY0VJNEHSAcsBQVVfeXFMUGFMRXdqd2w0REpybXBGTElzNEozRnBvblRvMmFGNG9WMUczZXJNd0lTUlBIMldTeEV3LW5vUXRKbTZCT3FEeU5hekRyeVI4V1RGWjA2dFl4VFdRZkpSdVZrSHNnOHdqa3N6TWUyT2ozUlpDaG5rQWxXREhUQl95ZkhDOTNqcU1wUG1pemhzcEhMaVdRNHhpdk1HWWpjdlcyMnlMU3UyV01sVElTVVBCY3dzcGJCX0JZeTBxaHR5U1ZfQXNHdHg2djhyVlE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T19:16:00Z",
-   "media": 2,
-   "judul": {
-    "id": "Tolak Status Pekerja, Ojol Jabodetabek Minta Diakui sebagai Mitra UMKM",
-    "en": "Tolak Status Pekerja, Ojol Jabodetabek Minta Diakui sebagai Mitra UMKM"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "republika.co.id",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHY2OFp3NERxcDlmWXBBOVpsVklicThQamFFTHRfZmdDRm1yY1BNUm40SERIekZaNmFWbzNlOEhtU1Z6MEtQbTd5SE10ajk0TzFXMmtRMXRINWpna3VnN0VERlVpQThiX2JLUWJvMERlN2RROXdlVXM5ZHgzbVJTQ1VlUjBrcWlqSUpfbW5iZUxZTUZCOHpGY0g4dDdQZFo4LTdmVQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T01:07:19Z",
-   "media": 1,
-   "judul": {
-    "id": "Di Tengah Euforia Konser BTS, Pedagang Pernak-pernik hingga Ojol Ikut Mendulang Rupiah",
-    "en": "Di Tengah Euforia Konser BTS, Pedagang Pernak-pernik hingga Ojol Ikut Mendulang Rupiah"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPREI1SGM3ZHpiQzNVdE9FUjVHdWZZaXFrSUdiZlVNYklUeHMwWlVReVFSU1dGaWNVS2xBTThLb0RQTDNtM3JwRFY0RzVCU2Zfdmw2Y01DQzdSc2NhbFJJWGxrQ2VueXJHTGNXZGtuZmNTa0p3aTFjNy1PQS0tMEpWWjZxVGdEM2VwcVluRkktZXM2REJfUndzSE9IeHZ6ZnJaMTJXN3hCNmctZE5JSnEyS0o0dkkyemhPR3g3MnZ1ekE3TnhSN3h2ajFkdTA?oc=5"
    }
   }
  ]
