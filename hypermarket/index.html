@@ -143,9 +143,9 @@ footer a{color:var(--redup)}
   function el(n,t){var x=document.createElement(n);if(t!=null)x.textContent=t;return x}
   function harga(b){if(b.harga==null)return "";var n=Number(b.harga);if(!isFinite(n)||n<=0)return "";return b.mata_uang==="IDR"?"Rp"+n.toLocaleString("id-ID"):(b.mata_uang||"")+" "+n.toLocaleString("en-US")}
   function gambar(){
-    I.placeholder=k("Lagi cari apa? Contoh: jas hujan","What are you looking for? E.g. raincoat");I.setAttribute("aria-label",k("Cari di Hyper Market","Search Hyper Market"));B.textContent=k("Cari","Search");
+    I.placeholder=k("Lagi cari apa?","What are you looking for?");I.setAttribute("aria-label",k("Cari di Hyper Market","Search Hyper Market"));B.textContent=k("Cari","Search");
     T.textContent="";T.hidden=!topik.length;if(topik.length)T.appendChild(el("span",k("Lagi dicari:","People are looking for:")));
-    topik.forEach(function(t){var x=el("button",k(t.id,t.en));x.type="button";x.onclick=function(){I.value=k(t.id,t.en);cari()};T.appendChild(x)});
+    topik.forEach(function(t){var x=el("button",k(t.id,t.en));x.type="button";x.onclick=function(){I.value=k(t.id,t.en);cari(true)};T.appendChild(x)});
     H.textContent="";if(!akhir)return;
     if(akhir==="tunggu"){H.appendChild(el("p",k("Nyari dulu...","Searching...")));return}
     if(akhir==="gagal"){H.appendChild(el("p",k("Pencarian lagi gak nyambung. Coba lagi sebentar, atau pilih dari daftar di bawah.","Search is not responding. Try again in a moment, or pick from the list below.")));return}
@@ -155,9 +155,9 @@ footer a{color:var(--redup)}
       if(b.url&&aman.test(b.url)){var a=el("a",k("Buka","Open"));a.href=b.url;a.rel="noopener"+(b.sponsor?" sponsored":"");a.target="_top";a.onclick=function(){try{navigator.sendBeacon(API+"?r=cari_pilih",JSON.stringify({id:"hm-"+b.id}))}catch(e){}};d.appendChild(a)}
       H.appendChild(d)});
   }
-  function cari(){var q=I.value.trim();if(q.length<2)return;var n=++ke;akhir="tunggu";gambar();
+  function cari(tombol){var q=I.value.trim();if(q.length<2)return;var n=++ke;akhir="tunggu";gambar();
     var c=new AbortController(),w=setTimeout(function(){c.abort()},12000);
-    fetch(API+"?r=cari&dari=web&q="+encodeURIComponent(q.slice(0,60)),{signal:c.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(n!==ke)return;akhir={barang:Array.isArray(d.barang)?d.barang:[]};gambar()}).catch(function(){if(n!==ke)return;akhir="gagal";gambar()}).then(function(){clearTimeout(w)})}
+    fetch(API+"?r=cari&dari=web&q="+encodeURIComponent(q.slice(0,60))+(tombol===true?"&uji=1":""),{signal:c.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(n!==ke)return;akhir={barang:Array.isArray(d.barang)?d.barang:[]};gambar()}).catch(function(){if(n!==ke)return;akhir="gagal";gambar()}).then(function(){clearTimeout(w)})}
   F.addEventListener("submit",function(e){e.preventDefault();cari()});
   new MutationObserver(gambar).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});gambar();
   function urutkan(){ // kartu dan daftar layanan yang topiknya lagi dicari maju ke depan, sisanya tetap
