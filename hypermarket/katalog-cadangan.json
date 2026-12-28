@@ -1,8 +1,24 @@
 {
- "diperbarui": "2026-12-27 06:45 WIB",
+ "diperbarui": "2026-12-28 07:00 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
- "jumlah": 125,
+ "jumlah": 126,
  "penawaran": [
+  {
+   "id": 184,
+   "judul": "Dressmaker Game",
+   "deskripsi": "Dressmaker Game is an unofficial browser page for Dressmaker, a cozy sewing simulation by Cozy Lives. Explore the game at https://dress-maker-game.com/.",
+   "jenis": "produk",
+   "industri": "fashion & kerajinan",
+   "harga": null,
+   "mata_uang": "USD",
+   "wilayah": "",
+   "penjual": "Clara Nguyen | Dressmaker Game",
+   "url": "https://dress-maker-game.com/",
+   "foto": null,
+   "kanal": null,
+   "pada": "2026-12-28T00:20:49.378366+07:00",
+   "status": "aktif"
+  },
   {
    "id": 183,
    "judul": "Layanan Chatbot AI untuk Customer Service WhatsApp dan Website",
