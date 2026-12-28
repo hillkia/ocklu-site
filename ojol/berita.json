@@ -1,5 +1,5 @@
 {
- "w": "2026-12-28T05:01:01Z",
+ "w": "2026-12-28T05:41:43Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -123,6 +123,40 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-28T03:37:09Z",
+   "media": 1,
+   "judul": {
+    "id": "Konser Terakhir BTS di GBK Digelar Besok, Ganjil Genap Ditiadakan",
+    "en": "Konser Terakhir BTS di GBK Digelar Besok, Ganjil Genap Ditiadakan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikNews",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWhuMm1JZzhkZU5tcFJuUkRMcEFqYWI4bUNLc1hFd2tDR1ZhLTZ2dzlHQ2NQMVdiRGR1VTV5c0JKS29XQnE0UUttdHFZcHVqUnZtaVJTMldneW5HTVRnNl9xeG1WdlNpNnhFRDk5SmhndE40QWttejRiUndvMWNKMEVnYWlUS1FuYm1iN0xYUmVFR2xQbi00V3BhQ1ktbUVqTGxoSms3VdIBrAFBVV95cUxNTUloa3ZPRThtUno3UVN2elZTeWNBNU1oWEU0aVc0MTlwUFBUcUhGWGZzcGw1anhPSzhFM3l6UWpEU3lFV3ZsX2g2VmhYTV9ubHJJZ1EwbTJwVmpEc1BONDYxWWg0U0ZFNkRzV2thd2tKZkM4N2w2UDM4YkxFMExzR1d5WmlkQmFCT1pjM0ZUN25LRlRuLThkdldCR09RV3pVUGdXOTJHTzJiMi1W?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T03:32:36Z",
+   "media": 1,
+   "judul": {
+    "id": "Polda Banten Ungkap 6 Lokasi Tambang Ilegal dan Penyalahgunaan BBM Bersubsidi, 7 Tersangka Ditahan",
+    "en": "Polda Banten Ungkap 6 Lokasi Tambang Ilegal dan Penyalahgunaan BBM Bersubsidi, 7 Tersangka Ditahan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEFZZjAwSTQyZjRVTE81TnRzakV6SGxUc2Y4c0FwVVVPOXFDYWdKbWp6RTlzd1pZNTU1aGFzVzZQY1c3V0Fmd3psN2RBaExWd3pIdHBiZVlzdUZtbkltOWlScC1jcFA0OTBZcXFkcGNtVFM3TXp1X1dIX0JsR3ptT0RseXgyd0RITklwUFd6YUlTaEF0cGZ6blo3SVhGa1RHLXJneGNHRHJIYnowbXZXVzdEWms5WDVtUUloc01vWGt5LVRjT3pVZWEyRV9kQ3hmWWY2NA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-28T03:06:27Z",
    "media": 1,
    "judul": {
@@ -238,57 +272,6 @@
    "sumber": {
     "nama": "Kompas.com",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPREI1SGM3ZHpiQzNVdE9FUjVHdWZZaXFrSUdiZlVNYklUeHMwWlVReVFSU1dGaWNVS2xBTThLb0RQTDNtM3JwRFY0RzVCU2Zfdmw2Y01DQzdSc2NhbFJJWGxrQ2VueXJHTGNXZGtuZmNTa0p3aTFjNy1PQS0tMEpWWjZxVGdEM2VwcVluRkktZXM2REJfUndzSE9IeHZ6ZnJaMTJXN3hCNmctZE5JSnEyS0o0dkkyemhPR3g3MnZ1ekE3TnhSN3h2ajFkdTA?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T00:23:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Tarif Transjabodetabek Naik Jadi Rp 10.000, Ini Alasan dan Skema Baru yang Perlu Diketahui",
-    "en": "Tarif Transjabodetabek Naik Jadi Rp 10.000, Ini Alasan dan Skema Baru yang Perlu Diketahui"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSnR1WnROTzUtQnpQSXdLZDBkVW5HNHBqV0syR1hPNDVGNXhoaFVQV0EwYnJzbDR1Rm5ZRF85Q3ZXbEdoX3I0TGRoWXBVZmlTY0w4NkFMczM0ZmVzMzM5SWQyMXV4WUphaE4wbGZZMTlpcVc2VkQ3alE1dldUeWlHQ2dSNHVQSjFicWc5UU93SjhFWmVDRS1JX09iV0QwaTV6UGpTdGpvTVo0TE5jT3pPeFF5UnBZMF9KczNTNGVkdHF6MWd5NWpZ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T00:05:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Sosok Alun Guru Honorer di Jombang yang Berpenghasilan Rp1,5 Juta dari Nyambi Driver Ojol",
-    "en": "Sosok Alun Guru Honorer di Jombang yang Berpenghasilan Rp1,5 Juta dari Nyambi Driver Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Surya.co.id",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbWZ6MzRxSF9OZjRSTmcyODNES3lnS2haYVdwX0xkWENBWHhqaDc3TXJTOExMTlpCak0tWFY1LWprMERvSXdXVlltNUZWUExuV29HcGVZa0NFNklIVXNrc3pBdEtXSEFSaXlkNDNiZE1tZlBJSUd6bjhDamd2NmdQdG9hWVUyRjlFXy1iRi1HZW9TRUItcm1McjJOYnpyMmNUd0tGVldkRFVZalhjOEVRRDNmNHRQNWVDSXhRRlpXM3ZLR2EzZDAwR2pJYm9MbmlqSnkzelVB?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T12:30:25Z",
-   "media": 3,
-   "judul": {
-    "id": "Prabowo Teken Perpres Ojol, Potongan Aplikator 8%, Driver Dapat 92%",
-    "en": "Prabowo Teken Perpres Ojol, Potongan Aplikator 8%, Driver Dapat 92%"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Technologue ID",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EODZrTEIwSFFIbEtHZTREcWNydHhheDNZYm05Sm1XX3A0REF3b0RRNkZhTXRJR3FmY1R2aVN6ZXNabzNKdXozT1dsdVNIcFNDNmc1ODRuN1lUVVVz?oc=5"
    }
   }
  ]
