@@ -1,5 +1,5 @@
 {
- "w": "2026-12-28T03:28:04Z",
+ "w": "2026-12-28T03:34:13Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -34,6 +34,23 @@
    "sumber": {
     "nama": "IDX Channel",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFBOSFJMQ3A0eno0a1VJcTl5NTNjY1VER1NzY2ctNmxDUzNGT1ZNeFBVYzFVSUIxMnQxQ0FGTEFoN09rcGdTMGZMNVlmaXdieE5aT1U3OUd2QTFjVXdXZ0ZqalVFTVdPTVdkX0JVU2tNNURKdmtFeXhWdXhVcDVLQ1c4eEhJTGNTMlozUGs3ckNzZ25jMmtLUGpJdmhLTWc5UVoxVlZPcFVudndCLWfSAbMBQVVfeXFMTWJlcTBfeC1QRG11aGNSRVM1UWY4U1Qwc3pOWDlZVWFqaFNZc01wdmRFS19WdkdFX1gyNTl3cjFEbXFTTWpoY0NDaFdvNWcyb1gtRUlLN2pHRUNOOEg0d3NhNjZkUmUzMldzZ1JKbjJTSjROZmRLREhhcHREM1ZFOFhQNmtnWlpWMHpxMDYxVjh5ODFpenlpSk1OSVhockFFX19wbUxNY2RUb1ZIelFKZlpub0U?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T03:06:27Z",
+   "media": 1,
+   "judul": {
+    "id": "Lalin Depan PN Surabaya Macet Imbas Demo Dukung Silva",
+    "en": "Lalin Depan PN Surabaya Macet Imbas Demo Dukung Silva"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikcom",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXd5Nmo1dkM0UWNYSUJrbW9tYTFYWnVJMzM5MWZpQ3h5d0VBMy10WDN2VnRwTy1qSXhkN3NxWlg3Y0VwNjMyemFmWDQxVFRQb3Y1TGlSTlJIWEN6eW5GNVhQZWNUa1dMdHp4ME5yd2JWaGc5ZXd1d1ZPSmFGSmZ1aXVVOTZIOGdPd1NaNkJia01UdHlCdEkySnk2LXNvZFd4cnl2bVhqZjJGYzR4ZjlN0gG0AUFVX3lxTE9aTWhqbXVGVHNoLXFKWDMxV3RoaDdRaWNaUGZPcGJrdC1hUEMzNU1feVNTZXpOVWVycXZxT1c3UDJONHB1U21wdjVuM1ZPRzlxUGpXbmtTMFphNW1pbEUtWTVoWndFdlM4ckpxaUdPWjVxV09MQkFjS0pIaUlaQ1hfTkZrcDhfaWtTb0dIcGR6REJoVVladXBwTFh1NmNsM0pUZF9tUEstWUpjYzBfaEJJQnkzYw?oc=5"
    }
   },
   {
@@ -306,57 +323,6 @@
    "sumber": {
     "nama": "Fenesia Media Digital",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORFZYdmZnaUdJenpYQkZyNXpPTGhRVFBpZTl2UDdwbVlOd0NMVTVBaFpTWkh2aUI3bmpFQ0Y2UFpRR2lEcGYxTkZLYnRmMVEwbnFES1ZYaVlSLUtnSUpDaWt1QXBYTGdOX1VrUlctOHlOaTRiRFFwWkVQOXp1NC1ZOXRNeU5jQmxQRXfSAY8BQVVfeXFMUGZGYk1fODMtVGNlNmY3Y0t0QzVIS29LOTFJV1BjYzMxNnBYVU5LdGdKa3d0SkoxX0xFcllyYnZpNTlsS0VDNXpmZlpVcmNXNlFCY0k3Q3BKYkZmaVJZZjJMN3I1QzJTRkZCY2ZYY0pfRnAzV1psTzJCZ0Z1SFdnNjExRFVaTFM2ZXAwTkQ5Sjg?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T15:12:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Foto: Usai Konser BTS, Antrean Ojol Padati Sudirman",
-    "en": "Foto: Usai Konser BTS, Antrean Ojol Padati Sudirman"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kumparan.com",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV0pzLU0wbmtEaVhORmxIUVBTRDNqd1ZNNWJYa1FWb1ZoaWNUMngxdmpuRXlua3pId0wyOWYtS0xxZHpUTnNQWnYtcW5SRWU5Y0tBSm9pR3JoeHQ3UlJrR0ladEtDNlBNNV9VOUdROHBleHRDWjlKWWl4ZkF1RkhoYVV0OXdqZjNsNzQ4cHJyaVVlbGZ3QjNhNzRZVdIBowFBVV95cUxQWlY4VUVyTDl4eXdXelNjZ0UzQUU5cFpGZlpSbHhyWjc1azdyZnEzbjZBdlp0ay1ub0VjbFZnR1pMOVVRMlpPdTl5R3AzT2tFSktZaE9RM0VHNDBjbWlLY0ZTeGpxbndYMnlnM2JuQkRtRVFjRnl4czhjYXM1UGh6VVQ3NWx4NFI3a0gxLXBZYW5KZ05odlRQbUVWWS1pQWlGYU9j?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T15:11:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Mengapa Harga BBM Berbeda Antar-SPBU? Bagaimana Harga Energi Memengaruhi Daya Beli Masyarakat?",
-    "en": "Mengapa Harga BBM Berbeda Antar-SPBU? Bagaimana Harga Energi Memengaruhi Daya Beli Masyarakat?"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "TIMES Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQW1GYTZwRGNiamplQjN5R2RPSjBiZmRuYVpCcTk5d1lKb1JyRDNuTjR2UGUxS0h4QmRRalcyM0ZYWVZvZk9FTmJSUDdlbUNSWTBsSjFUc3k1VlFuS0lOVkNXZDdhVEJmbjIwWm1PbEVpX241YXFqRUExUjVfRHdodWtnbzlKMk5wSng3aHVHLWtNMWxVcXQtUjFCQmUwUktWVktLMTNIaE1UZi05X0RlSFRoZFg0bWVYTDRIWUh3ZU8yWWRXTnBjNzVwOEVvSVBl?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-27T15:09:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Pemkab Bogor Bahas Akses Kesehatan bagi Pengemudi Ojol",
-    "en": "Pemkab Bogor Bahas Akses Kesehatan bagi Pengemudi Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "RRI.co.id",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3lDeVJyQXlOd2xoeG1ZdERndUg5MmFCRXVvRFFadVhPNXNjWGxpSlNNYUxSSkVoaFJhX3Eta3pvUHdmT29QZXNHd05fQU40WkoxSUpRUlpzM3FPbTd5U0lGbVptdkhudXEwbGpZMWlqTnF3NGR3TDlFMFF0Wi1mR1YtZmFwdU1LaUFPLWtSdVpjbVdKMS1EamhWaw?oc=5"
    }
   }
  ]
