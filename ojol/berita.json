@@ -1,5 +1,5 @@
 {
- "w": "2026-12-29T09:08:41Z",
+ "w": "2026-12-29T09:20:40Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -85,6 +85,23 @@
    "sumber": {
     "nama": "ANTARA News",
     "url": "https://ambon.antaranews.com/berita/360941/harga-bbm-terpantau-stabil-menjelang-perayaan-tahun-baru-2027"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T07:48:55Z",
+   "media": 4,
+   "judul": {
+    "id": "Harga Minyak Diprediksi Tembus 95 Dolar AS, Anggaran Subsidi BBM 2027 Dihitung Ulang",
+    "en": "Harga Minyak Diprediksi Tembus 95 Dolar AS, Anggaran Subsidi BBM 2027 Dihitung Ulang"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Limapagi",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JS250ZVFaNE5yc3Z2bV9JT1N1ZDBCVDhKdW55Sm5laGdUbXliblNMb0Q3ZTNpSU54QmNPODBpQW1CQjRYM3Y0N2xxQUFuQ2c5U1lwRkRKaVFLV1pkY1JoZWJWNA?oc=5"
    }
   },
   {
@@ -187,23 +204,6 @@
    "sumber": {
     "nama": "SINDOnews Daerah",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaHJHeldjbzk1SUpuQ3IyNE1jZm9tQ0pOYzhwME12am1uS01RUGVaYWFDeVlVS0N3ZVIzMUE5QlhjVjlNYTlOS2tfTWVrbUZvQ0hOQXoxLXg1S3dOdXpoRWVfTFFiVTI3TUFkekM0YnFybzFVYmg2NmREX0JfcUlQampZS21ISWRzRWV1eFFqMWI0cEZ4dV9nb2RHYVRMTWVFbnM1VG1LM1R2ak9IZWRIMTU4ejVnLTNscUdzRDU0dE1KXzhsN2ZVOU5rbGRITUVRT1pWTEhISnc2MGVnYklqYkxBQ0pSSUdUS3fSAe8BQVVfeXFMTXRJT1hJVjdlU1ZkSTFuVmRpd3VtZ3NsNWRmUmg4bjVzVG9SV3Q4cWRoU3VHOEdPTUt5SXRyRjhLZU80QkVoVzMyajhRRmNrRzIxd1VNSWtnYk54WEdiY1hsRXEtZDNqczhvWHE1OVdaekFyNGcxZkdlUTRSck1hZzZHaVh0UERkQUZuMUxtcld2Q0pwWW5aLXlkZmF3ZGg0U3R0SmVIRk1jdFNVRkd0aHVXY3pySmJWb2dmM3duYnVhcVlYTjJSa1JGak9QVkFWcEVhb05iSGVRWXkwZGNiTEtyMDg2NkRzRkdaUHUzS1U?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T02:01:05Z",
-   "media": 3,
-   "judul": {
-    "id": "Harga Minyak Diprediksi Tembus 95 Dolar AS, Anggaran Subsidi BBM 2027 Dihitung Ulang",
-    "en": "Harga Minyak Diprediksi Tembus 95 Dolar AS, Anggaran Subsidi BBM 2027 Dihitung Ulang"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "distori.id",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU255WUhfWXNUV3RVR0J3M2Q3YnBWOWg5aVQ0OHh5WXRCR3dkTFRZQXBMM181NHZCV0F1a3MzelhiYmg1eWNJRVRwMjFVZmJWd3RqV2RfUnpKQ1VHSzdtVEZwMFFTVEdleDBMdjJPc3JCSTFsN1dESEFfX09QMlhtRGw4Y3doZUg2TS15Qlo3MVlJajM5SGJwZUV4N3hDUWNMdzI5d1dZaTMtdFNYUlNrUzA3V2U?oc=5"
    }
   },
   {
@@ -361,6 +361,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T00:13:04Z",
+   "media": 2,
+   "judul": {
+    "id": "KPBB Dorong Efisiensi BBM dan Percepatan Kendaraan Listrik",
+    "en": "KPBB Dorong Efisiensi BBM dan Percepatan Kendaraan Listrik"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "MediaKompeten",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmZTaW90MllsZUJQdGp1alN5a3hWdnIwb1hjWnk1endOWmVJeTZ2WTFzZlBGUjBCejhsSWdiM1FlX2k4cENWcjRmc2VlaXRCWGJ1cnNFMHdRc3Q2Q3pMdGkzdUJIV2tMTkNrS0g1U0JfTmVvdXZr?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-29T06:10:03Z",
    "media": 1,
    "judul": {
@@ -408,57 +425,6 @@
    "sumber": {
     "nama": "Metrokini.com",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmFSYXBWSzJPYTNTWWNUejA1VGowdWRSZks3N2pxRGhjTXZqaU93b0RYcmNZZ1JnUzl1Q0RFX3QtZDAyOFZTdU0zYWM4WUVIMV9VZ0VGT0NsaGlnelVuX0ZpUXZyTkk0eEhpVVYxWGZlX1FxbEVfT0MtT2c2T20tUVBOTmloSzhyOFFHX1otRmhRSFAwWDZ0VUdLbktSR0lyM1hvV0EyWE1Da0dramc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T05:25:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Pemerintah Kaji Ulang Skema Subsidi BBM, LPG, dan Listrik 2027 Berbasis DTSEN, Siapa Terdampak?",
-    "en": "Pemerintah Kaji Ulang Skema Subsidi BBM, LPG, dan Listrik 2027 Berbasis DTSEN, Siapa Terdampak?"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Potensi Bisnis",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2I2eEV2RV83LXFFekhFVEYwdkUtUDBZZE52d3JNMkdYYXJDUU5BcGtKSXQ1eVF1NWRSMUdOeDFzQW42cmdzNjdnQUo1RUhqaVdESW04NDFDLTlSVGREQjMtWkY2ajNxMjcyQ0RKRldwTjZLb3V0dEoyT1pRWW1rNklramNzMjZNUzAyZk1XeEJUb1VfekpucU9FQTh6TlZoUVUtZ3luWHVfLVNQallyV2RKbUlDMGtZS1NUMjU4QkdoSnJvRnF0QTZnbmhfSWU5Sm9UbW5wZnc4VHJtTWpCbkxDUkdBQQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T05:19:27Z",
-   "media": 1,
-   "judul": {
-    "id": "Ngeri! BMW M2 Digeber 244 Km/Jam di Tol Hantam Truk, Pengemudi Tewas di Tempat",
-    "en": "Ngeri! BMW M2 Digeber 244 Km/Jam di Tol Hantam Truk, Pengemudi Tewas di Tempat"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikOto",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdDhHVGdCTDRIWHdSSmpHcWs5eC00RDg2Vl8tT3FYaTZxZGpXZ2t1NjZkUDYxYVpqcXA4aWVYdENyeUVTdHI0TTRwTjJnMWwwdU9Zb2pSZG53d0R1VVJXVjg4ZnlxRUtkd1dQY2ZVLWFuYWNBLWtYVHd0YzBBYXRVcDUyT0ZjS3JBYWYxYkZJSUpHZjQ2dUFnRGhxLVZYQW5vV283TUtDNHE2Z1BXOG5oZ1RMcjlGaVoxb2Q2WDdNUC11cDNIS2JVb2dWaEFpd9IB0wFBVV95cUxNbEpOTl9ELXZSUmFXQkhaRjFOSldhLXNZdzhtekFJZ0ljVDVqM0tTaGRWeEFMLTFERE9yZkdDclpJZlpMX0FfRHJiVXp2YW1WVWJLbUxEWXNyOU1QWFp2U1JTS2xwWjRpVFpVM1huRWVxc29BalN0N0duVF9UdkVlWm13VmJkclQ0Nl9MY2EtOFBmV28wQ01wZFhqa1M1WUxSYXMtMTBZNGQzM2lNUDNpTFZuRXFZSUJrd0w2Y2FESnQ4TFZpNURhaWRyVGJhZmhaODVV?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T23:09:57Z",
-   "media": 2,
-   "judul": {
-    "id": "Ojol Cuan Saat Konser BTS di GBK, Penghasilan Naik Jadi Rp300 Ribu",
-    "en": "Ojol Cuan Saat Konser BTS di GBK, Penghasilan Naik Jadi Rp300 Ribu"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Telset.id",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmtrNDRvb0lHaEczd1FSUUJBT2p2RHpHOTBrZTJ0R294c1RsTURvemJsM0lXRUQ2MkktaDRPOFpCY2g1c3pfYmQ2ZU9zVTlwY3NDbERnV19iek52Z1RWc0JtT1BpcGtpN0JJcEg2Mzd1dkdCV1d2anU2X201b29TdFlQQ1VFMHJJUXNLRHYxREFJYWJxcHc?oc=5"
    }
   }
  ]
