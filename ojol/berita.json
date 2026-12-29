@@ -1,5 +1,5 @@
 {
- "w": "2026-12-29T11:17:15Z",
+ "w": "2026-12-29T11:45:54Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -276,6 +276,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T11:38:09Z",
+   "media": 1,
+   "judul": {
+    "id": "Jaksa Diminta Tak Abaikan Aspek Administrasi di Sidang Kasus Korupsi Motor Listrik MBG",
+    "en": "Jaksa Diminta Tak Abaikan Aspek Administrasi di Sidang Kasus Korupsi Motor Listrik MBG"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "VIVA.co.id",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV21YdU9oaUJ2bkg3aDQyZEw4RDlJSXJHMlJpQlNUdUJHZHZNdEtNOWlvOVVvTlhrRHZ0ckZWWmNGX1hxU3d4c1o4LU9rTnZaQ01nSjdyWnFRVnlSa0w3c0R6UDdpQm8zX3RaajRuVkw3akZScU5rMXF5cGFCdENGM0RMNC1oT1lKdW40N2lMVDhKSktoREprckU4UnViaml4ei04cWVJQU1MdlRfOUM0aGh5amhpQU9Tc0VqMy03S0pnd1FGeEs5OHZKR0tHZ9IB0wFBVV95cUxPbkUtUHE5YzNIc2l6MEZLRkdWbXlrcmpXZENwYXpXWEdGR0dxeUJsVVFJcnZJTGJsMl93NjZYWUdMSkNRQzNxMjlrTTVmLWMwVlJ5YXJmZ0RUWW1VcUc3WXJzTXlPZGpZQWtSZjlTRmZWYnoxTFRBb3NjYWJPTFNLemdxQzFEckhKX3Z5Mzd4SF9OMDBhRHhpZGxXR0tjQlBWUXI4M1NIbzJ5M18xZXRaQlpxUHUzWTFQVGd3MS1hdTdsV1U1WE9WbDN4VVJlQnJ0Z184?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-28T07:33:45Z",
    "media": 10,
    "judul": {
@@ -493,23 +510,6 @@
    "sumber": {
     "nama": "RRI.co.id",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGVTNzZlQ3VROGtXUWpTYkRUWFJxSzhpeGdiTmprNk5qYVVGc2thdksyVXNUcnYyanhYLWZTdFpIazBlal9HVzBvRjZyT1JUQnFTN3BkOHp0MzRKSGJMblEweGF4VzhseUhxZ2Y5TWxzM05kbWNlSkpHeGZvUlJPWFVnY09xOTlUWno5MUc1U2d5X3JmNE0yWnU4WDdreDh6X20yMk0xY0tGZw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T07:30:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Sengkarut RKAB 2026, Blackout hingga Riuh Antrean Beli BBM",
-    "en": "Sengkarut RKAB 2026, Blackout hingga Riuh Antrean Beli BBM"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Bloomberg Technoz",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1wQnQ4Rm5pRFNuUkFwclR5ajNfYmNmc1JwWG1ZOEtMczZwcks4bW1McnpGb3ZWR2puSEJWMWF2VnhvdkN1b2JDbU0tZ19oT3p1ZWoyTWFQMFpWTW1lR2lkM3dDVzhMMUVsZlpnS3JHXzQ4SFlZZmdqa1k4Mjk1X0t6LWtOOUdtYU9iSlV0TFlMRlJqR1E2VU9HX01ic1NDUWJsem84VG83N1d4VFE?oc=5"
    }
   }
  ]
