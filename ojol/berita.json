@@ -1,5 +1,5 @@
 {
- "w": "2026-12-29T11:45:54Z",
+ "w": "2026-12-29T12:20:59Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -191,6 +191,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T10:49:09Z",
+   "media": 2,
+   "judul": {
+    "id": "Dakwaan KPK Kasus Digitalisasi SPBU, Nama Dirut KAI Disebut sebagai 'Petinggi Sakti'",
+    "en": "Dakwaan KPK Kasus Digitalisasi SPBU, Nama Dirut KAI Disebut sebagai 'Petinggi Sakti'"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "indoARTnews",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1p0YmRuUnNseEJBZk1haW1TV0s0azdwVm0yRWZQMWlndlhiVU1ZLVZPeklWeVREU3BpWHpIQ1VSWmpMcGN5QklWN3NlNDJoRy1ncl81WGJzcFd0YVo4MWxNZm8yS2VkRnphT0JDcGlUaUxTeXRYUm1oTjVEbzB3NnZQQ3V4dlRZQUM4aUVJUTVkNmg1VWFzb0JIOFZnOVRPaUlyX25qTElXWVBIcVJvMVNBT2lyODFNOW5RMDFKOA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-28T23:09:47Z",
    "media": 5,
    "judul": {
@@ -272,6 +289,23 @@
    "sumber": {
     "nama": "BeritaSatu.com",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHNsOHVjOXhPLXZxT2pwZ2hQTHc2dVJCRE1zNVdaVVVUVzRObHR1d2ExOHE2VGRIS1hFY09oNUNJNEdmamc1UTNKQnFkZWhOb3NZd01UWEVhU1llVFlBRVF4aXQxek9HdUhOYTZUNUZjdFJvSDhXcTBwSTFmdnhQTDRHRi03MzhMNUZ4Qlowb25Ha2FRYmM1MnpiRTE1YUNTVGZPWXNVSUx6TzRx?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T11:57:55Z",
+   "media": 1,
+   "judul": {
+    "id": "Lasarus Serahkan Bus Sekolah Bantuan Kemenhub Untuk Yayasan Pendidikan di Sanggau",
+    "en": "Lasarus Serahkan Bus Sekolah Bantuan Kemenhub Untuk Yayasan Pendidikan di Sanggau"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "gesuri.id",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLXBwN2dKS0RDMXltc1NyZDJ6RlpwcGVyTHI1VThBNC1FZ29qY2h2YW1vdEdPTHJ4TmlBdkwtSlJSX0R5MERoSDN3MklHSEN0c3hqSVlCcGoteXJ0Y1lxOG5RVmNpejlnUmFyYlFoaUFrdUkyT1g1RmFPT3U4ZklQOG9mZUtkTzlUNVQzRnpRa2drcW5YYjVfUkhKcUhVT2VEZVhQYml6MmVfYjZPbjNEX3prbV8tTUl1TUpVam1weFBtSUnSAcgBQVVfeXFMT2lpdjUtMkZmNVpVYUFPSmRQN1daUC0wcGhIQTRURmJxQkdoMlVZXzJHWlkxY1Jjd2YxcEZUNlJ5OFFGanY4akNqWEplWF9nb01BcFQtcE0yYVc1MG10d09nZUNmRXdSelJXSF9zcGxuRUVPazd2cUlDSG40WU1mLURQejR0Z0w0SmJ1QTB2WVNhNF9lX1o2R1FOR3VVeXUzdTV5OGFVMkJQNEhNYnlSUFJmdzNTdm01a01kS1ZyRFQzTlVGMUVpLWU?oc=5"
    }
   },
   {
@@ -395,23 +429,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-29T09:32:32Z",
-   "media": 1,
-   "judul": {
-    "id": "Korupsi Digitalisasi SPBU Rp322,18 Miliar: Nama Dirut PT KAI Bobby Rasyidin Disebut dalam Dakwaan",
-    "en": "Korupsi Digitalisasi SPBU Rp322,18 Miliar: Nama Dirut PT KAI Bobby Rasyidin Disebut dalam Dakwaan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Jabar News",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMC0tUU5PbWU0am1qd196bXVNSUQ3MENNQkE4N21lNGVjSE5QMVdSX3hZcm8zbk9mb3NuWXlkMVJ2M21EaHZDWENFNm1sRXNvWXU1OEZsT1piQ2RYdUQ4UlhxUjZUVUpXTUh4dHlUYXRwNUE5YUdtZ1QzN2hORVl0NzA1NExZVUEyb3A4a3pwS08wN0Y4ZHUxOEVmNmlwUWphODFBaDE2TFdrQ2NROC0wN1lOMVVLeThVeTE0U1pKMDhPNS14MjZ0TFdn?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-29T09:32:00Z",
    "media": 1,
    "judul": {
@@ -476,40 +493,6 @@
    "sumber": {
     "nama": "TribunWow.com",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcW5CRjRJa2JIY1RnNTRzdzU3T1drTDlCSWFPaGp3TTIydmdGdThKTl9sRE4xb2U2REpzMW83QnFrcThNeXl2ZjdXZnBNVUZGQXBDdzRFb0dVX25Od3QzSGI0bWlZVEUtV2FXSWw2dUJJWXE5SHY2amhPcGdUNno4bkJzZUZ0TmFDaXhQVDE1ZTBSY2FnS1FVdzBVN3A5SUQyeWFuelVxRlRBZUhEQVZuUw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T08:39:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Korban Kebakaran di Jakpus Mayoritas Pedagang dan Ojol, Penjual: Entah Modal dari Mana Lagi",
-    "en": "Korban Kebakaran di Jakpus Mayoritas Pedagang dan Ojol, Penjual: Entah Modal dari Mana Lagi"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNlBxcGFtME9RZ1ktSEt6QUpiOTl4QTVCSE5QUENuV3hIYXE2Q3lCLWJvNWRRM09uTHJiZGg4WGRTbHhCVlBrbS01T3QxTGZRN3BsYk54U0NoblVWeUQzQ2dQRkxVSUVsZVFEYW1FWjZqOUFMMGJCeTRXOXZqQzVhXzFpME9IWFJxejdhOGNBSWpvRTZ6eGxjNERXWlBJdGFMZmVFWEZyOWxwdDFOSWprOFdUeXROTUpIdFhjR3FCMWxmUl9aZHNTWGN0cmpHZmZMelZoY2V0VTk0MG9iQThv?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T07:42:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Grab Perkuat Transisi Energi lewat 42.000 Kendaraan Listrik",
-    "en": "Grab Perkuat Transisi Energi lewat 42.000 Kendaraan Listrik"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "RRI.co.id",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGVTNzZlQ3VROGtXUWpTYkRUWFJxSzhpeGdiTmprNk5qYVVGc2thdksyVXNUcnYyanhYLWZTdFpIazBlal9HVzBvRjZyT1JUQnFTN3BkOHp0MzRKSGJMblEweGF4VzhseUhxZ2Y5TWxzM05kbWNlSkpHeGZvUlJPWFVnY09xOTlUWno5MUc1U2d5X3JmNE0yWnU4WDdreDh6X20yMk0xY0tGZw?oc=5"
    }
   }
  ]
