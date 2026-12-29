@@ -1,7 +1,24 @@
 {
- "w": "2026-12-29T14:30:01Z",
+ "w": "2026-12-29T15:33:24Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T15:12:04Z",
+   "media": 4,
+   "judul": {
+    "id": "Wamen ESDM Pastikan Stok BBM, LPG dan Listrik di Gorontalo Aman Jelang Tahun Baru",
+    "en": "Wamen ESDM Pastikan Stok BBM, LPG dan Listrik di Gorontalo Aman Jelang Tahun Baru"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kementerian ESDM",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS0VpNU10Q3Q1aUdNMmtwRS1ENDIwOVhOZl9NWkFFeHI1d0I4ZEg0MTE2cl82dTJ6Y0tPR0FuU0c1RXBjZU5rZ2hrSktOSjRGS1Q0cXNKR2pOLVZ2cjk0RnFKOXhIeGtBdDJ1QTRucVJDWmNHdk1KSXVQNzhoMHNLaEg4Vzh0amlkRFR5QlRfVTZHZHNQV055OW1OV3lvRWVwTGtWelZOSjB1N3JJZFpMTl9vYnRKUElPaVpYeDRYaTktcktkcm1oRC1n?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-29T07:50:00Z",
@@ -102,23 +119,6 @@
    "sumber": {
     "nama": "ANTARA News Sulteng",
     "url": "https://sulteng.antaranews.com/berita/405962/airlangga-tegaskan-belum-ada-pembahasan-kenaikan-harga-pertalite"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T12:27:04Z",
-   "media": 3,
-   "judul": {
-    "id": "Wamen ESDM Pastikan Stok BBM, LPG dan Listrik di Gorontalo Aman Jelang Tahun Baru",
-    "en": "Wamen ESDM Pastikan Stok BBM, LPG dan Listrik di Gorontalo Aman Jelang Tahun Baru"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Dulohupa.id",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRm9YdENXRlNBeVpDWFBBUVkwMElLLTRDWGtYc3pJMk54QzM5bXpxN2s3M1NxMFpnRjItWlBPNlZia3daWDNjVkxNRlU2MWkxd1ZmYUxQUVEyVjhBSHVOcm9zRmkxX0ozYnBRMWFEeG04ZkNrX181RkVPNlVScjlVSmNjYUxnc29DQ2t6N2htQ0dzaFZBakVRSy1ES0wwMnlFazhj?oc=5"
    }
   },
   {
@@ -344,6 +344,40 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T14:25:15Z",
+   "media": 1,
+   "judul": {
+    "id": "Kasus Korupsi Motor Listrik MBG, Kuasa Hukum Andri Mulyono Beberkan Sejumlah Kejanggalan",
+    "en": "Kasus Korupsi Motor Listrik MBG, Kuasa Hukum Andri Mulyono Beberkan Sejumlah Kejanggalan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Okezone.com",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcWVZM0FQVElaaEJQN1BaZU9oMFFxbTNDQkxLR3huWWF5bFBsSjZhQmdrbXhEVV9hZHloUndJMTZZc3BLdjBEMnRyRDdFOExyN2Vmc2NmYjlvLU42cW1zeHU3bDZzLU5OdEk4WXRXY0tjdEFOQThwbVQtMXVMVWdQb1cxdUctR2JfTjhqU005dTVMYk80dUhZVm5RWHBBWXdibHNOUl81SEFvaTZTOEdRVFdUUlZmMjVGRGxySTNPX0t0eWc2S0I1X2NsVGt0eU9GZ2Fud3JxWdIB1gFBVV95cUxNRVRYZ0RNVEVSaDZYXzFneDRuMWc4OGZvWUpLWWhDQnk2S3lJXzFDYlJ6TmJTRWROeWd4d2JXbnBGbGtHeXVGVWhJYW13TVlMWFRlcVZ1bkRobzA2V1ctNkUzLWk4MDNFNTRGamhLU0YyM3Z5VGtQUzVzbXIwb1ZYSkdDbWhkWG00YnI5NjFVdU5Jb25ibXQ4S3NtS01GS0FZMDlGR3B2TVNCUUt4TlVfcGU5Si0takNpTjQwNm56ZTJwOHJJRml1U1VHbHZETUwwYzdvWjRn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T14:23:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Kubu Andri Soroti Dakwaan Korupsi Motor Listrik MBG, Singgung Selisih Dana Rp126,25 Miliar",
+    "en": "Kubu Andri Soroti Dakwaan Korupsi Motor Listrik MBG, Singgung Selisih Dana Rp126,25 Miliar"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "iNews.ID",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWjBGcmlfTzZ0M1RCS1RVNHNVcjJlUGZ5ZFB4SG9nUFhYYTZqNHZtUVZuLTVaMmRsZk9jXy1vSUNtQ0JjdVhNRkY2UEF0YzlhYzBXQTROVzUtMzQySEg5LWxvTEFXSTJtM0ZkV2hCXzh1SE5hSFV5bzlnbTRESzZHVHRfTTduUktnX0Q4RVR2Vm5Kb1oyOVlJX0RSUi12QmFXUzhleHdnMDZzV09jQjJRVERnN3BPWC16ODUxY0YzTGQ?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-29T13:14:55Z",
    "media": 1,
    "judul": {
@@ -357,6 +391,23 @@
    "sumber": {
     "nama": ".:: Pemko Medan ::.",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWjRSWkZlejZBM2p2NFlIdVBCVk02RGJyYzhBbmlHUk9BWDBBdjZhXzhHOXFjbXZWeEtzN25fcElaTUdnaXBTQTVsUUlaWDRfaF92RVVnY3o2RGFtbDZOMkJYZTJZeEtydmg0U1hJTnRmM2xULTNWbHJjSVdabHZfU2J3MnNrbldNYVBOUlpZRnhjaFpfZWFFWTA1OHE1dnJIYUpnS1lsbFVVUGFQQmdvWFpXZXVOUDJ2dGtYOXo2OA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T12:49:21Z",
+   "media": 1,
+   "judul": {
+    "id": "Lumpur, Batu, dan Kayu Besar di Lubuk Minturun Setelah Banjir 10 Oktober",
+    "en": "Lumpur, Batu, dan Kayu Besar di Lubuk Minturun Setelah Banjir 10 Oktober"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Halonusa",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLUlTQmRWN09kYmxkWmVqY1pLaHl1bzFlck9NZllCT2l0MDZkY1VaMmJpWTZZSl93QUR1LXVJQ3U4OHVuR2tNUnBKc2JiRzRWRVQzZEVLbUJhdnBEMVhQV0t2NUVhNXFBSUxKQndVMVk0eERLVGJJNWZmVV9rdmNYbHV2ck5sS3g4Z2U2Qks0UG1QdDlzaTU0ZUhTQU4?oc=5"
    }
   },
   {
@@ -459,57 +510,6 @@
    "sumber": {
     "nama": "JPNN.com",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRldpZVRBT3BlTjRUcjF6MjVHMmdwU3BTZk9nZzhlWFRKaEhoN2JFbFVEalVCMm5qdzkxU3E3RVcwNklXOUVQYzhzaGxoWGd4QVF3SkgxN2h5ZFI2enRXMG9hM1h3V25NNDZBdmNZd3pDZlg1QkdWMTI4blJVQlRJcmRpSjNocXBnWlZSaTRqMjVHZll4aTBHV1VybDNSV2xn0gGjAUFVX3lxTE5YSFdyeWlDaTZobkw2TjNqeUFxemMxZ0tFUXB6ZG4xT2I1eFhfT1RWTGV2dkcxVkZiRlVfVkRaRFQzZ0d3RTdwRzhsNVJSTHlOZVRHT0pKc2NTUDZMaGY2SGpiQ0JET3I0TmlfUTB6WVFmd2k0ZGhxbXRnMnFuOGZZSXA5cmhrYVByRjFGUnNfdFcyUW8tY3pRLWw5Vk9uR3lBT28?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T12:00:26Z",
-   "media": 1,
-   "judul": {
-    "id": "Pengemudi Ojol Tetap Berjuang Layani Penumpang Selama Libur Nataru",
-    "en": "Pengemudi Ojol Tetap Berjuang Layani Penumpang Selama Libur Nataru"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "BeritaSatu.com",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNjdzTlhTU20wU0ZxRG9rVmhMUUdiTWhxY1RiMFR0d3BHcG05bV9qd3NRQnd0eERLY3hGNjhfYjZxYm05amVvTTZnWC1NTTFWWG5zbVV2LWtKeW5iYWF6QVJONFFQdVN1cDZoZFNnY0cyNzlhZHU0WkZvN2RKTG84cFdlQ0RHZU4xendONTN6bDNiMU5CZllFRW03TmVpVFBiNnNyUlRScGdNOTg1WHc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T12:00:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Potongan Grab Gojek Sudah Turun ke 8%, Respons Driver Ojol Tak Terduga",
-    "en": "Potongan Grab Gojek Sudah Turun ke 8%, Respons Driver Ojol Tak Terduga"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "CNBC Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVVvcVQxTU9IODFSWFpDNnpYdFdBUmZMal9ha3g1aXdoMzJzN1JKUXo4QWtYeW9wSmY4aE5rSXN4SWFveU5wZW9Yd0p6UHlYV0tNRkNIYUpJZkdtekF5U1FDMUZjMTBTcnd3TkJMR0dvbjJrWTBUal9fOEpRNVBqUXJGU016T2lUYldnQ0tXVFZqV1NKSXI2UjVNSHB4dnZHdXJQa3FXY2tVMUJCaXNFYlR2VjJEWWdoMHkwcjkxRGFYYkVOSU93?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T05:56:24Z",
-   "media": 2,
-   "judul": {
-    "id": "Konser BTS Hari Terakhir, Sejumlah ARMY Pilih Naik Ojol ke GBK",
-    "en": "Konser BTS Hari Terakhir, Sejumlah ARMY Pilih Naik Ojol ke GBK"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "BeritaSatu.com",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHNsOHVjOXhPLXZxT2pwZ2hQTHc2dVJCRE1zNVdaVVVUVzRObHR1d2ExOHE2VGRIS1hFY09oNUNJNEdmamc1UTNKQnFkZWhOb3NZd01UWEVhU1llVFlBRVF4aXQxek9HdUhOYTZUNUZjdFJvSDhXcTBwSTFmdnhQTDRHRi03MzhMNUZ4Qlowb25Ha2FRYmM1MnpiRTE1YUNTVGZPWXNVSUx6TzRx?oc=5"
    }
   }
  ]
