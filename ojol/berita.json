@@ -1,7 +1,24 @@
 {
- "w": "2026-12-29T08:06:57Z",
+ "w": "2026-12-29T08:48:32Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T07:50:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Timang-timang Harga BBM Subsidi 2027 Ala Menkeu Suahasil dan Menko Airlangga",
+    "en": "Timang-timang Harga BBM Subsidi 2027 Ala Menkeu Suahasil dan Menko Airlangga"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://money.kompas.com/read/2026/12/29/090200126/timang-timang-harga-bbm-subsidi-2027-ala-menkeu-suahasil-dan-menko-airlangga?page=all"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-29T05:30:00Z",
@@ -17,6 +34,40 @@
    "sumber": {
     "nama": "CNBC Indonesia",
     "url": "https://www.cnbcindonesia.com/news/20261229075729-4-797929/resmi-daftar-harga-bbm-di-seluruh-spbu-ri-berlaku-29-desember-2026"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T07:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Gejolak Harga BBM Subsidi, Ujian Awal Tahun bagi Prabowo?",
+    "en": "Gejolak Harga BBM Subsidi, Ujian Awal Tahun bagi Prabowo?"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikNews",
+    "url": "https://news.detik.com/berita/d-8818383/gejolak-harga-bbm-subsidi-ujian-awal-tahun-bagi-prabowo"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T07:50:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Airlangga tegaskan belum ada pembahasan kenaikan harga Pertalite",
+    "en": "Airlangga tegaskan belum ada pembahasan kenaikan harga Pertalite"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "ANTARA News Sulteng",
+    "url": "https://sulteng.antaranews.com/berita/405962/airlangga-tegaskan-belum-ada-pembahasan-kenaikan-harga-pertalite"
    }
   },
   {
@@ -191,23 +242,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-29T02:02:00Z",
-   "media": 2,
-   "judul": {
-    "id": "Timang-timang Harga BBM Subsidi 2027 Ala Menkeu Suahasil dan Menko Airlangga",
-    "en": "Timang-timang Harga BBM Subsidi 2027 Ala Menkeu Suahasil dan Menko Airlangga"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ1l2c1AzdV9FTzNZZURGQ1RNOU9vZWxOOEhfbmRCYW1VSXN3RFFuR1FOU1lLWWVDY0pYcFFfb1Nub2ttaHBQS3dyUEstQjk3RVI3QUlnNDBpSDdmMXZnS0c4TEItcU9wdW1QdDZTQm9lQV9TWlNwRHdwTnVfYVNuNHlVU0Z5ay1xY3U1YnNXVGU5YjhjWWktX3pENTJoeEg5dUw0dFhscWNxSGdSYi1lQ1ZtM0drRHJNdWh4ajA4ZW52MW50eWJpSVRaeUJDTWNpU0E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-29T07:42:00Z",
    "media": 1,
    "judul": {
@@ -238,6 +272,23 @@
    "sumber": {
     "nama": "Bloomberg Technoz",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1wQnQ4Rm5pRFNuUkFwclR5ajNfYmNmc1JwWG1ZOEtMczZwcks4bW1McnpGb3ZWR2puSEJWMWF2VnhvdkN1b2JDbU0tZ19oT3p1ZWoyTWFQMFpWTW1lR2lkM3dDVzhMMUVsZlpnS3JHXzQ4SFlZZmdqa1k4Mjk1X0t6LWtOOUdtYU9iSlV0TFlMRlJqR1E2VU9HX01ic1NDUWJsem84VG83N1d4VFE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T07:30:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Jaksa Minta Hakim Tolak Nota Perlawanan 5 Terdakwa Korupsi Motor Listrik BGN",
+    "en": "Jaksa Minta Hakim Tolak Nota Perlawanan 5 Terdakwa Korupsi Motor Listrik BGN"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdTVuN1luRml3b29xRzNHQWJtVlVHUS02dXZBWFhZdU5sNy1SUkdNSE5jRnVPdkY3RW0tUDRpN084MS12R3Itc1dBeUFINzJXOUswcGZBNHFfRU5LRGx0UTZOVTJpN0RFanRFQU94STRMYkNYLXI0dVdFZjJycHdNMHZmZW91QjdsTjBsZzN1YklHM0t2RzNZQm5zb05VRVppVkhlNnFuaUkteFlqSjlxX3FJUzBHLWdhNThybkpSTVZmV2Jua1EwTA?oc=5"
    }
   },
   {
@@ -442,74 +493,6 @@
    "sumber": {
     "nama": "Kompas.com",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDFpdUpWRGNaMzZfQlJfcTBVRlBncXFJeld0c09KY2drU2xkU2ViV19Ed2k4WWJJV3Zidzc3blE4WjRjWWIwSHRjeE9TQU5VZm1IWG9kUVRrdXhTSDIzdGFTckRLZ2Z1U2FDekl3ck5wbGkwU05CTHptT1ZtVW4wLUpuRThlcGFQbHlCSXlhNHRkZGxzOGp3UjhqZEUtYVpKMEpwcFdCVXJoenlWQklrM2E0RzMyNnhzUENkYnhBWjFsV24xZHc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T04:18:09Z",
-   "media": 1,
-   "judul": {
-    "id": "Grab Indonesia Operasikan Lebih dari 42.000 Kendaraan Listrik di 13 Kota, Ini Dampak Besar bagi Lingkungan",
-    "en": "Grab Indonesia Operasikan Lebih dari 42.000 Kendaraan Listrik di 13 Kota, Ini Dampak Besar bagi Lingkungan"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Pikiran Rakyat Surabaya",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORTJaYVo2ZzgtWWVoMG5kckpWTkxTcDdyVFhqMFQtSnptSFFUN3NIUmotZ0djWGU4U1ptQ0ZmMWpGdmtFcDNzM0VQSm9fSlNKVGtsbXNGTU1relAzeDJkMmRWSTA5ZXpPUEdyNjlEWkNvdmxmUjB0TFNoYlhleVBqZmFYTm11TVJHTVpJTC10eUJoS3pEN3FyODQtemFxSTdqVmVoY19BTjkzeUxFbjRmUEVEZGlfQ0M1REt2bE11Ri1qRl9Ec053THlPLXlRckFheFFsX0d1Q1J5NElfU25ITWdXR2gxVkNRVzBhOVhiWDdwVkIwclE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T04:15:59Z",
-   "media": 1,
-   "judul": {
-    "id": "Tata Ruang Abaikan Lingkungan, Banjir dan Longsor Desember 2026 Disebut Bencana Berizin",
-    "en": "Tata Ruang Abaikan Lingkungan, Banjir dan Longsor Desember 2026 Disebut Bencana Berizin"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "NU Online",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFYwRV8xUnNyMDRla2FYelpaUkNnblZzd1BtaHZLVEZEb3lPZEE3NVlNQkdWOG1ic1F0bU9Zc2ZSZUMyN3ViV29iUDBxMHhMdW9WcHQ4ZTFZdHhPU1BXRVBDVlJqTUpEV3NKc3BYMkxFYkgtUnBQbURYRG9LYUFIaDZHN3pBeWVBOGtINkhuOU4tSnJGY05LQklMY3ROeVRsVXdXVDBqTzN1UU03ZVk4VlduUHE4ei15R0HSAb8BQVVfeXFMTjVtbDNvTmVjaW4tOGlrXzJBcmtOcEJ5WjR4eHJjdms0dllZZ3ptenhQQmd6TTJ3S3N1THF1NVBLSk0waDFqdDJfVGN1dmdQM1hHWTk2SlAyZi1tLUx3MXBKakhHZzJocjd2ZWJRSTBNcWc3WHIxV1ZyUEJUakRtNzFPQlFweTkzWHY4bTFzSVZKN0x0UW5UV1lHR01KNzdLalFjTzV4Y202OXhfOWY3REVkeDlCbFlFV1JySXFsYnM?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T03:43:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Legislator Ngamuk, Citra Indonesia Terancam Buruk usai Adanya Oknum Ojol Getok Harga di Konser BTS",
-    "en": "Legislator Ngamuk, Citra Indonesia Terancam Buruk usai Adanya Oknum Ojol Getok Harga di Konser BTS"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Warta Ekonomi",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaDVjdDJNdDlaY1lKNFVsdVhnN1hpZHozMDMyTHZtam8wVHlQblVqOExiM1JqNnlUUTM2c3F4MjZJcUdRNVlZd3BMRWxOdTdxekVHTUx1RGpDSHdmbFllVldDQVRzaU1zdkhRdjVkU2pIVWZDaTY0SmV5R0pUVGVTbVA3M0NGQmt3Zm03dV9TdktEcHFxdVhGTUNBenlleEVhdEVkZEZpRGxuS3g5RkdPbHVIYWtJcTdYVkk4R294Q28teGZiYm5PZWlpZEdaY2M00gHWAUFVX3lxTE1iWXo3b0tyMlB1eGd6a1ZkV0c4cW1JMFU5OWhvN0tmVmdsRGc5WVF2Z2xVbE9yTTRXcklKdDlvMnBWT19DQkx0S3hZVklKTHpzZVdmd2FWNTBDOEpwUU9xMk1ZX2N1RnVacU9ZMmtPcUlNSW0xQWxyOXlETzk0M0xtYXRCbjNjbElHMkZ0Y0dQal9uUDdkMHVQV2FjZTVzYnFVNUdYNEItYjlIelY1SHltLWpfaWZCQk1qWmMwQllROTNyNWNSZ25KaC13M01vY0NmcVBNNlE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T03:41:20Z",
-   "media": 1,
-   "judul": {
-    "id": "Aliansi Masyarakat Anti Korupsi Sulsel Desak KPK Ungkap Dugaan Keterlibatan Bupati Takalar Dalam Kasus Digitalisasi SPBU",
-    "en": "Aliansi Masyarakat Anti Korupsi Sulsel Desak KPK Ungkap Dugaan Keterlibatan Bupati Takalar Dalam Kasus Digitalisasi SPBU"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "FaktualNET",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNamg3VkJySU04TDhxa3gtUVpIXzFPRWtMdF9wOFBaNENHdm1DVy1PSGNaY0JZNlVuTWRQSmZlQTVmOE1uelk3eF9PYURham12MU11cFZiU1BDSmd3M0stWEpZSWd0enZiY05CZ3VLcW9ob29mRklyUVNsXy1sTjkyLVRkREo0NEtZWHB4RldTcGVrMUQxT19aa2tvY3FvZUZYc3JDNXF4dHM1c0dnN3FOektDSTZBcXAyMWVCV3NNVU9hZUgzRG12YURlRnFWNDUyY1V4N2labS3SAd4BQVVfeXFMTm9pUTdQZ1A2YnhqN1dDU1o4Nl9RZXlKR2dGMFBSVTdBYlhpVmxSTWJuOXp2d1BVYTQ4cU1ldTdJeTRoTy04cV9oc3k2elRPYXV5RE9MV0tMUGUtZmFPbVdFODlzSVNGd1dGLWRneEJHaGdLbVJxb2x6NVBsMlFoSzVVRjZqOGFscUNvZVRycUxlUGJmVWgwb0RWaWtFZlNReWp5QmN2M05yMFJsSlRHSmlKME8zcWR0X2FmcGtSVExZaUhqWnZXRTNpaXN2NXRFaDJCZmlPbEx3RkZ0cmZ3?oc=5"
    }
   }
  ]
