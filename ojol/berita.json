@@ -1,7 +1,75 @@
 {
- "w": "2026-12-29T07:01:58Z",
+ "w": "2026-12-29T07:25:29Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T05:30:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Update Daftar Harga BBM Pertamina, BP, Vivo dan Shell 27 Desember 2026",
+    "en": "Update Daftar Harga BBM Pertamina, BP, Vivo dan Shell 27 Desember 2026"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "CNBC Indonesia",
+    "url": "https://www.cnbcindonesia.com/news/20261229075729-4-797929/resmi-daftar-harga-bbm-di-seluruh-spbu-ri-berlaku-29-desember-2026"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T05:30:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Harga BBM terpantau stabil menjelang perayaan Tahun Baru 2027",
+    "en": "Harga BBM terpantau stabil menjelang perayaan Tahun Baru 2027"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "ANTARA News",
+    "url": "https://ambon.antaranews.com/berita/360941/harga-bbm-terpantau-stabil-menjelang-perayaan-tahun-baru-2027"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T05:20:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Beredar Kabar Harga Pertalite Jadi Rp 12.000 di 2027, Ini Respons Airlangga",
+    "en": "Beredar Kabar Harga Pertalite Jadi Rp 12.000 di 2027, Ini Respons Airlangga"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikFinance",
+    "url": "https://finance.detik.com/energi/d-8818139/beredar-kabar-harga-pertalite-jadi-rp-12-000-di-2027-ini-respons-airlangga"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T05:20:00Z",
+   "media": 1,
+   "judul": {
+    "id": "OECD Sebut Subsidi BBM di RI Untungkan Orang Kaya, Ini Jawab Airlangga",
+    "en": "OECD Sebut Subsidi BBM di RI Untungkan Orang Kaya, Ini Jawab Airlangga"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "CNBC Indonesia",
+    "url": "https://www.cnbcindonesia.com/news/20261228185846-4-797888/oecd-sebut-subsidi-bbm-di-ri-untungkan-orang-kaya-ini-jawab-airlangga"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-28T23:09:47Z",
@@ -51,6 +119,23 @@
    "sumber": {
     "nama": "Energy World Indonesia",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGxqTUVYVU9CZ3FIbkNUTHBOSUpCb3pBXy0xNlc2ZDMtdnUtcndHa0NzY3gxbC1MR1hZb0FYU0NQVVAwdzdCV0pySnFwUzZlRWhrMzJFTUZsSGtFZXdla3hLbGkzYXhBM1VCUEh4a1N1ei1la044dmRYbzNRSGVzYWNXQ3N6ZTFHQ0NTY0dIeUFvUzB2VWVwbmg5RkM5MDJ5SzZlWXQxbDdxSW9vbnhtQTBKa9IBuAFBVV95cUxPSGpNRDN4QWtqci1YVWlnZW12RW4wQzRLSmpsQ1lOTTBRZEZjU2dqcGlDbkFJampjQllOQk9KZ1E0b3pjbUFsM1duT1ZJS3hYTFNnc2Y4ZVNramNHQlFUd2JvcnB2VGVmUnVIY3Q3R0dSZ0pjTHBPZHp2aTJ0cU5IZnV5Z1ljM3IwTDh3Ykk3dTFLYzNCOVZMOFBtR0tiTmphclpmR1Q1TVFpa29QdFFCVHZtRFNWR1Jf?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T05:19:27Z",
+   "media": 1,
+   "judul": {
+    "id": "Ngeri! BMW M2 Digeber 244 Km/Jam di Tol Hantam Truk, Pengemudi Tewas di Tempat",
+    "en": "Ngeri! BMW M2 Digeber 244 Km/Jam di Tol Hantam Truk, Pengemudi Tewas di Tempat"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikOto",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdDhHVGdCTDRIWHdSSmpHcWs5eC00RDg2Vl8tT3FYaTZxZGpXZ2t1NjZkUDYxYVpqcXA4aWVYdENyeUVTdHI0TTRwTjJnMWwwdU9Zb2pSZG53d0R1VVJXVjg4ZnlxRUtkd1dQY2ZVLWFuYWNBLWtYVHd0YzBBYXRVcDUyT0ZjS3JBYWYxYkZJSUpHZjQ2dUFnRGhxLVZYQW5vV283TUtDNHE2Z1BXOG5oZ1RMcjlGaVoxb2Q2WDdNUC11cDNIS2JVb2dWaEFpd9IB0wFBVV95cUxNbEpOTl9ELXZSUmFXQkhaRjFOSldhLXNZdzhtekFJZ0ljVDVqM0tTaGRWeEFMLTFERE9yZkdDclpJZlpMX0FfRHJiVXp2YW1WVWJLbUxEWXNyOU1QWFp2U1JTS2xwWjRpVFpVM1huRWVxc29BalN0N0duVF9UdkVlWm13VmJkclQ0Nl9MY2EtOFBmV28wQ01wZFhqa1M1WUxSYXMtMTBZNGQzM2lNUDNpTFZuRXFZSUJrd0w2Y2FESnQ4TFZpNURhaWRyVGJhZmhaODVV?oc=5"
    }
   },
   {
@@ -221,125 +306,6 @@
    "sumber": {
     "nama": "Barisan.co",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qeXlMbnpReHQzSndIZ2lrTmhuel9PaEt6M251LUl4OThDcjlYNXhEZFpmNXlQTVBDUFJkaFJReTBRSEJsbVhOWVZuR1VaNHlNVWdxcGxIc1Q2UDdOUG85QWc2azdoRXZIOEo5V2o5NXpwdw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T16:04:09Z",
-   "media": 2,
-   "judul": {
-    "id": "Tekan Lakalantas, Polres Tasikmalaya Edukasi Puluhan Pengemudi Ojol dan Opang",
-    "en": "Tekan Lakalantas, Polres Tasikmalaya Edukasi Puluhan Pengemudi Ojol dan Opang"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Fokus Jabar",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYndTZEJINGVkYzJRaWZ5VHh2TmNaRk1ub2FMZ3lxYTVzSTlGWlVwSkkwalRRb0xLODdfOTc0X0JLR004dFNIZVJaVW9peTIzcXpoV3NzMDlUNWsydzRUd25Eak9RU2N6SnNZUnN2WXZEZW4wc2dNbnBjOGdKWmF2bFVkVHdLR0l0ckFkN2phMlJmUWpJYXdJdFBVWHE3ajVmZ2dxZUQ5WHE4c3JxVWxhUkJPUE5Dbk0?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T14:33:02Z",
-   "media": 2,
-   "judul": {
-    "id": "Cegah Kecelakaan, Polres Tasikmalaya Gandeng Ojol dan Opang Lewat Ojek Kamtibmas",
-    "en": "Cegah Kecelakaan, Polres Tasikmalaya Gandeng Ojol dan Opang Lewat Ojek Kamtibmas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "VOICE Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0x6dWNiU0kzbXRJSkYwT20yWk4wY3dGMW82M1NHSldyVkc1akhiWUNqNVljS181cy1rZ0p5cWxqOERPREpfRnVBMWtjeGZRdkh2SDB2c2hHUFZjcVVBTmI2TmZ0U1FkN1JzcV9ZSThXc0VhRUpFd0l3UnlrMmhOUWo3SDR1azdHc2loVnlFOHlBN2NJRHdfMG5vMXNnYU44UEo0RHRVc016bVEwNERBVkFR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T14:25:00Z",
-   "media": 2,
-   "judul": {
-    "id": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'",
-    "en": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "RRI.co.id",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmhoZmdIR3Z0R09lQkZ2b3BBc2YySlJzaGRXVm80d3MwM0x0aENsRnJhREN5SGJkOVlNUGRXTmRkQ0VwNGszdVZYdmhQQV9lR0s0akNDWGNQQU9DRXlMNEF1bWNVX2Q3SmxSSDN0bVppdHoxZTI3NUtrUHlLaWw1dTlRTmtqWkpGeXJmT1FHR0JFbl93U0JJeXg4Skxna0laZTV4UEMwbWVaQUlCQm9kbEF3?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T14:01:57Z",
-   "media": 2,
-   "judul": {
-    "id": "Pengemudi Ojol dan Opang di Tasikmalaya Dapat Pelatihan Safety Riding dan Helm SNI",
-    "en": "Pengemudi Ojol dan Opang di Tasikmalaya Dapat Pelatihan Safety Riding dan Helm SNI"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "cakrawalamedia.co.id",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXNIRDc5LVc2NW8yWXlQRUdSS2ZiQzZGZ1g2N0YzU3ljOWs1cTlyZjVxTmNBeXotRHI1SlhRbVJWNmhKb1RpUkpZc1VFRm5kaHVJX0JYbkJoY0U0ZThGd3Vma3Q4UXc4azR0ZlZ4X3dSaXBCdGVJVldfSEdISEVROVdZREhxdG1zaTFkaGM3ekRfZGVpcllpYVNnWHh0OWw4TUV5YTZLQWNpeUppZmc1cUFlSnVHQUk?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T05:27:26Z",
-   "media": 4,
-   "judul": {
-    "id": "Viral Ojol Patok Tarif Tak Wajar ke Penonton BTS, DPR Minta Aplikator Tindak Tegas",
-    "en": "Viral Motorcycle Taxi Sets Unreasonable Fare for BTS Audience, DPR Calls for Strict Action by Operator"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Traders Union",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWZoTmtuSkQ4SXFhbnZIT2hUNVlXS1NWeXpYc0dyNlJDQXVnZVRfUzh0ZVh2WFdzRHdFbWwycXBjNFd4UWtXSExXTzgydzJudUpsenZxaXN0d2ZYNUpxVmc3Y1dWdjh1bjQ1TU5SWGh0QkJhUFhFZGVDVDN5Q19uVkdYV04xQ2c0YlllLS03UU9LUURWSHdKOQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T11:29:00Z",
-   "media": 2,
-   "judul": {
-    "id": "Airlangga: Belum Ada Rencana Ubah Harga BBM Subsidi Januari 2027",
-    "en": "Airlangga: Belum Ada Rencana Ubah Harga BBM Subsidi Januari 2027"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "https://feedberry.com/",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUpDVDVjeFBnOW1OaWFXQ2FvaV84bDFxWjdCXzJLSmVTbElrMUppczFtaktrOEFLejBUMGlzR18zOEFYUEJteGNZR19xdVZEdDlxZDdfWkEtc3g1V2tmT1lvUDM0SGFmNjJJNmhnS01FV0ZCZTVHdWJuWmM1OFd0Smo3SlZqOTZFNDhjcWpR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T17:13:09Z",
-   "media": 1,
-   "judul": {
-    "id": "Robinsar bersama Forkopimda Kota Cilegon turut hadir dalam Doa dan Tabur Bunga bersama Ojol",
-    "en": "Robinsar bersama Forkopimda Kota Cilegon turut hadir dalam Doa dan Tabur Bunga bersama Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Berita Cilegon",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT0tkQ2ZCakNTeWdVNlZyZWhiMlBvZkZlSWZneE9abllSNk84Z2JCYkVfaVM4dEd0dXIyRmUwVFpYdWU2UEVkTDJUc2xJMnlDSkFtTVV3N3dteGNndXRtV0FJVG1wTG1wMkFiejFmSERGalpyaVFiRUE1QU1RR3doRkVSS1ZsOHRNbEpOZXQ1cGdnTmhlQXlOVEZFV3hmRTkwRk5uZmEyVFZob1NaZkJEVVQxUWw4SXJva2V3bWpfejg1dGZzNTI3MGdoZ2tmUzZibUswa2kyaFp1QUE?oc=5"
    }
   }
  ]
