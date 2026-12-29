@@ -1,5 +1,5 @@
 {
- "w": "2026-12-29T01:29:28Z",
+ "w": "2026-12-29T03:30:28Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -85,6 +85,23 @@
    "sumber": {
     "nama": "Pikiran-Rakyat.com",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUC0yeGxMZHByNzBERlNraVNGWDdWUHJNRjFaMnJzRV9kbi1qemtJSlpib3Z2bEpZOGlVSWRyaC1LWGs5U2JmNG9uRHV1bWdPY1pPVDFBeXpoY3BBSkRjOV9IWm9PaTJwUnJWOUQySHpnR1NzbmNiNkxWd1VCdzBWMU5mZmFyaDkySk5YNzFzbGl4b2xDNDZpaUdkbnNLWGwwN290Y0lQWXRjWmdIbFNKdWtvTkF3OExVX3hPRjRSdzA0SHF2U09FWVFvdTUydDlWbGdXOE1ub0FBMTV6ck1IMGlFdE94ODBXaEhsOUJkUHRVX2JTMk14MA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T00:06:52Z",
+   "media": 1,
+   "judul": {
+    "id": "Tak Lama Lagi, Jumlah Kendaraan Listrik di RI Kalahkan Kendaraan BBM",
+    "en": "Tak Lama Lagi, Jumlah Kendaraan Listrik di RI Kalahkan Kendaraan BBM"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikOto",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdTVuTUE0d0s1TG83SGRhRlFoYml1SXFqd0ZyVGEtWkJrVW1vZmVnRW9pSS0zaGFzNHMyZzFzM2dJY1BKWXVlc25NU1h4SFJzZkNjUWFwcTduamh6WWpzeHotdHRHQWZkR2xNeUNJUjhNcTFqSEktbVFZdzEyNU5VMnJmdkFEck9UemtscTMyLVF2WUtsODI1TG9kZVZna2FzZldEa1o0VGV3c2xsOFB5Y3ROZ9IBuAFBVV95cUxPOHJwTkpLem1zUWdBMU9hOUs5Y05ob3ZaVHpMOTROaDR0V3VfYlZjTjFLMkN6czU3MEZWV2IwaWI0bGprWV9nQ0RsZ3VjNm1QVkg0dXRFZ3RJV194emswMlI1UFNYdE9ldEZDcTctcUkwdkdZVHRHeU5ZYWRFNHF6RU1Uc1ludjlsQ1BsQTN2MkRLbXc0MWU5NGM2YlhrRlhNSXpxTk5IZFh2YjFrSjlzTml2S25tRlBJ?oc=5"
    }
   },
   {
@@ -344,36 +361,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-28T13:23:47Z",
+   "waktu": "2026-12-28T14:00:10Z",
    "media": 1,
    "judul": {
-    "id": "Kejar Order Tetap Aman, Puluhan Ojol dan Opang Tasikmalaya Dibina Polisi",
-    "en": "Kejar Order Tetap Aman, Puluhan Ojol dan Opang Tasikmalaya Dibina Polisi"
+    "id": "Harga Minyak US$ 95, Suahasil Hitung Ulang Duit Subsidi BBM",
+    "en": "Harga Minyak US$ 95, Suahasil Hitung Ulang Duit Subsidi BBM"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Insiden 24",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWo5VU5uREFxR3d1WjA0Yk1LeXJtS3lzODlqUXJUYW9yNUFUbVhBQ1NoT2dqWktLby1wQkZidEh6RGs2VjVDbEh3RHZwUVhYcEQ4Z1dDc0hFOUhXbVVHZUdRMGFFT29uZm1PeTVQVVNSSHlCSFBtVHdJT1NBdnpESmdlLWdtb0VwdnlwZ21SZTFBR2trVHlyVU1mdUFVY1JMYW9ITmc2cVZ4aUcxLWltcjBlUGJwTFnSAbwBQVVfeXFMTmdsRWJHUG5pSC1QWUxJODZkeEswZVlYczlXWlRoWGk1MmxsR3RUTkNjVVVLREp4eDBPck9SUjQyRlY5a2ZWNVRmUGFJVXl3Y1c3OXhFYWlLMmlQU1JqbTd3TXgyRWlkUV9PYkRiSjVQUDNoZWxCRlQtVjl2NlBjZGl5R3o3Y2QwT19PVDRYR3oteW4tQlJRQ0x1NUFuYllOZGdfZ19zazIycEFENERONkkwRGZQTUU2Q2FDVGQ?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T13:23:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Musim Hujan dan Berkah Driver Ojol",
-    "en": "Musim Hujan dan Berkah Driver Ojol"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "HARIAN DISWAY",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mWjcxOEZiWEIyLXV0ZGlfUEdRMEl6aUg2djI5b3RaZVlBNF9FWGRzVjktNkttTDIxckZxa0xqUy1UWDhIY2J1YmpvT3doRWZtMXJZTWx2N0NkSVd6TUNmdmE4WHJ5U1c3LWVXMVQ0SVU1WnJ1XzdweHpBd9IBekFVX3lxTE1RNEJBLW1FRGZxTHZYSXBNdUl2NHZXUktsRjZ5OENSdDlvUkZWb1llNWZhR0hjWGFMMWhaQ0xHN3ZqUlNQUWFRU21GalVkcVp1X2Q5dU1sN1c5aEIxS21rUUVXUFZkN1BmT3VWU2hEMnZMR0xJS0VjNmFn?oc=5"
+    "nama": "detikFinance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcC1ZTzZPYm5LUm9uZXVmTU1TVVhiaGNnZW85X2dhUDJ4ZmxJbk43Tl83aXVncjhNYWduYWNwSHlmQ2RGSXlRMkpRaDJ4NnVoLU5kdzRrN3BENUNDSUFzR2VZb0JuZnNRWnhvLTBrdUgxSUw0MWt0Y1NoWkd3Q21ERGUxZFBpS09kMi1yY0dfNlNxbFllalh6ampZamVXeWJyd1HSAacBQVVfeXFMT2VveUpqSmlUbHRWcVNmOS1TZU5LTjdkODRRa3lFWWRPQXFuWWM2Q3VJZEMwUmdPbVU2V1lyLTRYRXdBdUV5Mm0xbVBBb3JMMEkxYi1Md3pkYTB6YTlQT21kSU82VkhqaC02UHFhN2tja1lyM1g0WG9id0RUUzZoN0FfSVRmVm5QNUF4LVcyX3kyUEt5bWdHQ3VtdEx1dnFpOWtfb1Y0Tlk?oc=5"
    }
   }
  ]
