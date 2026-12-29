@@ -1,5 +1,5 @@
 {
- "w": "2026-12-29T09:20:40Z",
+ "w": "2026-12-29T10:13:58Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -72,6 +72,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T07:58:00Z",
+   "media": 4,
+   "judul": {
+    "id": "Polresta Tanjungpinang Hadirkan WiFi Gratis di Pos 91 untuk Pengemudi Ojol",
+    "en": "Polresta Tanjungpinang Hadirkan WiFi Gratis di Pos 91 untuk Pengemudi Ojol"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tribratanews",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMW5DbjM0MmhLTVVxdzMwNVZvNVpyUjAtRG5zeW9xWTdTX3Q1SjhHUVVVWkx1Uzk2eUtjY0tDS3lVbHRMYUZMd0Y5MVNHQU9teXd6UllLaWltTUJlLU04UGpWS1F5Nl9HVTZPLTNvNEdyLVZuVWpTT2FqdHp2VW5FSEFmY05wdE5YVWVwZHltR2F6cWctYmNsMVh6M3IwOGFiRzNrRUpld3RuT1RPVGJiRVNXTTVVR2U5SXpNYURBZ2szOEF5N0RF?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-29T05:30:00Z",
    "media": 1,
    "judul": {
@@ -102,6 +119,23 @@
    "sumber": {
     "nama": "Limapagi",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JS250ZVFaNE5yc3Z2bV9JT1N1ZDBCVDhKdW55Sm5laGdUbXliblNMb0Q3ZTNpSU54QmNPODBpQW1CQjRYM3Y0N2xxQUFuQ2c5U1lwRkRKaVFLV1pkY1JoZWJWNA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T09:14:00Z",
+   "media": 3,
+   "judul": {
+    "id": "Jaksa Minta Hakim Tolak Nota Perlawanan 5 Terdakwa Korupsi Motor Listrik BGN",
+    "en": "Jaksa Minta Hakim Tolak Nota Perlawanan 5 Terdakwa Korupsi Motor Listrik BGN"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tirto.id",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU1VZMUZ6czlWRWdEYnoybllYbWloZzBreC1kcWlPczVuSjViSDFZemNvcDFDZXkta1VwQnRmTmNidUE1TU1YS1J1T1dMWUpUdm9hakdwX0F1Z0c3ZXFoeTFYekVfWU54SzVxZmtBYUhmYVh2S2lab095WklSX3JjSWE2ODNuVkgtdld5NzNXYw?oc=5"
    }
   },
   {
@@ -157,19 +191,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-29T05:01:33Z",
-   "media": 3,
+   "waktu": "2026-12-29T08:50:09Z",
+   "media": 2,
    "judul": {
-    "id": "Polresta Tanjungpinang Hadirkan WiFi Gratis di Pos 91 untuk Pengemudi Ojol",
-    "en": "Polresta Tanjungpinang Hadirkan WiFi Gratis di Pos 91 untuk Pengemudi Ojol"
+    "id": "Ojol Padati GBK Usai Konser BTS Hari Kedua, Arus Lalu Lintas Tersendat",
+    "en": "Motorcycle Taxis Occupy GBK After BTS Concert Day Two, Traffic Flow Stalled"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "KepriDays.co.id",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1VXbGxVSjNDSGRlYnJ2dmh0MmlyMFR2TFdudWpIMm5IRndEUldNcWgtUVNDQk9oWWtYLUtORmE2WmxtMnpfQkJ2UVpvZWRvb1hncFczM3hza2ZjVV9CZWJwWFdjNTdpY3hGYlphVFVRRTIwSzM4c2g3NmNUcm9sdFRGRGQ3VHNiMDl3MktTY3RpZVZxVldRTjVsdlBFYzhTWGRjbk95Z0xQNVhhc2dLRExQUTd6TG1Wb3pEZnJ3?oc=5"
+    "nama": "SINDOnews Lifestyle",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0VleW56d2ZPVXdGano3bE1uQlROSDc2bjlfRDh5TS1Pbk9GWWd0alhTaVoyRU4yTEFDeERjeHg3N1dOeWRzXzdjU3lVa2JmSXFiNXJRamdyTVZjYV9uVV9WYUhTZTZ5SkEwb1FraXVxSGotX0dtTl9yai1uX2NqOVB1MUh0Y0hEUGc0YWhIRWJzT1NtQXlOempwaVJtZVdLVUZtd1lndTZXbTNUQ2gwd3Bjc1RBaVZhV3lIUElVdkJfMjE20gHKAUFVX3lxTE1OQTdkY094djhlOFFTVzRFVzJwM3BBcUZkdEJObGRtelc5Nk5BV2E3NkNJM3Vld053cDJvbFZZVlBZNURDYnFMWlJXbzJLWlBWbkhHSktnTHFWSmQ1UDhjNThYOGVZR1JGUk1aUlpPeUJocERfMU1qVnBmaUFXdVJlano4ZlUxTGtUZGlrVlVYSUZxYkVxT1h0VGdlVE9NSUVrX1ZRc3F2aFJSaHA1aWdmWlVRMm5sU2ZzTXpfaFZwN3RraWw2RGZTbGc?oc=5"
    }
   },
   {
@@ -242,6 +276,91 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T10:04:48Z",
+   "media": 1,
+   "judul": {
+    "id": "Mantan Pejabat Telkom Didakwa Korupsi Digitalisasi SPBU, Negara Rugi Rp322 Miliar",
+    "en": "Mantan Pejabat Telkom Didakwa Korupsi Digitalisasi SPBU, Negara Rugi Rp322 Miliar"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Hukumonline",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjJrLXdsbGt0WFphR1k1TUhVTUZZNHc5NHk1WFd5OXdBSTg1c2FyYjJLdnNZUDRlZTJPS3IwbmsyWUxuOFJwVEY1cUM1Qm1POFo2SXNJLWJVZkR6ZkR1NnZNVGxqeVA2ZktiaVB2SDhHOVZtNks5dFNNcV9CYlg4czNQMk5UekUzTUxSN2tBUUNKUGxtblJfcnVVSTNBQUlBUTZCbnhEcU81SURidld2RkhlaERxU1hfX1V2TVkyUEJheDhiaFF5SldXXzlPS1BL?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T09:38:34Z",
+   "media": 1,
+   "judul": {
+    "id": "JPU Minta Eksepsi 4 Terdakwa Korupsi Pengadaan Motor Listrik MBG Ditolak",
+    "en": "JPU Minta Eksepsi 4 Terdakwa Korupsi Pengadaan Motor Listrik MBG Ditolak"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Okezone.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkFGTVllWmdqYXMwUDhZV1hieEtBTlBtQXZFZUN1eGVnc2hhYWJUaGVDZjBEVzhaSVZ5ejlDY3pfX2pGelBGMEdHTTdZRmdxU2stbjFNbWFJYm5Ucmx2cmNqazNaNGNRUkpKRy0wX0NseHRLS0dVcDY4YzQ5RExKbVlSaXpTa015MkdFWFlpYVo2eUhyVzBZdjV5N2dsZDQ4c1JEQUwxd1hGNkZkSEVONTEzSmlCb3BEeEJFSGJVcmotRHPSAcIBQVVfeXFMTzRCX0kwUXJYbkQ4ZzdIajdDY3FydTlGS2JKblFkNzd0UEQ1eGpWYXMzODg0MzdPaDJoRWZhNXJxMFR4cmZkNUsxS0VSeG43ZV80TU9XRS1XYklGb1Z5LUlfRHExbjU2NVJCenBiSVpJS1ZLR2xtUmEwbEVmRzVQMzZzX0g0aDJtWWlNMkhYU2dTX2RWLXNDbFMxU2J6ZDFiWkg0cFJoWHpJajNEZHJSY3VTbjFULTNMQkN1U2E0dGRwYkE?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T09:32:32Z",
+   "media": 1,
+   "judul": {
+    "id": "Korupsi Digitalisasi SPBU Rp322,18 Miliar: Nama Dirut PT KAI Bobby Rasyidin Disebut dalam Dakwaan",
+    "en": "Korupsi Digitalisasi SPBU Rp322,18 Miliar: Nama Dirut PT KAI Bobby Rasyidin Disebut dalam Dakwaan"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Jabar News",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMC0tUU5PbWU0am1qd196bXVNSUQ3MENNQkE4N21lNGVjSE5QMVdSX3hZcm8zbk9mb3NuWXlkMVJ2M21EaHZDWENFNm1sRXNvWXU1OEZsT1piQ2RYdUQ4UlhxUjZUVUpXTUh4dHlUYXRwNUE5YUdtZ1QzN2hORVl0NzA1NExZVUEyb3A4a3pwS08wN0Y4ZHUxOEVmNmlwUWphODFBaDE2TFdrQ2NROC0wN1lOMVVLeThVeTE0U1pKMDhPNS14MjZ0TFdn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T09:10:55Z",
+   "media": 1,
+   "judul": {
+    "id": "Aksi Sigap Driver Ojol Bongkar Pencopetan Ponsel di Stasiun Pasar Senen",
+    "en": "Aksi Sigap Driver Ojol Bongkar Pencopetan Ponsel di Stasiun Pasar Senen"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "TribunWow.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcW5CRjRJa2JIY1RnNTRzdzU3T1drTDlCSWFPaGp3TTIydmdGdThKTl9sRE4xb2U2REpzMW83QnFrcThNeXl2ZjdXZnBNVUZGQXBDdzRFb0dVX25Od3QzSGI0bWlZVEUtV2FXSWw2dUJJWXE5SHY2amhPcGdUNno4bkJzZUZ0TmFDaXhQVDE1ZTBSY2FnS1FVdzBVN3A5SUQyeWFuelVxRlRBZUhEQVZuUw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T08:39:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Korban Kebakaran di Jakpus Mayoritas Pedagang dan Ojol, Penjual: Entah Modal dari Mana Lagi",
+    "en": "Korban Kebakaran di Jakpus Mayoritas Pedagang dan Ojol, Penjual: Entah Modal dari Mana Lagi"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNlBxcGFtME9RZ1ktSEt6QUpiOTl4QTVCSE5QUENuV3hIYXE2Q3lCLWJvNWRRM09uTHJiZGg4WGRTbHhCVlBrbS01T3QxTGZRN3BsYk54U0NoblVWeUQzQ2dQRkxVSUVsZVFEYW1FWjZqOUFMMGJCeTRXOXZqQzVhXzFpME9IWFJxejdhOGNBSWpvRTZ6eGxjNERXWlBJdGFMZmVFWEZyOWxwdDFOSWprOFdUeXROTUpIdFhjR3FCMWxmUl9aZHNTWGN0cmpHZmZMelZoY2V0VTk0MG9iQThv?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-29T07:42:00Z",
    "media": 1,
    "judul": {
@@ -272,23 +391,6 @@
    "sumber": {
     "nama": "Bloomberg Technoz",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1wQnQ4Rm5pRFNuUkFwclR5ajNfYmNmc1JwWG1ZOEtMczZwcks4bW1McnpGb3ZWR2puSEJWMWF2VnhvdkN1b2JDbU0tZ19oT3p1ZWoyTWFQMFpWTW1lR2lkM3dDVzhMMUVsZlpnS3JHXzQ4SFlZZmdqa1k4Mjk1X0t6LWtOOUdtYU9iSlV0TFlMRlJqR1E2VU9HX01ic1NDUWJsem84VG83N1d4VFE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T07:30:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Jaksa Minta Hakim Tolak Nota Perlawanan 5 Terdakwa Korupsi Motor Listrik BGN",
-    "en": "Jaksa Minta Hakim Tolak Nota Perlawanan 5 Terdakwa Korupsi Motor Listrik BGN"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdTVuN1luRml3b29xRzNHQWJtVlVHUS02dXZBWFhZdU5sNy1SUkdNSE5jRnVPdkY3RW0tUDRpN084MS12R3Itc1dBeUFINzJXOUswcGZBNHFfRU5LRGx0UTZOVTJpN0RFanRFQU94STRMYkNYLXI0dVdFZjJycHdNMHZmZW91QjdsTjBsZzN1YklHM0t2RzNZQm5zb05VRVppVkhlNnFuaUkteFlqSjlxX3FJUzBHLWdhNThybkpSTVZmV2Jua1EwTA?oc=5"
    }
   },
   {
@@ -344,87 +446,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-29T07:02:04Z",
+   "waktu": "2026-12-29T06:23:00Z",
    "media": 1,
    "judul": {
-    "id": "Viral Aksi Sigap Pengemudi Ojol di Stasiun Pasar Senen Bongkar Dugaan Pencopetan Ponsel Penumpang",
-    "en": "Viral Aksi Sigap Pengemudi Ojol di Stasiun Pasar Senen Bongkar Dugaan Pencopetan Ponsel Penumpang"
+    "id": "Wali Kota Bontang Ajak 350 Pengemudi Ojol Disiplin Berlalu Lintas",
+    "en": "Wali Kota Bontang Ajak 350 Pengemudi Ojol Disiplin Berlalu Lintas"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "TribunWow.com",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY0VKYWpjNFlKZDQ2c21zd0pVc0I0LVp6bDJBejRDY1lSc3pwRG1RMmVkWDV0ZzJrQkFkdDlCelFlZ3lmRnpkVzBiWEhfZDN6TXY4OHZUV2kwcjFDemtjV21vbFBZczVsNEZnUTJjcEJyTVNDVE1kU0tQTnhDWHVYc1dZQzRPTTJnR1hjMVd2dk1HOGI2NjhNVFhtUjBBZW9nS2RZNXVsLXdQbVYtS01MOFJrVEp5eERSc2xXdUFyRjRjd2FlUF9COTVoMVZMeW90amc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T00:13:04Z",
-   "media": 2,
-   "judul": {
-    "id": "KPBB Dorong Efisiensi BBM dan Percepatan Kendaraan Listrik",
-    "en": "KPBB Dorong Efisiensi BBM dan Percepatan Kendaraan Listrik"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "MediaKompeten",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmZTaW90MllsZUJQdGp1alN5a3hWdnIwb1hjWnk1endOWmVJeTZ2WTFzZlBGUjBCejhsSWdiM1FlX2k4cENWcjRmc2VlaXRCWGJ1cnNFMHdRc3Q2Q3pMdGkzdUJIV2tMTkNrS0g1U0JfTmVvdXZr?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T06:10:03Z",
-   "media": 1,
-   "judul": {
-    "id": "Foto : Paradoks Ojol 8 Persen: Potongan Turun, Kuasa Tidak Berpindah Halaman 1",
-    "en": "Foto : Paradoks Ojol 8 Persen: Potongan Turun, Kuasa Tidak Berpindah Halaman 1"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVZSd3BrVHkyS1IyRzBiaVF1Wm8zdUlId1FhYmkzUEsxNkxfSHBhSmh3TG1TNUFaRXE4UFpjeXVkdTlraWYwMWFieVZKbzIzbG5IQWRPVWtXbWxoM0NnNUc1YWtfaG9PWkVGY1lRTDZwakN0TExsUng1YXVOQ3UtRlFVYnpmYk1OSDRHSjV1Q2UxR0xfYzNYNDNmcDZjTWRZX0FqS3I2NUlRUzZrck1keFU4S2NQUVJEaDVF?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T06:08:08Z",
-   "media": 1,
-   "judul": {
-    "id": "Wamen ESDM Pastikan Ketersediaan Listrik, BBM, dan LPG di Gorontalo Aman",
-    "en": "Wamen ESDM Pastikan Ketersediaan Listrik, BBM, dan LPG di Gorontalo Aman"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "gopos.id",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObVFlMmpnOUYwNi1ZV1pOWkZYUW5LVmc4X0RwUENhOXQyZWR6TTVoS2hlc0JRaFJvbHNCZlk3Wk5VazhBaV9hXzFvbktaNVZ4bEh6VWI5LUhRWmsyTVc4NDdLbmk1cDZqeGlLeHpTTVd0WjRFTGdiV2xabFZqMmh1V3FzU1E5VVZTVHJ2RFlfeUx3Zw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T05:28:20Z",
-   "media": 1,
-   "judul": {
-    "id": "Peduli Warga Terdampak Banjir, BRI Cabang Dharmasraya Serahkan Bantuan Sembako",
-    "en": "Peduli Warga Terdampak Banjir, BRI Cabang Dharmasraya Serahkan Bantuan Sembako"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Metrokini.com",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmFSYXBWSzJPYTNTWWNUejA1VGowdWRSZks3N2pxRGhjTXZqaU93b0RYcmNZZ1JnUzl1Q0RFX3QtZDAyOFZTdU0zYWM4WUVIMV9VZ0VGT0NsaGlnelVuX0ZpUXZyTkk0eEhpVVYxWGZlX1FxbEVfT0MtT2c2T20tUVBOTmloSzhyOFFHX1otRmhRSFAwWDZ0VUdLbktSR0lyM1hvV0EyWE1Da0dramc?oc=5"
+    "nama": "Media Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW1BRkhScEw4MkJTSlNGakhlUFJpVkFINGsxWGtmMGxzc1dPRFlBR2NqXy0zRjItYk0yZFhndlpqVFVsQmloTnE2M3c2aExralc3XzE5bUJTVmJpZjhfLU1Vb0F3NTVaTHdyb1YtU3hCNC1BWFJkTFVVZWxqdENBM3l2TkRoaFp4aHQ1eHF6TmE2X2tadUc2enBOTE00bDg5cmxmamU1elpPelNyM1E?oc=5"
    }
   }
  ]
