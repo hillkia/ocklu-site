@@ -1,5 +1,5 @@
 {
- "w": "2026-12-29T12:20:59Z",
+ "w": "2026-12-29T13:01:50Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -34,6 +34,23 @@
    "sumber": {
     "nama": "CNBC Indonesia",
     "url": "https://www.cnbcindonesia.com/news/20261229075729-4-797929/resmi-daftar-harga-bbm-di-seluruh-spbu-ri-berlaku-29-desember-2026"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T06:43:41Z",
+   "media": 5,
+   "judul": {
+    "id": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'",
+    "en": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Koropak.co.id",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdTNnYTBLQjc1WmNVa2ZuS3pIQkxldmQwNXNfZWRCd2xEaEdoSGhoMGpWdTRDb21rSExxUHpFdGdpeWhiaDI2NXhsSmFWajNqYlpCODc0OVJvSXh0RE41UzhnbmZHdkVOZ0Z2T1BXRG1JM3JVa3RKRHpWT0pmTEV3QU55VzBoUmR3R2F0VXFvenhuWWVtZXJoLWx1bkxiQXRXOVdkUnlMaFJvZ1BiZm9PZnJDcmw0YWRLY1BTVk1Oc9IBxAFBVV95cUxPbkhaS1N0QzdVVk14TmFYak44dlNuRVF4X3JvR0d3WDJvMnRZR1VpQVlWc3BJeEdhVGIzQnFDTnltREVBeFhrV3ZBUlgwYS1EOVZLdlF6TDJ2alA1Rll0OGcycEVwcDk2WHhZb1p3NVUycVl1RFgzbktQWTBNY0ZsNElER3B2WUUyLWlMeDYxNllUdGVVd2w0bzhLZnZXYkRHRXNEVTZGZ1k4TXBENHFtcElfaUNFb29qdzNQVEx6cmpyRHM5?oc=5"
    }
   },
   {
@@ -174,19 +191,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-29T03:53:36Z",
-   "media": 4,
+   "waktu": "2026-12-29T11:16:45Z",
+   "media": 2,
    "judul": {
-    "id": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'",
-    "en": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'"
+    "id": "Polda Banten Ungkap 6 Lokasi Tambang Ilegal dan Penyalahgunaan BBM Bersubsidi, 7 Tersangka Ditahan",
+    "en": "Polda Banten Ungkap 6 Lokasi Tambang Ilegal dan Penyalahgunaan BBM Bersubsidi, 7 Tersangka Ditahan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "SINDOnews Daerah",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaHJHeldjbzk1SUpuQ3IyNE1jZm9tQ0pOYzhwME12am1uS01RUGVaYWFDeVlVS0N3ZVIzMUE5QlhjVjlNYTlOS2tfTWVrbUZvQ0hOQXoxLXg1S3dOdXpoRWVfTFFiVTI3TUFkekM0YnFybzFVYmg2NmREX0JfcUlQampZS21ISWRzRWV1eFFqMWI0cEZ4dV9nb2RHYVRMTWVFbnM1VG1LM1R2ak9IZWRIMTU4ejVnLTNscUdzRDU0dE1KXzhsN2ZVOU5rbGRITUVRT1pWTEhISnc2MGVnYklqYkxBQ0pSSUdUS3fSAe8BQVVfeXFMTXRJT1hJVjdlU1ZkSTFuVmRpd3VtZ3NsNWRmUmg4bjVzVG9SV3Q4cWRoU3VHOEdPTUt5SXRyRjhLZU80QkVoVzMyajhRRmNrRzIxd1VNSWtnYk54WEdiY1hsRXEtZDNqczhvWHE1OVdaekFyNGcxZkdlUTRSck1hZzZHaVh0UERkQUZuMUxtcld2Q0pwWW5aLXlkZmF3ZGg0U3R0SmVIRk1jdFNVRkd0aHVXY3pySmJWb2dmM3duYnVhcVlYTjJSa1JGak9QVkFWcEVhb05iSGVRWXkwZGNiTEtyMDg2NkRzRkdaUHUzS1U?oc=5"
+    "nama": "Samarinda Pos",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY1p1dGZSaHNfczdjVUpfYWhHWFBLRXBONVpoYllGTC03c2dCdElRRU9iOW85dzhLMkRsNVhlQ1U3Z1REajlEdjR4dy15MnRvV3Jyd0tRTWhzYjB0U1FCNkNIZXNMSlB3aHhCeW1yLVlnaG14VmtaczJ4RkZiV2pybEY3VU54V1hXVVk0aGlXZVh0Q2dPb1VHQ1IwaXNOSnp0MXJhWURaR1NuNjA5ZXMwNXVDdHlpSFpTR3BLdGIyMU90MHB5aGNiVFN5LXVvZl9ycVU1ZkV30gHbAUFVX3lxTE1VWTBNTzVfdm4xeHAwdE9XdFRDUExFUXhyRkk1ZHUxRV83Rkw1Vi1yY3BLMFhkcWFGSUs0VGFleWpIdWtUSi1KTjl1bEszTUxwMmlPa1NnOURYTkx4bkZoZ0ZmT1BIVldQUkZ0cmhvTkl6Um13NFVpZVpKcDdwbTRMeFhCMlQ5eHNRY05VNnhwc0pOVlcxd1A5MFFLUTZKbV9PdzVEa0FzbkoyelhfdDBYdTFQNjgwZElILVYwT1c1MXI3dDJlaU5uUy1xSFJHWnVpME54ekFoSW9kUQ?oc=5"
    }
   },
   {
@@ -276,6 +293,57 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T12:02:40Z",
+   "media": 1,
+   "judul": {
+    "id": "Perhatikan 8 Hal Ini Agar Pesanan Ojol Tidak Dibatalkan Saat Libur Nataru",
+    "en": "Perhatikan 8 Hal Ini Agar Pesanan Ojol Tidak Dibatalkan Saat Libur Nataru"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "JPNN.com",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRldpZVRBT3BlTjRUcjF6MjVHMmdwU3BTZk9nZzhlWFRKaEhoN2JFbFVEalVCMm5qdzkxU3E3RVcwNklXOUVQYzhzaGxoWGd4QVF3SkgxN2h5ZFI2enRXMG9hM1h3V25NNDZBdmNZd3pDZlg1QkdWMTI4blJVQlRJcmRpSjNocXBnWlZSaTRqMjVHZll4aTBHV1VybDNSV2xn0gGjAUFVX3lxTE5YSFdyeWlDaTZobkw2TjNqeUFxemMxZ0tFUXB6ZG4xT2I1eFhfT1RWTGV2dkcxVkZiRlVfVkRaRFQzZ0d3RTdwRzhsNVJSTHlOZVRHT0pKc2NTUDZMaGY2SGpiQ0JET3I0TmlfUTB6WVFmd2k0ZGhxbXRnMnFuOGZZSXA5cmhrYVByRjFGUnNfdFcyUW8tY3pRLWw5Vk9uR3lBT28?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T12:00:26Z",
+   "media": 1,
+   "judul": {
+    "id": "Pengemudi Ojol Tetap Berjuang Layani Penumpang Selama Libur Nataru",
+    "en": "Pengemudi Ojol Tetap Berjuang Layani Penumpang Selama Libur Nataru"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "BeritaSatu.com",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNjdzTlhTU20wU0ZxRG9rVmhMUUdiTWhxY1RiMFR0d3BHcG05bV9qd3NRQnd0eERLY3hGNjhfYjZxYm05amVvTTZnWC1NTTFWWG5zbVV2LWtKeW5iYWF6QVJONFFQdVN1cDZoZFNnY0cyNzlhZHU0WkZvN2RKTG84cFdlQ0RHZU4xendONTN6bDNiMU5CZllFRW03TmVpVFBiNnNyUlRScGdNOTg1WHc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T12:00:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Potongan Grab Gojek Sudah Turun ke 8%, Respons Driver Ojol Tak Terduga",
+    "en": "Potongan Grab Gojek Sudah Turun ke 8%, Respons Driver Ojol Tak Terduga"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "CNBC Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVVvcVQxTU9IODFSWFpDNnpYdFdBUmZMal9ha3g1aXdoMzJzN1JKUXo4QWtYeW9wSmY4aE5rSXN4SWFveU5wZW9Yd0p6UHlYV0tNRkNIYUpJZkdtekF5U1FDMUZjMTBTcnd3TkJMR0dvbjJrWTBUal9fOEpRNVBqUXJGU016T2lUYldnQ0tXVFZqV1NKSXI2UjVNSHB4dnZHdXJQa3FXY2tVMUJCaXNFYlR2VjJEWWdoMHkwcjkxRGFYYkVOSU93?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-29T05:56:24Z",
    "media": 2,
    "judul": {
@@ -306,6 +374,23 @@
    "sumber": {
     "nama": "gesuri.id",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLXBwN2dKS0RDMXltc1NyZDJ6RlpwcGVyTHI1VThBNC1FZ29qY2h2YW1vdEdPTHJ4TmlBdkwtSlJSX0R5MERoSDN3MklHSEN0c3hqSVlCcGoteXJ0Y1lxOG5RVmNpejlnUmFyYlFoaUFrdUkyT1g1RmFPT3U4ZklQOG9mZUtkTzlUNVQzRnpRa2drcW5YYjVfUkhKcUhVT2VEZVhQYml6MmVfYjZPbjNEX3prbV8tTUl1TUpVam1weFBtSUnSAcgBQVVfeXFMT2lpdjUtMkZmNVpVYUFPSmRQN1daUC0wcGhIQTRURmJxQkdoMlVZXzJHWlkxY1Jjd2YxcEZUNlJ5OFFGanY4akNqWEplWF9nb01BcFQtcE0yYVc1MG10d09nZUNmRXdSelJXSF9zcGxuRUVPazd2cUlDSG40WU1mLURQejR0Z0w0SmJ1QTB2WVNhNF9lX1o2R1FOR3VVeXUzdTV5OGFVMkJQNEhNYnlSUFJmdzNTdm01a01kS1ZyRFQzTlVGMUVpLWU?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T11:40:00Z",
+   "media": 1,
+   "judul": {
+    "id": "ARMY Pilih Transporasi Umum Usai Konser BTS, Ojol Mengeluh Sepi Order",
+    "en": "ARMY Pilih Transporasi Umum Usai Konser BTS, Ojol Mengeluh Sepi Order"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Medcom.id",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUS1FT2YtNm9hYW9fM0lNSkpndE0wNllWTUtuUlExR21nYTdFV01Kb3N4dXhoQXl3cjhRdmVsUHU4OVRleG9jdF9IN2l6UWV0WFJHeUlaUHA1RTM2cWlBQnc3eno5RHpCUE42cFY0SEo0b3l3NFZPcjUwMUp2WnB1ZEQ2TFV1OGFxN1d2LU5uby1QbDlZdnEzX2I1ZnB0VFZRaEpaODVRaEc1UFBXUmpMRm1veW1NdWs5YjVrUw?oc=5"
    }
   },
   {
@@ -412,87 +497,19 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-29T09:38:34Z",
+   "waktu": "2026-12-29T09:59:05Z",
    "media": 1,
    "judul": {
-    "id": "JPU Minta Eksepsi 4 Terdakwa Korupsi Pengadaan Motor Listrik MBG Ditolak",
-    "en": "JPU Minta Eksepsi 4 Terdakwa Korupsi Pengadaan Motor Listrik MBG Ditolak"
+    "id": "Sebanyak 221.920 masker wajah disumbangkan kepada anggota serikat ojek motor di Kota Ho Chi Minh.",
+    "en": "Sebanyak 221.920 masker wajah disumbangkan kepada anggota serikat ojek motor di Kota Ho Chi Minh."
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "Okezone.com",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkFGTVllWmdqYXMwUDhZV1hieEtBTlBtQXZFZUN1eGVnc2hhYWJUaGVDZjBEVzhaSVZ5ejlDY3pfX2pGelBGMEdHTTdZRmdxU2stbjFNbWFJYm5Ucmx2cmNqazNaNGNRUkpKRy0wX0NseHRLS0dVcDY4YzQ5RExKbVlSaXpTa015MkdFWFlpYVo2eUhyVzBZdjV5N2dsZDQ4c1JEQUwxd1hGNkZkSEVONTEzSmlCb3BEeEJFSGJVcmotRHPSAcIBQVVfeXFMTzRCX0kwUXJYbkQ4ZzdIajdDY3FydTlGS2JKblFkNzd0UEQ1eGpWYXMzODg0MzdPaDJoRWZhNXJxMFR4cmZkNUsxS0VSeG43ZV80TU9XRS1XYklGb1Z5LUlfRHExbjU2NVJCenBiSVpJS1ZLR2xtUmEwbEVmRzVQMzZzX0g0aDJtWWlNMkhYU2dTX2RWLXNDbFMxU2J6ZDFiWkg0cFJoWHpJajNEZHJSY3VTbjFULTNMQkN1U2E0dGRwYkE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T09:32:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Jalan Gatot Subroto Macet Parah Jelang Konser BTS, Ojol Tawarkan Jasa ke ARMY di Dalam Mobil",
-    "en": "Jalan Gatot Subroto Macet Parah Jelang Konser BTS, Ojol Tawarkan Jasa ke ARMY di Dalam Mobil"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmh4YnpKUjR5eERxZUxKbDJaNDdoUk9sOXlYVktrdkpGTDdXeUtJNWxBVGQyc3hnaXgzWVl5STZnRE1McEhIcXZFSk82QmNaU2RWdlI1MWY5VlFnYWY5aEQ4ellQeDBHdzYtUnJKNFlGcGhFMzQwaE1Pb0JrM2JMODAwWHlUejNzeGc2YXpZejlJQmxHaTN4VkRPTTlRY3lwd25QV1QzZXNONUN5R01pNVFSY0ZOQmJheEZ6TkZVd1o1QVlJWmc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T09:31:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Resmikan WiFi Gratis, Kapolresta Ajak Ojol Jadi Mitra Kamtibmas",
-    "en": "Resmikan WiFi Gratis, Kapolresta Ajak Ojol Jadi Mitra Kamtibmas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "RRI.co.id",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSDE4cVhIX1NDdDgzSjFWbjMwaDVaWGxjVlVXNzhoVFlnQ3IySzlpNjlhTzctbmZhVEN4MndTd1UzYng0LUJNa1VaU3pnN2xQUkxBUHBMOUl6bUZHNUxGY1hqWGd5YVYzVUpoUlM4YXlnb3BVSk1qeEdIdU4ydkFIRzkzWjVCaEhrLUVSNVp6OUNNYnBYQUJ4cWpoV2JyeUlTOGVIZzJzLVJmU1J0UndkWg?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T09:30:10Z",
-   "media": 1,
-   "judul": {
-    "id": "Kasihan! Ojol di Jombang Antarkan Pesanan Mie Gacoan 12,8 Km, Ternyata Fiktif",
-    "en": "Kasihan! Ojol di Jombang Antarkan Pesanan Mie Gacoan 12,8 Km, Ternyata Fiktif"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "detikFood",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVp2R0JlOTBYZDRGZVViMlpxd1pob0JHUERJR1Zoa3dleTVnMkpOTm1sV0d1ZHQ5emFSd3pXbEJFWlFMWEhxQTdkTXRiQW1MZ0hBRTNzcDRHRFV5WGhYdmtxQzAyOHM4X0pqc0pTWlBnQ2lleVpKX1pGaWJKbC10ZkQ1MUVHZy1KXzFFT3FrTlUzZ2Z0YnZISVhUS2tfNDJrNDR2VjFscFN4YlhSRkJ1a25uNjlKYXlJZmNLVmFn0gHDAUFVX3lxTE1KR3BaN2UyWmdBcVdvZFMwVmZXNFk0TVltYXBzaFBnVGJEWDVCcXE3Q2k0NWhDZURHZmdUT1J6ZVk5QTVjMWN3OG52MTBROVNSYWloMnl1NEg4MXBjdndsRFNVazNUOFN3eVBROEl3WkUyNzNIV1pRSDVTZ1NLQ19CRFhRVHROQWZ0UkVoOF96QnJHS2hncElzcnNvRHE3WGhtVHZMR2FhT0d1eDZINVBwMklmenBtbXdhSW9xWV9pYUVUZw?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T09:10:55Z",
-   "media": 1,
-   "judul": {
-    "id": "Aksi Sigap Driver Ojol Bongkar Pencopetan Ponsel di Stasiun Pasar Senen",
-    "en": "Aksi Sigap Driver Ojol Bongkar Pencopetan Ponsel di Stasiun Pasar Senen"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "TribunWow.com",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcW5CRjRJa2JIY1RnNTRzdzU3T1drTDlCSWFPaGp3TTIydmdGdThKTl9sRE4xb2U2REpzMW83QnFrcThNeXl2ZjdXZnBNVUZGQXBDdzRFb0dVX25Od3QzSGI0bWlZVEUtV2FXSWw2dUJJWXE5SHY2amhPcGdUNno4bkJzZUZ0TmFDaXhQVDE1ZTBSY2FnS1FVdzBVN3A5SUQyeWFuelVxRlRBZUhEQVZuUw?oc=5"
+    "nama": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXhsU0lXUHlHWVlOYjRaeDF1OWJiamhMeXNFdFp2bkJCSUlqbXRZdmMtRk9XMFQ0bGljeUhVZlpmVF9RUUQ3N3l6S2Q3Y3JaZ3dzZW5iODh6TlRnX2N4U2pXbUNJMnpDcC1HMGJMU25oZHhCUHNQem01ams3dldsNWc2MURIUFpILUNKeWdMbkxGVWloUE1QV2tR?oc=5"
    }
   }
  ]
