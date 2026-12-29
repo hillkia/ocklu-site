@@ -1,7 +1,41 @@
 {
- "w": "2026-12-29T00:12:36Z",
+ "w": "2026-12-29T00:37:17Z",
  "dari": "Kroog",
  "berita": [
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T14:51:06Z",
+   "media": 8,
+   "judul": {
+    "id": "Pasokan BBM, LPG, dan Listrik Aman Selama Natal, Pemerintah Kini Fokus ke Tahun Baru",
+    "en": "Pasokan BBM, LPG, dan Listrik Aman Selama Natal, Pemerintah Kini Fokus ke Tahun Baru"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "MediaKompeten",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR3U4cVRvRU1HQTh2Qlpoc3hVemVkT1J0dEZ4bzdya28wVjBSbERkcHdzYWpOTnNlS0h2bVFROFRpal9kakdRdmxoTXpiQlJ3V0VJVll1TzRFNlR0SzhkeG1VNFozTUNEY1VLVlVDMA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T07:33:45Z",
+   "media": 10,
+   "judul": {
+    "id": "BPH Migas Pastikan Stok BBM dan Energi Pembangkit di Jateng Cukup Saat Nataru",
+    "en": "Oil and Gas Board Ensures Fuel and Power Plant Energy Stocks in Central Java Sufficient During Nataru"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Energy World Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGxqTUVYVU9CZ3FIbkNUTHBOSUpCb3pBXy0xNlc2ZDMtdnUtcndHa0NzY3gxbC1MR1hZb0FYU0NQVVAwdzdCV0pySnFwUzZlRWhrMzJFTUZsSGtFZXdla3hLbGkzYXhBM1VCUEh4a1N1ei1la044dmRYbzNRSGVzYWNXQ3N6ZTFHQ0NTY0dIeUFvUzB2VWVwbmg5RkM5MDJ5SzZlWXQxbDdxSW9vbnhtQTBKa9IBuAFBVV95cUxPSGpNRDN4QWtqci1YVWlnZW12RW4wQzRLSmpsQ1lOTTBRZEZjU2dqcGlDbkFJampjQllOQk9KZ1E0b3pjbUFsM1duT1ZJS3hYTFNnc2Y4ZVNramNHQlFUd2JvcnB2VGVmUnVIY3Q3R0dSZ0pjTHBPZHp2aTJ0cU5IZnV5Z1ljM3IwTDh3Ykk3dTFLYzNCOVZMOFBtR0tiTmphclpmR1Q1TVFpa29QdFFCVHZtRFNWR1Jf?oc=5"
+   }
+  },
   {
    "jenis": "berita",
    "waktu": "2026-12-28T03:21:33Z",
@@ -17,6 +51,23 @@
    "sumber": {
     "nama": "Suara.com",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZC1KdmxVNjBPeGs1VFVmNTR6eWF1SXNCSUdJMm1xVXVNWnhZNHFfMXNqcXk5eTBoSS1obkZBQmpuOTJzcTBaZGF3R1Y5WmhwQTRLVWk4a0wtWTNLemxpRjhNMzdxbEdHREJsRkl3TlNmWFYzV053MlZLVmM2MkdWLWVSLVlMVWthcjFobUlfRlJHc1BDSUdCcE9ua1o1UG83a1JxU1ZBekJnY3pZMTFLRHBUeGFqYjd1c2dqZW4tWGJ2c3lzMEpPR3FNT2h6S3JweWN3ZXJlY2rSAdgBQVVfeXFMTkdSSV9SazN1VkVkdkRWQWYzdnVGSkJ4dTVsV0xqaWlNbWpERjFQRXJDRkRhdE1ZUkg4UkphdW9VdDRiUFNZX29yMFd3bS03aHRoWGd4N01GM2FuTDRkQXNfN3l3ckxQaEdITy1Hb1F0WldtQUcwaU5hQV9TQmxnb3lUc19CT1NUSURVbEF0azZtYWJlMHNpMGxVb3NuR1RBbXlVbzBMeFVEb3c2RDkxX0pveENzbmkxN2trWkh1dEFWR01wWTI2WVd3SjBTSHlLSTdMSXQySVFL?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-28T11:29:00Z",
+   "media": 2,
+   "judul": {
+    "id": "Airlangga: Belum Ada Rencana Ubah Harga BBM Subsidi Januari 2027",
+    "en": "Airlangga: Belum Ada Rencana Ubah Harga BBM Subsidi Januari 2027"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "https://feedberry.com/",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUpDVDVjeFBnOW1OaWFXQ2FvaV84bDFxWjdCXzJLSmVTbElrMUppczFtaktrOEFLejBUMGlzR18zOEFYUEJteGNZR19xdVZEdDlxZDdfWkEtc3g1V2tmT1lvUDM0SGFmNjJJNmhnS01FV0ZCZTVHdWJuWmM1OFd0Smo3SlZqOTZFNDhjcWpR?oc=5"
    }
   },
   {
@@ -55,53 +106,36 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-27T12:46:01Z",
-   "media": 8,
+   "waktu": "2026-12-28T14:30:00Z",
+   "media": 1,
    "judul": {
-    "id": "BPH Migas Pastikan Stok BBM dan Energi Pembangkit di Jateng Cukup Saat Nataru",
-    "en": "Oil and Gas Board Ensures Fuel and Power Plant Energy Stocks in Central Java Sufficient During Nataru"
+    "id": "Bukan Semua Pelanggan, Kenaikan Tarif Listrik 2027 Diusulkan Sasar 13 Golongan",
+    "en": "Bukan Semua Pelanggan, Kenaikan Tarif Listrik 2027 Diusulkan Sasar 13 Golongan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "MediaKompeten",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdDNuOWhYMWF1VUpKTlp3Q2FhanludWUxNWRvbkRRaU9aNVNfZjBKWEJKSm9rem9uLVVuNTZkRVJ3ZlRYZHhYcnh4THZkaHMyR0FQNUZFTGhoMlRkcGpSN2dkV2NEZWJ0MlVhMVpFVXA?oc=5"
+    "nama": "Warta Ekonomi",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTG44dFZoV3ZKVzZWUzU0TnV0N0gzRHZ3cXA5YVlJd28wbmpUejZicE1BajdxRU9ESGk3X0s3ckZldVNGRi1OVjhYWVFEOXY4My1KdnpYT2NzZjhTWWZ4ZXNEYmxqZVZjenV3SW52U0pVSllsa2hlVTRIUDBkU1RvVHRXNjVIcGJmZVFrV2E0cUFHcU5DU2lRMUxHaDNGSk9nV3dnbFV2a2JLTVU0YlFhanQtR2ZZZ9IBuwFBVV95cUxONGVCYW50QkMyUnNWa1ItWHR0WTRUdHplN3c5SUhfdkxCOTVFNzFXWU5kWjBtalZ4cjF1amt4MjAtT0JEMi1jNWM2NGk4VVFlZV9saFp4NWZtZmZiSi1HRmY0bFN0dmpsU245a3RvY2RJSHVMWWc3dlgxMzRvTVh4LXBCeEdDQkE4SkdKWEx6NHp0Zmd1WDhwaUc3OGExWHExRlhoaURMd3pGQXRQNUV2YTRDSmxtamhzVEgw?oc=5"
    }
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-28T05:54:00Z",
-   "media": 2,
+   "waktu": "2026-12-28T12:19:38Z",
+   "media": 1,
    "judul": {
-    "id": "JELANG TAHUN BARU 2027, POLSEK BOJONGSOANG GANDENG KOMUNITAS OJOL PERANGI MIRAS DAN NARKOBA",
-    "en": "Ahead of New Year 2027, Bojongsoang Police Squad Teams Up with Motorcycle Taxi Community to Combat Alcohol and Narcotics"
+    "id": "El Niño 2026 Menguat dan Ancam Picu Banjir di Amerika Selatan",
+    "en": "El Niño 2026 Menguat dan Ancam Picu Banjir di Amerika Selatan"
    },
    "isi": {
     "id": "",
     "en": ""
    },
    "sumber": {
-    "nama": "SUARA PAKTA",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMjg3aVh3ZGREajRmbTZvZVV2ODN3Skt0UGNuZGpGcW5fcmFMc2JiNWVYdEhkTHh3ZDE4bllabzdRM3pqSnAyRHNLSXM3OU96eEVUeE95VzJacTk4Ry1iTzJibkpDejNpSFBHX0IyakYzM0EwUEtCMEp0SGxwY0x5RkFR?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-28T04:19:18Z",
-   "media": 2,
-   "judul": {
-    "id": "Bubaran Konser BTS di GBK: Ratusan Ojol Padati Lokasi tapi Sepi Penumpang, Penonton Keluhkan Tarif",
-    "en": "BTS Concert Aftermath at GBK: Hundreds of Motorcycle Taxis Occupy Site but Few Passengers, Audience Complains About Fares"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "MerahPutih",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb2ltdXRSR05JUzNNN0FpSEpKVHBIVHI0endYalFLaWQ0cFY4OEpnYS1GZzVNM0JrbXB6RkoxQlNBNlZpdkUxTXY1dnlxRjcxcXd0ZEs0UW5SaXlLYldLUkd6RFR0anlTSXU4OXRsa0d0WTVVbkdQMGZNNDhwTTFQZGI1QUtaYlNTTDhWZHlpVXVKUdIBkAFBVV95cUxOU1A2Y25uYkMwanJfMVMwWFJoNy1rY1BlbkJhNk5OZm5ZdzBpRVNMX1d4amFhbVZYUUxNdFA5b3d0V2JxMkxIdXV0OXV0a09Lc2JfUGJwb3VEMkhLUnRLTUVaUTJyNDlxR0pKelJ4MkpUVWt5YWNzaVJzTnZlR2l5dmF4RzhYTGx1bzFfRy1mOW0?oc=5"
+    "nama": "BeritaJejaring.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82ZVNIaFA0TlJzaTVEbFEtejRaZWJNWTlNZlFMMTdVRjVnRnhrOENOZ2FpWjRZWUxXTWpmSFZCUk5qa2VHdjVDaV80TFZiRGtkXzkzY1NFYWNqSjRUdDRobnF2YTNqcVU?oc=5"
    }
   }
  ]
