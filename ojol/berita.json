@@ -1,5 +1,5 @@
 {
- "w": "2026-12-29T13:01:50Z",
+ "w": "2026-12-29T13:25:24Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -157,6 +157,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T13:00:00Z",
+   "media": 2,
+   "judul": {
+    "id": "JPU Minta Eksepsi 4 Terdakwa Korupsi Pengadaan Motor Listrik MBG Ditolak",
+    "en": "JPU Minta Eksepsi 4 Terdakwa Korupsi Pengadaan Motor Listrik MBG Ditolak"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "iNews.ID",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNVlfS1liSUt3aGVMTDBWMkFSTjAzaGEwcFBuTThkbkZsNnE3aURoWFFOM25ZWmFHNWdtUGcxY1NsVEtIbDh5dVRHQTFZTHBrVHc2VTJwQktqVW1aM0NaeExXdkY3MkNTRmJoU2hlRmhVNHVpOHd3OEpydUV1NXdweGZLZzVfSkYyRHFraUtrdEdfTkJKdHhzdi1mXzQxTGktTHp5bFNWUEJsUm52bXRrMGJRREFRQ3JSbTFEc0ExQjJqUdIBxwFBVV95cUxOU2VadHRWTkQ3RnVxN1QtT3NOMm9yT1FtNkZXYVVyTl9lQzE0b2ttTUEyMEY1UDVlNjZNNUFKNFdrMWRUS3BhZ0FzdzhEYTRZYXo5d3VGTm1rMkNkejMtYml1Uzltd0lSZDU2cnpRY1RtY1dGdkFhVVJSTnhGN0NuekdxNFJzTU10TFNONXlFNXFZbWdiNXExUHRzMEpzR1RtaVdpaUFlZzdzOFpJSG1WaFhvcUUxa2NMYURITzMyUTFPRy1ldlNR?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-29T05:20:00Z",
    "media": 1,
    "judul": {
@@ -289,6 +306,23 @@
    "sumber": {
     "nama": "MediaKompeten",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR3U4cVRvRU1HQTh2Qlpoc3hVemVkT1J0dEZ4bzdya28wVjBSbERkcHdzYWpOTnNlS0h2bVFROFRpal9kakdRdmxoTXpiQlJ3V0VJVll1TzRFNlR0SzhkeG1VNFozTUNEY1VLVlVDMA?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T12:09:48Z",
+   "media": 1,
+   "judul": {
+    "id": "Dialog Imajiner: Ojol, Komcad, dan Operasi Grey Zone Halaman 1",
+    "en": "Dialog Imajiner: Ojol, Komcad, dan Operasi Grey Zone Halaman 1"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompasiana.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVG5VQU9Uc0Q2U2h4c2lYX29waDJ1bFg2a2FnT2xnV2V4SU5JN3FjS1pGSi0ta0V0dk4xeXVjVElJbkxGWUlxLTBtRUEybWhKNThSVHluaW9CUy1xVkxpSEVEV2dTaDd2eHhCcG14d0NXdHBVYWNRMk13NkJ1cmYzQTZTdnBMakdBa2cxalFxMnhYTE9JZ0ZTY0hKZTBDNzBNTGR6bTV0MmhjQ2c?oc=5"
    }
   },
   {
@@ -476,40 +510,6 @@
    "sumber": {
     "nama": "iNews.ID",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmdxd2FCMC1JZ1FLakVJX3FHQUlFSGtHMVhvbHY3a2xnRDlJVk1PLVU4ejJwUTBQbHluSmg1cUtwdUx5NFdyZlRfaUhsV3E1VWRPUmJJV1NsZ1RocmNWc21jeFJrSDJPMGdfaUJMRF81TDBaVDRuYkRUaUc4Y3RvYWFZZngyb0o2bm9rNG9ya3FiT1lRWEtPZ2Zja3hMZ9IBowFBVV95cUxOWG42c0FHUTlPUWl1Z3B2Y2FMcnhUVFRzVWZ6YjZCWGU4TzJmNXBfR21zZU14WVM3Rm8ybW5OVks4QXkxeFo5QTl2bjVONjI5SUEzWkZ6WXRCRnh0SXJZb0lIU1JfbENXcnZ0bDVkQzItZi1SZHlUODE3UGJybjJCdzMybXFvWGFoR0EwaVBIV2J4QktoZ25OdnBUR1NleEZILXpr?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T10:04:48Z",
-   "media": 1,
-   "judul": {
-    "id": "Mantan Pejabat Telkom Didakwa Korupsi Digitalisasi SPBU, Negara Rugi Rp322 Miliar",
-    "en": "Mantan Pejabat Telkom Didakwa Korupsi Digitalisasi SPBU, Negara Rugi Rp322 Miliar"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Hukumonline",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjJrLXdsbGt0WFphR1k1TUhVTUZZNHc5NHk1WFd5OXdBSTg1c2FyYjJLdnNZUDRlZTJPS3IwbmsyWUxuOFJwVEY1cUM1Qm1POFo2SXNJLWJVZkR6ZkR1NnZNVGxqeVA2ZktiaVB2SDhHOVZtNks5dFNNcV9CYlg4czNQMk5UekUzTUxSN2tBUUNKUGxtblJfcnVVSTNBQUlBUTZCbnhEcU81SURidld2RkhlaERxU1hfX1V2TVkyUEJheDhiaFF5SldXXzlPS1BL?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T09:59:05Z",
-   "media": 1,
-   "judul": {
-    "id": "Sebanyak 221.920 masker wajah disumbangkan kepada anggota serikat ojek motor di Kota Ho Chi Minh.",
-    "en": "Sebanyak 221.920 masker wajah disumbangkan kepada anggota serikat ojek motor di Kota Ho Chi Minh."
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Vietnam.vn",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXhsU0lXUHlHWVlOYjRaeDF1OWJiamhMeXNFdFp2bkJCSUlqbXRZdmMtRk9XMFQ0bGljeUhVZlpmVF9RUUQ3N3l6S2Q3Y3JaZ3dzZW5iODh6TlRnX2N4U2pXbUNJMnpDcC1HMGJMU25oZHhCUHNQem01ams3dldsNWc2MURIUFpILUNKeWdMbkxGVWloUE1QV2tR?oc=5"
    }
   }
  ]
