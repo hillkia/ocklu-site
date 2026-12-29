@@ -1,5 +1,5 @@
 {
- "w": "2026-12-29T10:13:58Z",
+ "w": "2026-12-29T11:17:15Z",
  "dari": "Kroog",
  "berita": [
   {
@@ -174,6 +174,23 @@
   },
   {
    "jenis": "berita",
+   "waktu": "2026-12-29T03:53:36Z",
+   "media": 4,
+   "judul": {
+    "id": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'",
+    "en": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "SINDOnews Daerah",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaHJHeldjbzk1SUpuQ3IyNE1jZm9tQ0pOYzhwME12am1uS01RUGVaYWFDeVlVS0N3ZVIzMUE5QlhjVjlNYTlOS2tfTWVrbUZvQ0hOQXoxLXg1S3dOdXpoRWVfTFFiVTI3TUFkekM0YnFybzFVYmg2NmREX0JfcUlQampZS21ISWRzRWV1eFFqMWI0cEZ4dV9nb2RHYVRMTWVFbnM1VG1LM1R2ak9IZWRIMTU4ejVnLTNscUdzRDU0dE1KXzhsN2ZVOU5rbGRITUVRT1pWTEhISnc2MGVnYklqYkxBQ0pSSUdUS3fSAe8BQVVfeXFMTXRJT1hJVjdlU1ZkSTFuVmRpd3VtZ3NsNWRmUmg4bjVzVG9SV3Q4cWRoU3VHOEdPTUt5SXRyRjhLZU80QkVoVzMyajhRRmNrRzIxd1VNSWtnYk54WEdiY1hsRXEtZDNqczhvWHE1OVdaekFyNGcxZkdlUTRSck1hZzZHaVh0UERkQUZuMUxtcld2Q0pwWW5aLXlkZmF3ZGg0U3R0SmVIRk1jdFNVRkd0aHVXY3pySmJWb2dmM3duYnVhcVlYTjJSa1JGak9QVkFWcEVhb05iSGVRWXkwZGNiTEtyMDg2NkRzRkdaUHUzS1U?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
    "waktu": "2026-12-28T23:09:47Z",
    "media": 5,
    "judul": {
@@ -187,6 +204,23 @@
    "sumber": {
     "nama": "Telset.id",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWURQRFotc2staHFvbEU2dndNOER2RzlTdkRMQ2lCdTItS19aYnFSWm9YVW8wcEF6V2xuUzBkMEdoaW1CZ1cxQVBPbVRrdFZSeWMyYVBsYVBlUTdxSE1FOUhzUVlkWDdYMUp3czJLOEN5bVBVZmQ4Q0pVY3ptd3hiaFBLeUxEZE5namgyQWhGYw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T09:46:00Z",
+   "media": 2,
+   "judul": {
+    "id": "DPR Kecam Oknum Ojol Getok Harga di Konser BTS GBK karena Rusak Citra Indonesia",
+    "en": "DPR Kecam Oknum Ojol Getok Harga di Konser BTS GBK karena Rusak Citra Indonesia"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Medcom.id",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbnRKLTlvbFFHN3BCc3gwVENjM0pza1IxRWlVTjNOa0pRRlZCOElBNVpidDVoOTR3RDl5OFNMa2NsbHY2ZGJCdmZnRzVka1FuM0RiaWJNSEtwS01oTWtDX3EzYWZhMnVyN2lzODJVOUdXcnlTMjNYbWJkcUZXdHJkZEROUlBfMGd3QTNwLW5ZeFAwM0w2UXRVamtkaEFGNFlUWnhMVk1VM0k1b2NIUnhHWkIyQUxvN0xzRUVmdnJacWktT2dCbHRmT1lGNA?oc=5"
    }
   },
   {
@@ -225,23 +259,6 @@
   },
   {
    "jenis": "berita",
-   "waktu": "2026-12-29T03:53:36Z",
-   "media": 3,
-   "judul": {
-    "id": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'",
-    "en": "Dikeluhkan Penonton BTS, DPR Desak Aplikator Tindak Tegas Oknum Ojol 'Getok Harga'"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "SINDOnews Daerah",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaHJHeldjbzk1SUpuQ3IyNE1jZm9tQ0pOYzhwME12am1uS01RUGVaYWFDeVlVS0N3ZVIzMUE5QlhjVjlNYTlOS2tfTWVrbUZvQ0hOQXoxLXg1S3dOdXpoRWVfTFFiVTI3TUFkekM0YnFybzFVYmg2NmREX0JfcUlQampZS21ISWRzRWV1eFFqMWI0cEZ4dV9nb2RHYVRMTWVFbnM1VG1LM1R2ak9IZWRIMTU4ejVnLTNscUdzRDU0dE1KXzhsN2ZVOU5rbGRITUVRT1pWTEhISnc2MGVnYklqYkxBQ0pSSUdUS3fSAe8BQVVfeXFMTXRJT1hJVjdlU1ZkSTFuVmRpd3VtZ3NsNWRmUmg4bjVzVG9SV3Q4cWRoU3VHOEdPTUt5SXRyRjhLZU80QkVoVzMyajhRRmNrRzIxd1VNSWtnYk54WEdiY1hsRXEtZDNqczhvWHE1OVdaekFyNGcxZkdlUTRSck1hZzZHaVh0UERkQUZuMUxtcld2Q0pwWW5aLXlkZmF3ZGg0U3R0SmVIRk1jdFNVRkd0aHVXY3pySmJWb2dmM3duYnVhcVlYTjJSa1JGak9QVkFWcEVhb05iSGVRWXkwZGNiTEtyMDg2NkRzRkdaUHUzS1U?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
    "waktu": "2026-12-29T05:56:24Z",
    "media": 2,
    "judul": {
@@ -272,6 +289,57 @@
    "sumber": {
     "nama": "Energy World Indonesia",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGxqTUVYVU9CZ3FIbkNUTHBOSUpCb3pBXy0xNlc2ZDMtdnUtcndHa0NzY3gxbC1MR1hZb0FYU0NQVVAwdzdCV0pySnFwUzZlRWhrMzJFTUZsSGtFZXdla3hLbGkzYXhBM1VCUEh4a1N1ei1la044dmRYbzNRSGVzYWNXQ3N6ZTFHQ0NTY0dIeUFvUzB2VWVwbmg5RkM5MDJ5SzZlWXQxbDdxSW9vbnhtQTBKa9IBuAFBVV95cUxPSGpNRDN4QWtqci1YVWlnZW12RW4wQzRLSmpsQ1lOTTBRZEZjU2dqcGlDbkFJampjQllOQk9KZ1E0b3pjbUFsM1duT1ZJS3hYTFNnc2Y4ZVNramNHQlFUd2JvcnB2VGVmUnVIY3Q3R0dSZ0pjTHBPZHp2aTJ0cU5IZnV5Z1ljM3IwTDh3Ykk3dTFLYzNCOVZMOFBtR0tiTmphclpmR1Q1TVFpa29QdFFCVHZtRFNWR1Jf?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T10:43:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Kesaksian Penyintas Banjir",
+    "en": "Kesaksian Penyintas Banjir"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Tempo.co",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwTnIxWVhEakIwVDE4aEdnTGZIQlZhMHhGS2k4Ny1tWUpzcWdDbGlmMnoxbndGSXpoZDBxaUx6U0FrdFlUUHlvdjNUXzFoaV9jYl9SMW5QeFNibExlYUExanEwZExsRHBJeVUwOFU3M0FTZERfR0E?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T10:41:33Z",
+   "media": 1,
+   "judul": {
+    "id": "Driver Ojol Kejar Pria Diduga Copet Barang Penumpang, Warganet Salah Fokus dengan Sikap Warga",
+    "en": "Driver Ojol Kejar Pria Diduga Copet Barang Penumpang, Warganet Salah Fokus dengan Sikap Warga"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Banten Hay",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRzhxV3Y5ZVBfaENFTW1YMnBUeFBVV3E4QWtINklXRnBMMUg1bU9KR21Tb2lOemJSdG42ZWpSaGFPaXhwV21RUjBQM2l4Vm00V01qU0d6eDVhRUxEVlJSdHRjamVfMzY5Rk12ekVodTZNWjlZRkxMRjA1eUZXS3ppWTRzYUhNYm92WnhaNmt1V1hJUFdMN0lZS1REdUVaN1g0Y2NRWm1iNWJsUWhwaU5oYk93Q21JLWgwaXN1SVFCR1ZPbmE3NDlFWmFnZGpieHBpX19EZ9IB2gFBVV95cUxORUl1cWZpaTluZFlWZFlyYmVkbG5pYzFyemt2NWtQWHJBdkZhbWZnX09KV2JsWWJMMURFcm8xUE4tNEhKcnF2OEg1Sl95OWV5WDhBQjZCRXJPVmJRc0xJS29yQ0swZi1qVWg4SXJXcjR0WktKcDQ1QjZtbkFQTGhoYXZFaTZBNS1hMmctQWVxU1hqV09kblNsbC10ekhqX2hzbnlkZ3JhYWVBWDBqa0FQeDl6SFhSYkdwdU53OFp3b0FQWlhvLUE1dUFNRUticFJ6ZU1Pc3BYcGRDZw?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T10:17:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Jelang Konser Terakhir BTS, Ojol Jadi Andalan ARMY Menuju SUGBK",
+    "en": "Jelang Konser Terakhir BTS, Ojol Jadi Andalan ARMY Menuju SUGBK"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "iNews.ID",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmdxd2FCMC1JZ1FLakVJX3FHQUlFSGtHMVhvbHY3a2xnRDlJVk1PLVU4ejJwUTBQbHluSmg1cUtwdUx5NFdyZlRfaUhsV3E1VWRPUmJJV1NsZ1RocmNWc21jeFJrSDJPMGdfaUJMRF81TDBaVDRuYkRUaUc4Y3RvYWFZZngyb0o2bm9rNG9ya3FiT1lRWEtPZ2Zja3hMZ9IBowFBVV95cUxOWG42c0FHUTlPUWl1Z3B2Y2FMcnhUVFRzVWZ6YjZCWGU4TzJmNXBfR21zZU14WVM3Rm8ybW5OVks4QXkxeFo5QTl2bjVONjI5SUEzWkZ6WXRCRnh0SXJZb0lIU1JfbENXcnZ0bDVkQzItZi1SZHlUODE3UGJybjJCdzMybXFvWGFoR0EwaVBIV2J4QktoZ25OdnBUR1NleEZILXpr?oc=5"
    }
   },
   {
@@ -323,6 +391,57 @@
    "sumber": {
     "nama": "Jabar News",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMC0tUU5PbWU0am1qd196bXVNSUQ3MENNQkE4N21lNGVjSE5QMVdSX3hZcm8zbk9mb3NuWXlkMVJ2M21EaHZDWENFNm1sRXNvWXU1OEZsT1piQ2RYdUQ4UlhxUjZUVUpXTUh4dHlUYXRwNUE5YUdtZ1QzN2hORVl0NzA1NExZVUEyb3A4a3pwS08wN0Y4ZHUxOEVmNmlwUWphODFBaDE2TFdrQ2NROC0wN1lOMVVLeThVeTE0U1pKMDhPNS14MjZ0TFdn?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T09:32:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Jalan Gatot Subroto Macet Parah Jelang Konser BTS, Ojol Tawarkan Jasa ke ARMY di Dalam Mobil",
+    "en": "Jalan Gatot Subroto Macet Parah Jelang Konser BTS, Ojol Tawarkan Jasa ke ARMY di Dalam Mobil"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmh4YnpKUjR5eERxZUxKbDJaNDdoUk9sOXlYVktrdkpGTDdXeUtJNWxBVGQyc3hnaXgzWVl5STZnRE1McEhIcXZFSk82QmNaU2RWdlI1MWY5VlFnYWY5aEQ4ellQeDBHdzYtUnJKNFlGcGhFMzQwaE1Pb0JrM2JMODAwWHlUejNzeGc2YXpZejlJQmxHaTN4VkRPTTlRY3lwd25QV1QzZXNONUN5R01pNVFSY0ZOQmJheEZ6TkZVd1o1QVlJWmc?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T09:31:00Z",
+   "media": 1,
+   "judul": {
+    "id": "Resmikan WiFi Gratis, Kapolresta Ajak Ojol Jadi Mitra Kamtibmas",
+    "en": "Resmikan WiFi Gratis, Kapolresta Ajak Ojol Jadi Mitra Kamtibmas"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "RRI.co.id",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSDE4cVhIX1NDdDgzSjFWbjMwaDVaWGxjVlVXNzhoVFlnQ3IySzlpNjlhTzctbmZhVEN4MndTd1UzYng0LUJNa1VaU3pnN2xQUkxBUHBMOUl6bUZHNUxGY1hqWGd5YVYzVUpoUlM4YXlnb3BVSk1qeEdIdU4ydkFIRzkzWjVCaEhrLUVSNVp6OUNNYnBYQUJ4cWpoV2JyeUlTOGVIZzJzLVJmU1J0UndkWg?oc=5"
+   }
+  },
+  {
+   "jenis": "berita",
+   "waktu": "2026-12-29T09:30:10Z",
+   "media": 1,
+   "judul": {
+    "id": "Kasihan! Ojol di Jombang Antarkan Pesanan Mie Gacoan 12,8 Km, Ternyata Fiktif",
+    "en": "Kasihan! Ojol di Jombang Antarkan Pesanan Mie Gacoan 12,8 Km, Ternyata Fiktif"
+   },
+   "isi": {
+    "id": "",
+    "en": ""
+   },
+   "sumber": {
+    "nama": "detikFood",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVp2R0JlOTBYZDRGZVViMlpxd1pob0JHUERJR1Zoa3dleTVnMkpOTm1sV0d1ZHQ5emFSd3pXbEJFWlFMWEhxQTdkTXRiQW1MZ0hBRTNzcDRHRFV5WGhYdmtxQzAyOHM4X0pqc0pTWlBnQ2lleVpKX1pGaWJKbC10ZkQ1MUVHZy1KXzFFT3FrTlUzZ2Z0YnZISVhUS2tfNDJrNDR2VjFscFN4YlhSRkJ1a25uNjlKYXlJZmNLVmFn0gHDAUFVX3lxTE1KR3BaN2UyWmdBcVdvZFMwVmZXNFk0TVltYXBzaFBnVGJEWDVCcXE3Q2k0NWhDZURHZmdUT1J6ZVk5QTVjMWN3OG52MTBROVNSYWloMnl1NEg4MXBjdndsRFNVazNUOFN3eVBROEl3WkUyNzNIV1pRSDVTZ1NLQ19CRFhRVHROQWZ0UkVoOF96QnJHS2hncElzcnNvRHE3WGhtVHZMR2FhT0d1eDZINVBwMklmenBtbXdhSW9xWV9pYUVUZw?oc=5"
    }
   },
   {
@@ -391,74 +510,6 @@
    "sumber": {
     "nama": "Bloomberg Technoz",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1wQnQ4Rm5pRFNuUkFwclR5ajNfYmNmc1JwWG1ZOEtMczZwcks4bW1McnpGb3ZWR2puSEJWMWF2VnhvdkN1b2JDbU0tZ19oT3p1ZWoyTWFQMFpWTW1lR2lkM3dDVzhMMUVsZlpnS3JHXzQ4SFlZZmdqa1k4Mjk1X0t6LWtOOUdtYU9iSlV0TFlMRlJqR1E2VU9HX01ic1NDUWJsem84VG83N1d4VFE?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T07:19:17Z",
-   "media": 1,
-   "judul": {
-    "id": "Banjir Rendam Empat Kecamatan di Pidie Jaya, Ketinggian Air Capai 1,5 Meter",
-    "en": "Banjir Rendam Empat Kecamatan di Pidie Jaya, Ketinggian Air Capai 1,5 Meter"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "NU Online",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckpqRzlhR2xSc2lOdURxYVd0dmRJRkN4Q2hZdjV6N0lXQlhLYklZa2Qyc2RVMEtVX3JwUEtxQWhBYW5LTEVqeERSLW9zaTRwdklyeDJiZmFLZngxTUlNMFZqZzJQQVIwQ2FWcE9WU0lkYTZtWFJYaVhTY1FKYVduaTFzNFlWRnc4WFlHNkVhNDlzZmRHTWhUSlN5YnZac1dlYXhCR2ZuVC1ocXVC0gGyAUFVX3lxTE9WVWdFOFdjQWJ2blRrQTh4RjdVRi1LRjR2Q1VJci1DR0F3TDlDNi1nSUlkSmduY2RueWVVOHFOcktnbGxaWDlCT0JUSE1oSTlzUzVqZmo0WUh4b1hNbUhMb2R4c19mbTZMQ2tTYm1mbTlyT1NONlNnM0NvcmxyWlhsMlh1cW9NQU1vM05UcmltRDBPR21xZGhkaGo3bHUxM2lnYjdzQ0lLaU9pcF9odnZMOXc?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T07:08:24Z",
-   "media": 1,
-   "judul": {
-    "id": "Peringati Hari Ibu, Meitri Citra Wardani Berbagi Sembako dan BBM Gratis untuk Ojol Perempuan di Kota Mojokerto",
-    "en": "Peringati Hari Ibu, Meitri Citra Wardani Berbagi Sembako dan BBM Gratis untuk Ojol Perempuan di Kota Mojokerto"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Fraksi PKS",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdzI3b0JSQ2I1SmtjWjlDVDliQjNLb0hVMVlMb1NhRUJTYWYtNE1rRWFRV19yT0NzV2tHNXhWM2ZFYnpVSnNxWFRZQ1ZKVUt5b0NVOHplSldWVE1wRXRDMENkdEhXRVVDTEZ1bTVHSEVkNzVrNTB4RzktNWxMVUQ3UUptekIxbzZtRjM5dUtaWWpIczE2UGV5YjA5UERtcUd0Nmlja2J5WHZyYm1NZTA2M2Q5TVlXbjVEVURpOTJ4V2ZRT3FzTUktY2luMDdXWHBUQXRlVUJIVjVia2c?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T07:03:03Z",
-   "media": 1,
-   "judul": {
-    "id": "Besok ke GBK? Tenang, Dishub DKI Jakarta siapkan pengaturan lalu lintas untuk mendukung kelancaran aktivitas konser! 💜 Pada Selasa (29/12/2026), kebijakan Ganjil Genap di ruas jalan Jakarta ditiadakan. Selain itu, sebanyak 200 petugas Dishub DKI Ja",
-    "en": "Besok ke GBK? Tenang, Dishub DKI Jakarta siapkan pengaturan lalu lintas untuk mendukung kelancaran aktivitas konser! 💜 Pada Selasa (29/12/2026), kebijakan Ganjil Genap di ruas jalan Jakarta ditiadakan. Selain itu, sebanyak 200 petugas Dishub DKI Ja"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbnBsdXJCWVlJZ2tlS2J6RkRiZjQ5UVdTandCMi1mQzBwUnFFRzA4MF9EZERJZW9NLTdEQkhzcnpZeWVuU2o5NkFvcDFrZmxEU1E?oc=5"
-   }
-  },
-  {
-   "jenis": "berita",
-   "waktu": "2026-12-29T06:23:00Z",
-   "media": 1,
-   "judul": {
-    "id": "Wali Kota Bontang Ajak 350 Pengemudi Ojol Disiplin Berlalu Lintas",
-    "en": "Wali Kota Bontang Ajak 350 Pengemudi Ojol Disiplin Berlalu Lintas"
-   },
-   "isi": {
-    "id": "",
-    "en": ""
-   },
-   "sumber": {
-    "nama": "Media Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW1BRkhScEw4MkJTSlNGakhlUFJpVkFINGsxWGtmMGxzc1dPRFlBR2NqXy0zRjItYk0yZFhndlpqVFVsQmloTnE2M3c2aExralc3XzE5bUJTVmJpZjhfLU1Vb0F3NTVaTHdyb1YtU3hCNC1BWFJkTFVVZWxqdENBM3l2TkRoaFp4aHQ1eHF6TmE2X2tadUc2enBOTE00bDg5cmxmamU1elpPelNyM1E?oc=5"
    }
   }
  ]
