@@ -1,8 +1,24 @@
 {
- "diperbarui": "2026-12-29 10:02 WIB",
+ "diperbarui": "2026-12-30 08:23 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
- "jumlah": 127,
+ "jumlah": 128,
  "penawaran": [
+  {
+   "id": 186,
+   "judul": "RouteMux — One AI gateway for coding agents and production apps",
+   "deskripsi": "RouteMux is an AI gateway for developers who use coding agents or run applications across several model providers. Its catalog lists 150+ models for text, images, video and audio. Filter by protocol and context length, then compare pricing before choosing a model. Connect Claude Code, Codex CLI or Cursor with a RouteMux key. Applications can use OpenAI, Anthropic or Google Vertex AI request formats. RouteMux handles routing and failover across upstream providers. You can review requests, usage and spending in one console. RouteMux also offers open-source skills that let coding agents look up models, generate images and make videos from a prompt. Usage is prepaid in USD. Only successful requests are billed. Failed calls and timeouts cost nothing, and there is no monthly minimum or per-seat fee. Unused purchased credits are eligible for a refund under the refund policy. Bonus credits are excluded.",
+   "jenis": "produk",
+   "industri": "agen ai & otomasi",
+   "harga": null,
+   "mata_uang": "USD",
+   "wilayah": "Global",
+   "penjual": "RouteMux",
+   "url": "https://routemux.com",
+   "foto": "https://routemux.com/opengraph-image",
+   "kanal": null,
+   "pada": "2026-12-29T20:43:10.907478+07:00",
+   "status": "aktif"
+  },
   {
    "id": 185,
    "judul": "OneHop — One API for AI video, image, chat and audio",
