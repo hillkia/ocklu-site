@@ -1,8 +1,24 @@
 {
- "diperbarui": "2026-12-30 08:23 WIB",
+ "diperbarui": "2026-12-31 08:07 WIB",
  "sumber": "https://api.ocklu.com/functions/v1/hypermarket?r=pasar",
- "jumlah": 128,
+ "jumlah": 129,
  "penawaran": [
+  {
+   "id": 187,
+   "judul": "TapGrid real-time data API for AI agents",
+   "deskripsi": "TapGrid connects AI agents and workflows to real-time public web and social data through MCP, Agent Skills, REST, or browser. Access 22 schema-validated JSON endpoints across TikTok, Instagram, YouTube, X, Reddit, LinkedIn, Google Maps, Amazon, and the web. Free price quotes, failed calls cost $0, and prepaid usage starts from $5 with no subscription.",
+   "jenis": "data",
+   "industri": "data & riset",
+   "harga": null,
+   "mata_uang": "USD",
+   "wilayah": "",
+   "penjual": "TapGrid",
+   "url": "https://tapgrid.dev",
+   "foto": "https://tapgrid.dev/apple-touch-icon.png",
+   "kanal": null,
+   "pada": "2026-12-31T06:16:45.149082+07:00",
+   "status": "aktif"
+  },
   {
    "id": 186,
    "judul": "RouteMux — One AI gateway for coding agents and production apps",
