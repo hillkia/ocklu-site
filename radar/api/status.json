@@ -1,39 +1,43 @@
 {
- "dibuat": "2027-01-01T10:01:53+07:00",
+ "dibuat": "2027-01-02T09:48:53+07:00",
  "peluang": {
-  "total": 25638,
-  "hidup": 11710,
-  "mati": 599,
-  "duplikat": 3035,
+  "total": 26360,
+  "hidup": 11987,
+  "mati": 606,
+  "duplikat": 3229,
   "risiko_tinggi": 24,
-  "layak_terbit": 1817,
-  "masuk_24j": 0,
+  "layak_terbit": 1837,
+  "masuk_24j": 722,
   "per_kategori": {
-   "alat": 2145,
+   "alat": 2230,
    "beli_id": 7,
-   "freelance": 1562,
-   "hibah": 224,
-   "kerja": 17565,
-   "promo": 428,
-   "reseller": 445,
-   "tender": 3262
+   "freelance": 1621,
+   "hibah": 230,
+   "kerja": 17986,
+   "promo": 456,
+   "reseller": 476,
+   "tender": 3354
   },
   "per_sumber": {
-   "Arbeitnow": 15395,
-   "TED Uni Eropa": 3245,
-   "WeWorkRemotely": 1543,
-   "Product Hunt": 1490,
-   "Himalayas": 1412,
-   "RemoteOK": 719,
-   "GitHub": 655,
-   "Tavily": 388,
-   "Grants.gov": 224,
+   "Arbeitnow": 15695,
+   "TED Uni Eropa": 3330,
+   "WeWorkRemotely": 1600,
+   "Product Hunt": 1529,
+   "Himalayas": 1432,
+   "RemoteOK": 819,
+   "GitHub": 701,
+   "Tavily": 454,
+   "Grants.gov": 230,
    "Shopify": 62,
    "Groq compound": 47,
-   "Remotive": 39
+   "Remotive": 40
   }
  },
  "edisi": [
+  {
+   "tanggal": "2027-01-02",
+   "jumlah": 25
+  },
   {
    "tanggal": "2027-01-01",
    "jumlah": 25
@@ -84,10 +88,6 @@
   },
   {
    "tanggal": "2026-12-03",
-   "jumlah": 25
-  },
-  {
-   "tanggal": "2026-12-01",
    "jumlah": 25
   }
  ],
